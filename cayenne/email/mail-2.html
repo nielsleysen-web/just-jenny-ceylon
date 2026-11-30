@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About your order</title></head>
+<body style="margin:0;padding:0;background:#FFFFFF;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">I hear this from our customers every single day.</div>
+<div style="max-width:640px;padding:16px 14px;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.5;color:#111111;text-align:left;">
+<p style="margin:0 0 18px;">Hey {{ event.first_name|default:'there' }},</p>
+<p style="margin:0 0 18px;">Jenny here from Just Jenny.</p>
+<p style="margin:0 0 18px;">I noticed you didn't finish <a href="{{ event.checkout_url|default:'https://checkout.getjustjenny.com/en/cayenne' }}" style="color:#8E1B20;font-weight:bold;">checking out.</a></p>
+<p style="margin:0 0 18px;">I hear this from our customers every single day.</p>
+<p style="margin:0 0 18px;"><b>You've tried the warm socks, the foot creams and the daily walks, yet your feet still feel cold and tingly by the evening.</b></p>
+<p style="margin:0 0 18px;">When you're in that spot, the last thing you want is another bag that doesn't deliver.</p>
+<p style="margin:0 0 18px;">We focused on the three things other cayenne capsules miss:</p>
+<p style="margin:0 0 18px;">A full 3,000 mg of cayenne per serving (not a sprinkle), a cold-pressed softgel that doesn't burn or upset your stomach, and 11 supporting botanicals like grape seed, hawthorn and beetroot in the same softgel.</p>
+<p style="margin:0 0 18px;">It's meant for the person who is doing everything right and just needs their body to cooperate.</p>
+<p style="margin:0 0 18px;">If you don't feel a real difference within 90 days, we'll refund you completely.</p>
+<p style="margin:0 0 18px;"><a href="{{ event.checkout_url|default:'https://checkout.getjustjenny.com/en/cayenne' }}" style="color:#8E1B20;font-weight:bold;">&rarr; Pick up where you left off</a></p>
+<p style="margin:0 0 28px;">Best,</p>
+<p style="margin:0 0 18px;">Jenny</p>
+<p style="margin:0 0 18px;"><b>P.S. You have 90 days to test it. If Just Jenny doesn't earn its spot in your morning routine by then, you get a full refund.</b></p>
+<p style="margin:44px 0 0;font-size:12px;line-height:1.5;color:#777777;">These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.<br><br>You received this email from Just Jenny. If you would like to unsubscribe, {% unsubscribe 'click here' %}.<br>Vena Corporate LLC, 30 N Gould St, STE R, Sheridan, WY 82801, USA</p>
+</div></body></html>
