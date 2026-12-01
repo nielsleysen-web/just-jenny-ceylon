@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T06:47:04.458Z",
+ "saved": "2026-12-01T06:49:27.646Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -246,6 +246,12 @@
    "path": "#top>div>div:nth-of-type(2)>h2",
    "original": "EARLY BLACK FRIDAY SALE LIVE",
    "new": "CYBER WEEK SALE"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(1)>summary>span:nth-of-type(1)",
+   "original": "What does this formula support?",
+   "new": "Clinically supported ingredients"
   }
  ],
  "images": [
