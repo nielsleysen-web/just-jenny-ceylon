@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T07:03:38.501Z",
+ "saved": "2026-12-01T07:03:59.589Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -255,6 +255,12 @@
    "path": "section:nth-of-type(3)>div>div>div:nth-of-type(1)>p",
    "original": "7 botanicals, each chosen for what it does inside your vessels.",
    "new": "7 botanicals, each chosen to support your A1C and remove your insulin resistance belly"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>p",
+   "original": "More capsaicin per serving than typical supermarket cayenne capsules (3 mg vs ~0.1 mg)",
+   "new": "Reported that their A1C went down for the first time in years"
   }
  ],
  "images": [
