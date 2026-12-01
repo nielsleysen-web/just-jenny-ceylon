@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T07:17:21.728Z",
+ "saved": "2026-12-01T07:26:08.901Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -77,32 +77,32 @@
   {
    "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
    "path": "section:nth-of-type(6)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>h3",
-   "original": "FIRST WARMTH",
-   "new": "FIRST FEELING"
+   "original": "FIRST FEELING",
+   "new": "THE CRAVINGS DISAPPEAR"
   },
   {
    "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
    "path": "section:nth-of-type(6)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>p",
-   "original": "Capsaicin gets to work from the first softgels. You start to notice warmth in your hands and feet.",
-   "new": "Capsaicin gets to work from the first softgel. Your arteries open up and their flexibility returns, you start feeling this throughout your entire body."
+   "original": "Capsaicin gets to work from the first softgel. Your arteries open up and their flexibility returns, you start feeling this throughout your entire body.",
+   "new": "Your insulin no longer spikes after every meal. So your body stores less belly fat, and you're not hungry all the time."
   },
   {
    "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
    "path": "section:nth-of-type(6)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>h3",
-   "original": "FEELING COMES BACK",
-   "new": "ENERGY COMES BACK"
+   "original": "ENERGY COMES BACK",
+   "new": "YOUR A1C NORMALIZES"
   },
   {
    "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
    "path": "section:nth-of-type(6)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>p",
-   "original": "A light tingling means blood is reaching your toes again. The numb spots begin to ease.",
-   "new": "The crash after 2pm, the brain fog that makes you forget what you were doing. All of this disappears, because the increase in blood circulation returned the overal energy levels."
+   "original": "The crash after 2pm, the brain fog that makes you forget what you were doing. All of this disappears, because the increase in blood circulation returned the overal energy levels.",
+   "new": "You go for a check-up and your A1C went from 6.1 to 5.7. Your stop feeling tired by 3 PM and the cravings disapper."
   },
   {
    "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
    "path": "section:nth-of-type(6)>div>div>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(2)>p",
-   "original": "Steadier energy, warm feet, lighter legs and a clearer head. Two softgels a day has become routine.",
-   "new": "Steadier energy, warm feeling through your body, lighter legs and a clearer head. Two softgels a day has become routine."
+   "original": "Steadier energy, warm feeling through your body, lighter legs and a clearer head. Two softgels a day has become routine.",
+   "new": "You notice that your waistband starts to feel loose and you tuck in your shirt again, because the belly that used to stick out shrinks every week."
   },
   {
    "section": "Real Benefits.",
@@ -345,6 +345,12 @@
    "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(7)>div:nth-of-type(2)>p",
    "original": "Rich in antioxidants that help protect vessel walls from oxidative stress.",
    "new": "Protects the vessels against high blood sugar."
+  },
+  {
+   "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(2)>h3",
+   "original": "YOUR NEW BASELINE",
+   "new": "YOUR BELLY FLATTENS"
   }
  ],
  "images": [
