@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T07:49:01.310Z",
+ "saved": "2026-12-01T07:50:36.645Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -419,10 +419,28 @@
    "new": "I used to hate trying on old jeans because my stupid abdomen didnt move!!\nI thought yea right, another metabolism booster, supplements don’t do sh***.\nI tried every ‘health-fix’ out there, but I saw they had a 90 day money back guarantee, so why not. The first week nothing changed, but then I kept on trying. We are now on week 3, and my cravings are under control! I lost 3 inches around my waist and can fit in my favorite jeans again. Finally something that does what it says."
   },
   {
-   "section": "Verified customer reviews",
-   "path": "section:nth-of-type(3)>div:nth-of-type(1)>p:nth-of-type(1)",
-   "original": "See what our customers are saying about Just Jenny",
-   "new": "See what our customers are saying about the Capsaicin Soft Gels"
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(2)>div>span:nth-of-type(1)>span",
+   "original": "Boosts blood flow",
+   "new": "Opens TRPV-1 Receptors"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(2)>div>span:nth-of-type(2)>span",
+   "original": "Prevents diabetic fatigue",
+   "new": "Inhibits inflammation"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(2)>div>span:nth-of-type(3)>span",
+   "original": "Calms vessel inflammation",
+   "new": "Restores insuline sensitivity"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(2)>div>span:nth-of-type(4)>span",
+   "original": "Protects Heart & Arteries",
+   "new": "Stabilizes sugar spikes"
   }
  ],
  "images": [
