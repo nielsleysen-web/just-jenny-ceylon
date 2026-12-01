@@ -1,6 +1,6 @@
 # Genereert cayenne/index.html + cayenne/editor/index.html
 # Structuur/opbouw naar het aangeleverde voorbeeld; alle teksten en foto's zijn eigen invulplekken (bewerkbaar in /cayenne/editor).
-import os, os.path
+import os, os.path, re
 base = os.path.dirname(os.path.abspath(__file__)) + '/'
 
 def slot(cls, label, extra=''):
@@ -350,6 +350,19 @@ _rev = ghtml[_ra:_rb]; ghtml = ghtml[:_ra] + ghtml[_rb:].lstrip('\n')
 _ia = ghtml.index('</section>', ghtml.index('<section class="st-band">')) + len('</section>')
 ghtml = ghtml[:_ia] + '\n\n' + _rev + ghtml[_ia:]
 ghtml = ghtml.replace('</head>', '<style>.st-band+.sp{margin-top:0!important}</style>\n</head>', 1)
+# /general: icoontjes van de 4 mechanisme-kaarten in lichte tegels (1 dec 2026, prediabetic belly angle)
+_MC = ['<circle cx="10" cy="13" r="7.6"/><circle cx="10" cy="13" r="4.2" fill="#F5EFEC"/><circle cx="10" cy="13" r="2.4"/><path d="M19.6 2.4s-2 2.3-2 3.6a2 2 0 0 0 4 0c0-1.3-2-3.6-2-3.6Z"/><path d="M21 9.2s-1.4 1.6-1.4 2.5a1.4 1.4 0 0 0 2.8 0c0-.9-1.4-2.5-1.4-2.5Z" opacity=".7"/><path d="M15.2 1.6s-1.3 1.5-1.3 2.4a1.3 1.3 0 0 0 2.6 0c0-.9-1.3-2.4-1.3-2.4Z" opacity=".7"/>',
+       '<path d="M10.4 2c.4 3 4.6 4.7 4.6 9.4a5 5 0 0 1-10 0c0-2 .8-3.4 1.9-4.4.1 1.6.8 2.5 1.8 2.8-.6-2.7-.2-5.3 1.7-7.8Z"/><path d="M18.6 10v10.6M15.4 17.6l3.2 3.2 3.2-3.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+       '<path d="M10.6 5.2A7.8 7.8 0 1 1 10.6 18.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="15" cy="12" r="2.6"/><rect x="1.4" y="9.6" width="4.8" height="4.8" rx="1"/><path d="M7.6 12h3.4M9.4 10.2 11.2 12l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+       '<path d="M2 15.5 4.6 15.5 6.6 6 9.2 18 11.4 12.6H22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 15.5 4.6 15.5 6.6 6 9.2 18 11.4 12.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/><circle cx="20.6" cy="12.6" r="2.2"/>']
+_ca = ghtml.index('<div class="cards">', ghtml.index('<section class="red">')); _cb = ghtml.index('<div class="ed-img s-img', _ca)
+_cards = ghtml[_ca:_cb]
+_old = re.findall(r'<div class="card"><svg.*?</svg>', _cards)
+assert len(_old) == 4
+for _o, _ic in zip(_old, _MC):
+    _cards = _cards.replace(_o, '<div class="card"><span class="mc-tile"><svg class="mc-ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">' + _ic + '</svg></span>', 1)
+ghtml = ghtml[:_ca] + _cards + ghtml[_cb:]
+ghtml = ghtml.replace('</head>', '<style>.red .card .mc-tile{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:#F5EFEC;margin:0 0 16px;color:#7B2B26}.red .card svg.mc-ic{width:28px!important;height:28px!important;margin:0!important;display:block}@media(max-width:640px){.red .card .mc-tile{width:44px;height:44px}.red .card svg.mc-ic{width:24px!important;height:24px!important}}</style>\n</head>', 1)
 G_LIVE = LIVE_HEAD.replace(CFG, GCFG)
 G_ED = ED_HEAD.replace(CFG, GCFG).replace('JJ_REPO_PREFIX="cayenne/"', 'JJ_REPO_PREFIX="cayenne/general/"').replace('location.origin+"/cayenne"', 'location.origin+"/cayenne/general"')
 assert GCFG != CFG and G_ED != ED_HEAD
