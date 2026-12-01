@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T07:03:59.589Z",
+ "saved": "2026-12-01T07:04:18.231Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -261,6 +261,12 @@
    "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>p",
    "original": "More capsaicin per serving than typical supermarket cayenne capsules (3 mg vs ~0.1 mg)",
    "new": "Reported that their A1C went down for the first time in years"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>p",
+   "original": "Cayenne plus grape seed, hawthorn, beetroot, turmeric, black pepper and vitamin D3+K2 in one softgel",
+   "new": "Said that their daily energy stabilized again"
   }
  ],
  "images": [
