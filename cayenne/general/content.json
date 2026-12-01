@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T07:11:03.951Z",
+ "saved": "2026-12-01T07:17:21.728Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -53,8 +53,8 @@
   {
    "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
    "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>p",
-   "original": "Capsaicin from high-Scoville cayenne helps blood get through to the small capillaries in your feet and fingers.",
-   "new": "Capsaicin from high-Scoville cayenne helps blood get through to the small capillaries through your entire body."
+   "original": "Capsaicin from high-Scoville cayenne helps blood get through to the small capillaries through your entire body.",
+   "new": "Releases fat from deep fat cells."
   },
   {
    "section": "Verified customer reviews",
@@ -309,6 +309,42 @@
    "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(4)>p",
    "original": "Black pepper helps your body take up the other botanicals, so less of the formula goes to waste.",
    "new": "No more energy dips, no more cravings."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "A natural source of nitrates, which your body turns into nitric oxide to help vessels relax and carry oxygen further.",
+   "new": "Restores the energy levels."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(2)>p",
+   "original": "Traditionally used for the heart, and included here to support flexible arteries.",
+   "new": "Stabilizes blood pressure"
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>p",
+   "original": "Supports your body's response to the vessel inflammation that often comes with high blood sugar.",
+   "new": "Inhibits inflammatory substances so that sugar absorption is normalized."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(5)>div:nth-of-type(2)>p",
+   "original": "Included for steadier energy, to take the edge off the afternoon crash.",
+   "new": "Restores the energy levels."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(6)>div:nth-of-type(2)>p",
+   "original": "Piperine helps your body absorb the other botanicals, so more of the formula is put to use.",
+   "new": "Increases the absorption of capsaicin and turmeric."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(7)>div:nth-of-type(2)>p",
+   "original": "Rich in antioxidants that help protect vessel walls from oxidative stress.",
+   "new": "Protects the vessels against high blood sugar."
   }
  ],
  "images": [
