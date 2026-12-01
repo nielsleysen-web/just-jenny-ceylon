@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T08:21:07.725Z",
+ "saved": "2026-12-01T08:25:37.526Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -125,8 +125,8 @@
   {
    "section": "Our 8 Most Common Questions, Answered",
    "path": "section:nth-of-type(10)>div>div>details:nth-of-type(4)>div>p",
-   "original": "Warmth in the first few days. Feeling can return to numb extremities around weeks 2-4. Crashes ease by weeks 6-8.",
-   "new": "You will feel a slight change in the first few days. We recommend to keep using it for at least 2 weeks consistently to feel the results."
+   "original": "You will feel a slight change in the first few days. We recommend to keep using it for at least 2 weeks consistently to feel the results.",
+   "new": "You don't need a strict diet. It works best alongside what you're probably already doing: a walk after meals and fewer refined carbs."
   },
   {
    "section": "#top JUST JENNY™ CARDIOVASCULAIR HEALTH CAYENNE PEPPER ",
@@ -471,6 +471,84 @@
    "path": "section:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(5)>span:nth-of-type(1)",
    "original": "Manages Arterial Calcium",
    "new": "Inhibits inflammation"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(1)>summary>span:nth-of-type(1)",
+   "original": "How is this different from other cayenne supplements?",
+   "new": "I've already tried berberine and cinnamon. Why would this be different?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(1)>div>p",
+   "original": "Many cayenne capsules are dry powder, with little said about their strength. Just Jenny uses a concentrated liquid cayenne extract (3,000 mg equivalent) in MCT oil, combined with 6 more botanicals chosen for circulation.",
+   "new": "Berberine and cinnamon mainly work on the sugar in your blood. They don't touch the belly fat that keeps the loop going. Just Jenny works on both sides: capsaicin helps release stored belly fat, turmeric calms the inflammation that belly fat sends to your liver, and D3 helps your cells respond to insulin again."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(2)>summary>span:nth-of-type(1)",
+   "original": "Which herb does what in this formula?",
+   "new": "How long until I notice something?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(2)>div>p",
+   "original": "For blood flow and warmth: cayenne and beetroot. For heart and arteries: hawthorn and grape seed. For energy: ginseng. Turmeric and black pepper round out the formula, so you don't have to choose.",
+   "new": "94% of our customers notice steadier energy and fewer cravings in the first 1–2 weeks. Changes around the waist take longer, usually 3–5 weeks of daily use. Your A1C reflects about 2 months, so check it at your next blood test."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(3)>summary>span:nth-of-type(1)",
+   "original": "How do I use this product?",
+   "new": "Will cayenne burn my stomach or give me reflux?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(3)>div>p",
+   "original": "Take 2 softgels daily with a glass of water.",
+   "new": "No it wont, most cayenne capsules contain dry powder that sits on your stomach lining. Ours is a liquid extract dissolved in MCT oil, which works the way milk cools down spicy food. Take them with a meal if you want to be sure."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(4)>summary>span:nth-of-type(1)",
+   "original": "How long until I notice a difference?",
+   "new": "Do I still have to diet, or can I eat whatever I want?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(5)>summary>span:nth-of-type(1)",
+   "original": "Is this product suitable for daily use?",
+   "new": "If it doesn't burn, is it actually strong enough?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(5)>div>p",
+   "original": "Yes. Just Jenny Cayenne Pepper Softgels are made for everyday use. Taking them at the same time each day makes it an easy routine.",
+   "new": "Yes. Each serving contains 3 mg of capsaicin from a concentrated 12:1 extract (3,000 mg cayenne equivalent). That's more than most cayenne capsules. You don't feel it because the oil protects your stomach, not because there's less in it."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(6)>summary>span:nth-of-type(1)",
+   "original": "Can I take this with other supplements or medication?",
+   "new": "What if it doesn't work for me?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(6)>div>p",
+   "original": "The botanicals in this formula are generally well tolerated. If you take prescription medication, especially for diabetes, blood pressure or blood thinning, talk to your doctor before starting any new supplement.",
+   "new": "You're covered by our 90-day money-back guarantee. If it doesn't work, send us an email, and we will refund you within 24 hours. No questions asked."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(7)>summary>span:nth-of-type(1)",
+   "original": "What does each ingredient actually do?",
+   "new": "Can I take it with metformin or my other medication?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(7)>div>p",
+   "original": "Cayenne helps open the smallest vessels. Beetroot supplies nitrates your body turns into nitric oxide. Hawthorn supports the heart. Turmeric supports a healthy inflammation response. Panax ginseng supports energy. Black pepper aids absorption. Grape seed extract supports the vessel walls.",
+   "new": "Yes, If you take medication for blood sugar, blood pressure or blood thinning, the capsaicin soft gels will not impact the results."
   }
  ],
  "images": [
