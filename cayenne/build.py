@@ -341,7 +341,7 @@ _STATS = [('3,000 mg', 'Of cayenne pepper in every serving, not a sprinkle of dr
 _SHIELD = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 4.5 5.6v5.6c0 4.6 3.1 8.6 7.5 10 4.4-1.4 7.5-5.4 7.5-10V5.6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg>'
 ghtml = ghtml[:_sa] + ('<section class="st-band">' + slot('ed-img st-bg has-img', 'Photo', ' style="background-image:url(/cayenne/general/assets/uploads/stats-bg.webp)"')
     + '<div class="wrap st-grid"><div class="st-nums">' + ''.join(f'<div class="st-n"><b>{n}</b><p>{t}</p></div>' for n, t in _STATS)
-    + '</div><div class="st-side"><h2>What Makes Just Jenny Different</h2><a class="st-cta" href="#top">Try Risk-Free Today</a><p class="st-g">' + _SHIELD
+    + '</div><div class="st-side"><h2>What Makes Just Jenny Different</h2><a class="st-cta" href="#offer">Try Risk-Free Today</a><p class="st-g">' + _SHIELD
     + '<span>90-day money back guarantee</span></p></div></div></section>') + ghtml[_sb:]
 ghtml = ghtml.replace('</head>', '<style>.st-band{position:relative;overflow:hidden;color:#fff;padding:88px 0;background:#6B1A18}.st-band .st-bg{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0;border-radius:0}.st-band:after{content:"";position:absolute;inset:0;background:rgba(92,20,19,.84);z-index:1;pointer-events:none}.st-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}.st-nums{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}.st-n{padding:22px 0}.st-n:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.28)}.st-n b{display:block;font-size:54px;line-height:1;font-weight:800;letter-spacing:-1px;margin-bottom:12px}.st-n p{margin:0;font-size:16px;line-height:1.45;color:#FBE3DF}.st-side{text-align:center}.st-side h2{margin:0 0 30px;font-size:40px;line-height:1.15;font-weight:700;color:#fff}.st-cta{display:block;background:#fff;color:#16100F;font-size:20px;font-weight:600;text-decoration:none;padding:20px 24px;border-radius:999px}.st-cta:hover{background:#FBE7C4}.st-g{display:flex;align-items:center;justify-content:center;gap:8px;margin:16px 0 0;font-size:14px;color:#FBE3DF}.st-g svg{width:17px;height:17px}@media(max-width:900px){.st-band{padding:52px 0}.st-grid{grid-template-columns:1fr;gap:8px}.st-side{display:contents}.st-side h2{order:-1;font-size:29px;margin:0 0 6px;text-align:center}.st-cta{margin-top:18px}.st-g{margin-bottom:0}.st-nums{column-gap:18px}.st-n b{font-size:36px;margin-bottom:8px}.st-n p{font-size:14px}}</style>\n</head>', 1)
 # /general: reviews (sectie "sp") direct onder de cijferband (1 dec 2026)
@@ -371,6 +371,10 @@ assert len(_oldt) == 4
 for _o, _ic in zip(_oldt, _MC):
     _tick = _tick.replace(_o, '<span class="rb-it"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">' + _ic.replace('#F5EFEC', '#fff') + '</svg>', 1)
 ghtml = ghtml[:_ta2] + _tick + ghtml[_tb2:]
+# /general: "Try Risk-Free Today" springt naar de aanbodkeuze in de hero (1 dec 2026)
+assert ghtml.count('<h2 class="sel">') == 1
+ghtml = ghtml.replace('<h2 class="sel">', '<h2 class="sel" id="offer">', 1)
+ghtml = ghtml.replace('</head>', '<style>#offer{scroll-margin-top:90px}html{scroll-behavior:smooth}</style>\n</head>', 1)
 G_LIVE = LIVE_HEAD.replace(CFG, GCFG)
 G_ED = ED_HEAD.replace(CFG, GCFG).replace('JJ_REPO_PREFIX="cayenne/"', 'JJ_REPO_PREFIX="cayenne/general/"').replace('location.origin+"/cayenne"', 'location.origin+"/cayenne/general"')
 assert GCFG != CFG and G_ED != ED_HEAD
