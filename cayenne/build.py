@@ -327,8 +327,12 @@ for _o, _n in [('/cayenne/general/assets/uploads/gallery-feel.webp?v=1', '@@A'),
     _t = _t.replace(_o, _n)
 _t = _t.replace('@@A', '/cayenne/assets/gallery-vs.webp').replace('@@B', '/cayenne/general/assets/uploads/gallery-feel.webp?v=1').replace('@@C', '/cayenne/general/assets/uploads/gallery-why.webp?v=1').replace('@@D', '/cayenne/general/assets/uploads/gallery-review.webp?v=1')
 ghtml = ghtml[:_ta] + _t + ghtml[_tb:]
-# /general: 6 galerijfoto's op één rij
-ghtml = ghtml.replace('</head>', '<style>.thumbs{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:6px!important}</style>\n</head>', 1)
+# /general: vergelijking, Feel Like Yourself en review uit de galerij (1 dec 2026); 3 foto's blijven over
+for _src in ['/cayenne/assets/gallery-vs.webp', '/cayenne/general/assets/uploads/gallery-feel.webp?v=1', '/cayenne/general/assets/uploads/gallery-review.webp?v=1']:
+    _m = re.search(r'<div class="ed-pic th has-img" style="background-image:url\(' + re.escape(_src) + r'\)"><span class="slot-label">Photo [0-9a-z]+</span></div>', ghtml)
+    assert _m, _src
+    ghtml = ghtml[:_m.start()] + ghtml[_m.end():]
+ghtml = ghtml.replace('</head>', '<style>.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}</style>\n</head>', 1)
 # /general: grotere headline (lange titel mag over 2 lijnen)
 ghtml = ghtml.replace('</head>', '<style>.hero h1{font-size:37px!important;white-space:normal!important;line-height:1.05}@media(max-width:640px){.hero h1{font-size:29px!important}}</style>\n</head>', 1)
 GCFG = CFG.replace('"/cayenne/content.json"', '"/cayenne/general/content.json"').replace('JJ_ASSET_BASE="/cayenne/"', 'JJ_ASSET_BASE="/cayenne/general/"')
