@@ -61,6 +61,8 @@
   (function () {
     const thumbs = $$('.thumbs .th'), nav = $('.g-nav');
     if (!mainEl || !thumbs.length || ED) return;
+    // lege plaatshouder op de oude plek, zodat de tekstpaden uit de editor (div:nth-of-type) blijven kloppen
+    const ph = document.createElement('div'); ph.className = 'g-nav-ph'; ph.hidden = true; nav.parentNode.insertBefore(ph, nav);
     mainEl.appendChild(nav); mainEl.classList.add('g-has-nav');
     let cur = -1; // -1 = de hoofdfoto zelf
     window.__galReset = () => { cur = -1; thumbs.forEach((x) => x.classList.remove('on')); };
