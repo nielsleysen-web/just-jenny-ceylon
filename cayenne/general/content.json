@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T06:22:26.139Z",
+ "saved": "2026-12-01T06:22:44.798Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -216,6 +216,12 @@
    "path": "#top>div>div:nth-of-type(2)>div:nth-of-type(6)>div:nth-of-type(2)>span:nth-of-type(1)",
    "original": "Adam F.",
    "new": "Amanda F."
+  },
+  {
+   "section": "",
+   "path": "div:nth-of-type(1)>div>div:nth-of-type(1)>b",
+   "original": "EARLY BLACK FRIDAY",
+   "new": "CYBER WEEK GIFTS"
   }
  ],
  "images": [
