@@ -332,6 +332,18 @@ ghtml = ghtml.replace('</head>', '<style>.thumbs{grid-template-columns:repeat(6,
 # /general: grotere headline (lange titel mag over 2 lijnen)
 ghtml = ghtml.replace('</head>', '<style>.hero h1{font-size:37px!important;white-space:normal!important;line-height:1.05}@media(max-width:640px){.hero h1{font-size:29px!important}}</style>\n</head>', 1)
 GCFG = CFG.replace('"/cayenne/content.json"', '"/cayenne/general/content.json"').replace('JJ_ASSET_BASE="/cayenne/"', 'JJ_ASSET_BASE="/cayenne/general/"')
+# /general: "Not all cayenne"-sectie vervangen door een cijferband (1 dec 2026)
+_sa = ghtml.index('<section class="prob">'); _sb = ghtml.index('</section>', _sa) + len('</section>')
+_STATS = [('3,000 mg', 'Of cayenne pepper in every serving, not a sprinkle of dry powder'),
+          ('30&times;', 'More capsaicin per serving than typical supermarket cayenne capsules (3 mg vs ~0.1 mg)'),
+          ('12-in-1', 'Cayenne plus grape seed, hawthorn, beetroot, turmeric, black pepper and vitamin D3+K2 in one softgel'),
+          ('928', 'Verified customer reviews on Trustpilot, rated Excellent')]
+_SHIELD = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 4.5 5.6v5.6c0 4.6 3.1 8.6 7.5 10 4.4-1.4 7.5-5.4 7.5-10V5.6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg>'
+ghtml = ghtml[:_sa] + ('<section class="st-band">' + slot('ed-img st-bg has-img', 'Photo', ' style="background-image:url(/cayenne/general/assets/uploads/stats-bg.webp)"')
+    + '<div class="wrap st-grid"><div class="st-nums">' + ''.join(f'<div class="st-n"><b>{n}</b><p>{t}</p></div>' for n, t in _STATS)
+    + '</div><div class="st-side"><h2>What Makes Just Jenny Different</h2><a class="st-cta" href="#top">Try Risk-Free Today</a><p class="st-g">' + _SHIELD
+    + '<span>90-day money back guarantee</span></p></div></div></section>') + ghtml[_sb:]
+ghtml = ghtml.replace('</head>', '<style>.st-band{position:relative;overflow:hidden;color:#fff;padding:88px 0;background:#6B1A18}.st-band .st-bg{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0;border-radius:0}.st-band:after{content:"";position:absolute;inset:0;background:rgba(92,20,19,.84);z-index:1;pointer-events:none}.st-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}.st-nums{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}.st-n{padding:22px 0}.st-n:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.28)}.st-n b{display:block;font-size:54px;line-height:1;font-weight:800;letter-spacing:-1px;margin-bottom:12px}.st-n p{margin:0;font-size:16px;line-height:1.45;color:#FBE3DF}.st-side{text-align:center}.st-side h2{margin:0 0 30px;font-size:40px;line-height:1.15;font-weight:700;color:#fff}.st-cta{display:block;background:#fff;color:#16100F;font-size:20px;font-weight:600;text-decoration:none;padding:20px 24px;border-radius:999px}.st-cta:hover{background:#FBE7C4}.st-g{display:flex;align-items:center;justify-content:center;gap:8px;margin:16px 0 0;font-size:14px;color:#FBE3DF}.st-g svg{width:17px;height:17px}@media(max-width:900px){.st-band{padding:52px 0}.st-grid{grid-template-columns:1fr;gap:8px}.st-side{display:contents}.st-side h2{order:-1;font-size:29px;margin:0 0 6px;text-align:center}.st-cta{margin-top:18px}.st-g{margin-bottom:0}.st-nums{column-gap:18px}.st-n b{font-size:36px;margin-bottom:8px}.st-n p{font-size:14px}}</style>\n</head>', 1)
 G_LIVE = LIVE_HEAD.replace(CFG, GCFG)
 G_ED = ED_HEAD.replace(CFG, GCFG).replace('JJ_REPO_PREFIX="cayenne/"', 'JJ_REPO_PREFIX="cayenne/general/"').replace('location.origin+"/cayenne"', 'location.origin+"/cayenne/general"')
 assert GCFG != CFG and G_ED != ED_HEAD

@@ -45,70 +45,6 @@
    "new": "\"I thought that these capsaicin soft gels were going to give me stomach issues, reflux, or give a burning feeling down my throat. But 2 weeks in and it doesn't burn, taste spicy or gives me stomach issues. Been using for 2 months now.\""
   },
   {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>h2",
-   "original": "DIABETES IS SHUTTING DOWN YOUR CIRCULATION",
-   "new": "NOT ALL CAYENNE IS CREATED EQUAL"
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>p",
-   "original": "Cold feet, numb hands, and constant fatigue aren't just part of having diabetes.",
-   "new": "Here's what most cayenne brands won't tell you: the form and the dose decide whether it does anything at all."
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>div>div:nth-of-type(1)>p",
-   "original": "",
-   "new": "Supermarket cayenne capsules: only ~0.1mg capsaicin. Dry, ground-up pepper powder, and most of it passes straight through you.",
-   "html": "<b>Supermarket cayenne capsules: only ~0.1mg capsaicin.</b> Dry, ground-up pepper powder, and most of it passes straight through you."
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>div>div:nth-of-type(2)>p",
-   "original": "",
-   "new": "\"Premium\" mass-market brands: only ~0.2mg capsaicin. A nicer label, but the same dry powder inside, often with that burning reflux.",
-   "html": "<b>\"Premium\" mass-market brands: only ~0.2mg capsaicin.</b> A nicer label, but the same dry powder inside, often with that burning reflux."
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>div>div:nth-of-type(3)>p",
-   "original": "",
-   "new": "Standard cayenne extract: ~0.5mg capsaicin. Stronger, but without a fat carrier your body absorbs very little of it.",
-   "html": "<b>Standard cayenne extract: ~0.5mg capsaicin.</b> Stronger, but without a fat carrier your body absorbs very little of it."
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>div>div:nth-of-type(4)>p",
-   "original": "",
-   "new": "Just Jenny: 3mg capsaicin per serving. A concentrated 12:1 liquid extract in MCT oil, plus black pepper for better absorption. No burn. No reflux.",
-   "html": "<b>Just Jenny: 3mg capsaicin per serving.</b> A concentrated 12:1 liquid extract in MCT oil, plus black pepper for better absorption. No burn. No reflux."
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>div>div:nth-of-type(1)>span",
-   "original": "1",
-   "new": "✕"
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>div>div:nth-of-type(2)>span",
-   "original": "2",
-   "new": "✕"
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>div>div:nth-of-type(3)>span",
-   "original": "3",
-   "new": "✕"
-  },
-  {
-   "section": "NOT ALL CAYENNE IS CREATED EQUAL",
-   "path": "section:nth-of-type(2)>div>div>div:nth-of-type(4)>span",
-   "original": "4",
-   "new": "✓"
-  },
-  {
    "section": "SUPPORT CIRCULATION",
    "path": "section:nth-of-type(3)>div>div>div:nth-of-type(1)>div>div:nth-of-type(1)>p",
    "original": "Cayenne's capsaicin helps open the tiny capillaries in your feet and fingers, where blood barely gets through.",
@@ -287,91 +223,67 @@
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#14",
+   "key": ".ed-img#11",
    "label": "Customer photo 1",
    "src": "/cayenne/assets/uploads/ed-img-14.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#15",
+   "key": ".ed-img#12",
    "label": "Customer photo 2",
    "src": "/cayenne/assets/uploads/ed-img-15.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#16",
+   "key": ".ed-img#13",
    "label": "Customer photo 3",
    "src": "/cayenne/assets/uploads/ed-img-16.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#17",
+   "key": ".ed-img#14",
    "label": "Customer photo 4",
    "src": "/cayenne/assets/uploads/ed-img-17.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#18",
+   "key": ".ed-img#15",
    "label": "Customer photo 5",
    "src": "/cayenne/assets/uploads/ed-img-18.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#19",
+   "key": ".ed-img#16",
    "label": "Customer photo 6",
    "src": "/cayenne/assets/uploads/ed-img-19.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#20",
+   "key": ".ed-img#17",
    "label": "Customer photo 7",
    "src": "/cayenne/assets/uploads/ed-img-20.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#21",
+   "key": ".ed-img#18",
    "label": "Customer photo 8",
    "src": "/cayenne/assets/uploads/ed-img-21.webp?v=mwka23c3",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#5",
-   "label": "Just Jenny (vergelijking)",
-   "src": "/cayenne/assets/support.webp",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#2",
-   "label": "Vergelijking 1",
-   "src": "assets/uploads/cmp-1.webp?v=2",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#3",
-   "label": "Vergelijking 2",
-   "src": "assets/uploads/cmp-2.webp?v=2",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#4",
-   "label": "Vergelijking 3",
-   "src": "assets/uploads/cmp-3.webp?v=2",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#62",
+   "key": ".ed-img#59",
    "label": "Timeline 1",
    "src": "assets/uploads/tl-1.webp?v=1",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#63",
+   "key": ".ed-img#60",
    "label": "Timeline 2",
    "src": "assets/uploads/tl-2.webp?v=1",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#66",
+   "key": ".ed-img#63",
    "label": "Overall Energy Levels",
    "src": "assets/uploads/rb-energy.webp?v=1",
    "type": "image/webp"
