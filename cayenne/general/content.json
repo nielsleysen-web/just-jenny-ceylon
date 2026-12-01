@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T07:40:42.960Z",
+ "saved": "2026-12-01T07:44:35.589Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -59,8 +59,8 @@
   {
    "section": "Verified customer reviews",
    "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(1)",
-   "original": "\"I thought, another wonder supplement, yea right... but around the two-week mark I noticed that I stopped wearing socks in bed and my hands got their feeling back! And I stopped drinking cups of coffee to survive my crash after 2pm. It's easy to use, I simply take 2 each morning with my coffee.\"",
-   "new": "\"I thought, another wonder supplement, yea right... but around the two-week mark I noticed that my energy was getting back! I stopped going for another coffee aft er 2pm to survive my crash. It's easy to use, I simply take 2 each morning with my coffee.\""
+   "original": "\"I thought, another wonder supplement, yea right... but around the two-week mark I noticed that my energy was getting back! I stopped going for another coffee aft er 2pm to survive my crash. It's easy to use, I simply take 2 each morning with my coffee.\"",
+   "new": "For years my clothes were starting to feel more. No matter how clean I ate, how much water I drank, how much I went for walks, I kept gaining weight. Then my doctor took my A1C, it as 5.7 and he said I was pre-diabetic. Since starting with Just Jenny, my numbers started decreasing. And my stubborn belly almost started shrinking! I can take it with my current medication and for the first time in a long time, I feel confident going to the gym!"
   },
   {
    "section": "Verified customer reviews",
@@ -393,6 +393,18 @@
    "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(4)>div>p",
    "original": "Cayenne Pepper compounds are fat soluble. MCT oil acts as a carrier, helping the 3,000 mg equivalent Cayenne Pepper extract absorb efficiently instead of passing through unused.",
    "new": "The liver cells can absorb the sugar better again and our pancreas needs to produce less insulin."
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>h3",
+   "original": "Steadier Energy, Warmer Hands",
+   "new": "For years my..."
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(2)",
+   "original": "Rob G.",
+   "new": "Suzy G."
   }
  ],
  "images": [
