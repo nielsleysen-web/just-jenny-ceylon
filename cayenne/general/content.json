@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T09:22:24.585Z",
+ "saved": "2026-12-01T09:31:53.071Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -614,14 +614,14 @@
   },
   {
    "key": ".ed-img#20",
-   "label": "Timeline 2",
-   "src": "assets/uploads/tl-2.webp?v=1",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-20.webp?v=mx4hzqdz",
    "type": "image/webp"
   },
   {
    "key": ".ed-img#23",
-   "label": "Overall Energy Levels",
-   "src": "assets/uploads/rb-energy.webp?v=1",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-23.webp?v=mx4hzqdz",
    "type": "image/webp"
   },
   {
@@ -640,6 +640,18 @@
    "key": ".ed-img#21",
    "label": "Timeline 3",
    "src": "assets/uploads/tl-3.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#22",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-22.webp?v=mx4hzqdz",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#25",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-25.webp?v=mx4hzqdz",
    "type": "image/webp"
   }
  ]
