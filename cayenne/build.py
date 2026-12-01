@@ -363,6 +363,14 @@ for _o, _ic in zip(_old, _MC):
     _cards = _cards.replace(_o, '<div class="card"><span class="mc-tile"><svg class="mc-ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">' + _ic + '</svg></span>', 1)
 ghtml = ghtml[:_ca] + _cards + ghtml[_cb:]
 ghtml = ghtml.replace('</head>', '<style>.red .card .mc-tile{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:#F5EFEC;margin:0 0 16px;color:#7B2B26}.red .card svg.mc-ic{width:28px!important;height:28px!important;margin:0!important;display:block}@media(max-width:640px){.red .card .mc-tile{width:44px;height:44px}.red .card svg.mc-ic{width:24px!important;height:24px!important}}</style>\n</head>', 1)
+# /general: zelfde 4 mechanisme-icoontjes in de tickerbalk onder "Real Benefits" (1 dec 2026)
+_ta2 = ghtml.index('<div class="rb-tick">'); _tb2 = ghtml.index('</section>', _ta2)
+_tick = ghtml[_ta2:_tb2]
+_oldt = re.findall(r'<span class="rb-it"><svg.*?</svg>', _tick)
+assert len(_oldt) == 4
+for _o, _ic in zip(_oldt, _MC):
+    _tick = _tick.replace(_o, '<span class="rb-it"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">' + _ic.replace('#F5EFEC', '#fff') + '</svg>', 1)
+ghtml = ghtml[:_ta2] + _tick + ghtml[_tb2:]
 G_LIVE = LIVE_HEAD.replace(CFG, GCFG)
 G_ED = ED_HEAD.replace(CFG, GCFG).replace('JJ_REPO_PREFIX="cayenne/"', 'JJ_REPO_PREFIX="cayenne/general/"').replace('location.origin+"/cayenne"', 'location.origin+"/cayenne/general"')
 assert GCFG != CFG and G_ED != ED_HEAD
