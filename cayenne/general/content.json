@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T08:30:31.768Z",
+ "saved": "2026-12-01T09:20:53.656Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -609,7 +609,7 @@
   {
    "key": ".ed-img#59",
    "label": "Timeline 1",
-   "src": "assets/uploads/tl-1.webp?v=2",
+   "src": "assets/uploads/tl-1.webp?v=1",
    "type": "image/webp"
   },
   {
@@ -640,6 +640,12 @@
    "key": ".ed-img#61",
    "label": "Timeline 3",
    "src": "assets/uploads/tl-3.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#20",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-20.webp?v=mx4hllv3",
    "type": "image/webp"
   }
  ]
