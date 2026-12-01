@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T06:26:54.664Z",
+ "saved": "2026-12-01T06:27:49.902Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -240,6 +240,12 @@
    "path": "#top>div>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(5)>span",
    "original": "Sensitive Stomach",
    "new": "No Burning"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>h2",
+   "original": "EARLY BLACK FRIDAY SALE LIVE",
+   "new": "CYBER WEEK SALE"
   }
  ],
  "images": [
