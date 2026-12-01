@@ -337,7 +337,9 @@ _t0 = ghtml.index('<div class="ed-pic th', ghtml.index('<div class="thumbs">'))
 ghtml = ghtml[:_t0] + '<div class="ed-pic th has-img" style="background-image:url(/cayenne/general/assets/uploads/gallery-a1c.webp?v=1)"><span class="slot-label">Photo 0</span></div>' + ghtml[_t0:]
 _tm = ghtml.index('<div class="ed-pic th has-img" style="background-image:url(/cayenne/assets/gallery-madefor.webp)">')
 ghtml = ghtml[:_tm] + '<div class="ed-pic th has-img" style="background-image:url(/cayenne/general/assets/uploads/gallery-amanda.webp?v=1)"><span class="slot-label">Photo 0b</span></div>' + ghtml[_tm:]
-ghtml = ghtml.replace('</head>', '<style>.thumbs{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:8px!important}</style>\n</head>', 1)
+_tw = ghtml.index('<div class="ed-pic th has-img" style="background-image:url(/cayenne/general/assets/uploads/gallery-why.webp?v=1)">')
+ghtml = ghtml[:_tw] + ''.join('<div class="ed-pic th has-img" style="background-image:url(/cayenne/general/assets/uploads/' + _f + '?v=1)"><span class="slot-label">' + _l + '</span></div>' for _f, _l in [('gallery-softgel.webp', 'Photo 0c'), ('gallery-stats.webp', 'Photo 0d')]) + ghtml[_tw:]
+ghtml = ghtml.replace('</head>', '<style>.thumbs{grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:6px!important}</style>\n</head>', 1)
 # /general: grotere headline (lange titel mag over 2 lijnen)
 ghtml = ghtml.replace('</head>', '<style>.hero h1{font-size:37px!important;white-space:normal!important;line-height:1.05}@media(max-width:640px){.hero h1{font-size:29px!important}}</style>\n</head>', 1)
 GCFG = CFG.replace('"/cayenne/content.json"', '"/cayenne/general/content.json"').replace('JJ_ASSET_BASE="/cayenne/"', 'JJ_ASSET_BASE="/cayenne/general/"')
