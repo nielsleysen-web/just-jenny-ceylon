@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-01T06:52:36.531Z",
+ "saved": "2026-12-01T06:55:15.836Z",
  "texts": [
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -35,8 +35,8 @@
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
    "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(3)>div>p",
-   "original": "Warmth in the first few days. Feeling can return to numb extremities around weeks 2-4. Crashes ease by weeks 6-8.",
-   "new": "You will feel a slight change in the first few days. We recommend to keep using it for at least 2 weeks consistently to feel the results."
+   "original": "You will feel a slight change in the first few days. We recommend to keep using it for at least 2 weeks consistently to feel the results.",
+   "new": "No, because the capsaicin is dissolved in MCT oil, in a sealed softgel.\nCapsaicin dissolves in fat.\nThe oil holds and coats it, allowing it to be absorbed gradually with the oil instead of ending up as a powder on your stomach lining."
   },
   {
    "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
@@ -253,6 +253,24 @@
    "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(1)>summary>span:nth-of-type(1)",
    "original": "What does this formula support?",
    "new": "Clinically supported ingredients"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(2)>summary>span:nth-of-type(1)",
+   "original": "How many do I take?",
+   "new": "How does it work?"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(2)>div>p",
+   "original": "Take 2 softgels daily with a glass of water.",
+   "new": "Capsaicin binds to the TRPV1 receptors in your belly fat, releasing the stored fat so your body can burn it.\n\n\nTurmeric calms the inflammation your belly fat sends to your liver, so your cells take in sugar normally again and your pancreas stops overproducing insulin.\n\n\nVitamin D3 helps your cells respond to insulin again.\n\n\nThe result: no more sugar spikes, energy dips or cravings, and no new fat piling up around your belly."
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(3)>summary>span:nth-of-type(1)",
+   "original": "How long before I notice something?",
+   "new": "Does it burn?"
   }
  ],
  "images": [
