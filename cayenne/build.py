@@ -318,7 +318,7 @@ ghtml = ghtml[:_a] + _ul + ghtml[_b:]
 ghtml = ghtml.replace('</head>', '<style>.bens-ck{grid-template-columns:1fr 1fr!important;gap:13px 14px!important}.bens-ck svg.bi{width:22px!important;height:22px!important}@media(min-width:1200px){.bens-ck{grid-template-columns:repeat(3,auto)!important;justify-content:space-between;padding:14px 14px!important}.bens-ck li{white-space:nowrap;font-size:14px!important;gap:7px!important}.bens-ck svg.bi{width:20px!important;height:20px!important}}.bens-ck li{align-items:center}@media(max-width:640px){.bens-ck{grid-template-columns:1fr 1fr!important;justify-content:stretch;gap:12px 10px!important;padding:13px 12px!important}.bens-ck li{font-size:13.5px!important;gap:8px!important}.bens-ck svg.bi{width:21px!important;height:21px!important}}</style>\n</head>', 1)
 # /general: eigen hoofdfoto in de hero (24 nov 2026)
 assert '/cayenne/assets/gallery-product-2.webp' in ghtml
-ghtml = ghtml.replace('/cayenne/assets/gallery-product-2.webp', '/cayenne/general/assets/uploads/hero-main.webp?v=1')
+ghtml = ghtml.replace('/cayenne/assets/gallery-product-2.webp', '/cayenne/general/assets/uploads/hero-main.webp?v=2')
 # /general: volgorde galerij = verpakking, kenmerken, vergelijking, Feel Like Yourself, Why Just Jenny, review
 _ta = ghtml.index('<div class="thumbs">'); _tb = ghtml.index('</div></div>', _ta) if False else ghtml.index('Photo 5', _ta) + 40
 _t = ghtml[_ta:_tb]
@@ -332,7 +332,12 @@ for _src in ['/cayenne/assets/gallery-vs.webp', '/cayenne/general/assets/uploads
     _m = re.search(r'<div class="ed-pic th has-img" style="background-image:url\(' + re.escape(_src) + r'\)"><span class="slot-label">Photo [0-9a-z]+</span></div>', ghtml)
     assert _m, _src
     ghtml = ghtml[:_m.start()] + ghtml[_m.end():]
-ghtml = ghtml.replace('</head>', '<style>.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}</style>\n</head>', 1)
+# /general: nieuwe tweede foto (A1C / belly fat) direct na de hoofdfoto (1 dec 2026)
+_t0 = ghtml.index('<div class="ed-pic th', ghtml.index('<div class="thumbs">'))
+ghtml = ghtml[:_t0] + '<div class="ed-pic th has-img" style="background-image:url(/cayenne/general/assets/uploads/gallery-a1c.webp?v=1)"><span class="slot-label">Photo 0</span></div>' + ghtml[_t0:]
+_tm = ghtml.index('<div class="ed-pic th has-img" style="background-image:url(/cayenne/assets/gallery-madefor.webp)">')
+ghtml = ghtml[:_tm] + '<div class="ed-pic th has-img" style="background-image:url(/cayenne/general/assets/uploads/gallery-amanda.webp?v=1)"><span class="slot-label">Photo 0b</span></div>' + ghtml[_tm:]
+ghtml = ghtml.replace('</head>', '<style>.thumbs{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:8px!important}</style>\n</head>', 1)
 # /general: grotere headline (lange titel mag over 2 lijnen)
 ghtml = ghtml.replace('</head>', '<style>.hero h1{font-size:37px!important;white-space:normal!important;line-height:1.05}@media(max-width:640px){.hero h1{font-size:29px!important}}</style>\n</head>', 1)
 GCFG = CFG.replace('"/cayenne/content.json"', '"/cayenne/general/content.json"').replace('JJ_ASSET_BASE="/cayenne/"', 'JJ_ASSET_BASE="/cayenne/general/"')

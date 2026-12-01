@@ -553,7 +553,7 @@
  ],
  "images": [
   {
-   "key": ".ed-pic#7",
+   "key": ".ed-pic#9",
    "label": "ed-pic",
    "src": "/cayenne/assets/uploads/ed-pic-9.webp?v=mwk0j0ei",
    "type": "image/webp"
@@ -625,13 +625,13 @@
    "type": "image/webp"
   },
   {
-   "key": ".ed-pic#2",
+   "key": ".ed-pic#4",
    "label": "Kenmerken (galerij)",
    "src": "assets/uploads/gallery-features.webp?v=1",
    "type": "image/webp"
   },
   {
-   "key": ".ed-pic#13",
+   "key": ".ed-pic#15",
    "label": "ed-pic",
    "src": "assets/uploads/ed-pic-16.webp?v=mwu6lge9",
    "type": "image/webp"
