@@ -15,6 +15,7 @@
     const counts = {}, out = new Map();
     document.querySelectorAll(DROP_SEL).forEach(el => {
       if (el.parentElement && el.parentElement.closest(IMG_SEL)) return;
+      if (el.closest('.sp-clone, .rb-clone')) return; // kopieën van de reviewband tellen niet mee, zo zijn live en editor gelijk genummerd
       const sel = DROP_SEL.split(',').find(s => el.matches(s.trim())).trim();
       counts[sel] = (counts[sel] || 0) + 1;
       const key = sel + '#' + counts[sel];
