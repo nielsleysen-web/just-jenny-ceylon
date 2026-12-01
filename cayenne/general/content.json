@@ -9,7 +9,7 @@
   },
   {
    "section": "Selected customer reviews",
-   "path": "section:nth-of-type(5)>div:nth-of-type(1)>p:nth-of-type(2)",
+   "path": "section:nth-of-type(3)>div:nth-of-type(1)>p:nth-of-type(2)",
    "original": "Individual results vary.",
    "new": ""
   },
@@ -46,31 +46,31 @@
   },
   {
    "section": "SUPPORT CIRCULATION",
-   "path": "section:nth-of-type(3)>div>div>div:nth-of-type(1)>div>div:nth-of-type(1)>p",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(1)>p",
    "original": "Cayenne's capsaicin helps open the tiny capillaries in your feet and fingers, where blood barely gets through.",
    "new": "Cayenne's capsaicin helps open the tiny capillaries so the blood can flow again to support your body."
   },
   {
    "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
-   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>p",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>p",
    "original": "Capsaicin from high-Scoville cayenne helps blood get through to the small capillaries in your feet and fingers.",
    "new": "Capsaicin from high-Scoville cayenne helps blood get through to the small capillaries through your entire body."
   },
   {
    "section": "Verified customer reviews",
-   "path": "section:nth-of-type(5)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(1)",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(1)",
    "original": "\"I thought, another wonder supplement, yea right... but around the two-week mark I noticed that I stopped wearing socks in bed and my hands got their feeling back! And I stopped drinking cups of coffee to survive my crash after 2pm. It's easy to use, I simply take 2 each morning with my coffee.\"",
    "new": "\"I thought, another wonder supplement, yea right... but around the two-week mark I noticed that my energy was getting back! I stopped going for another coffee aft er 2pm to survive my crash. It's easy to use, I simply take 2 each morning with my coffee.\""
   },
   {
    "section": "Verified customer reviews",
-   "path": "section:nth-of-type(5)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>h3",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>h3",
    "original": "I Can Finally Sleep Without Wearing Socks!!",
    "new": "Because of my sensitive stomach..."
   },
   {
    "section": "Verified customer reviews",
-   "path": "section:nth-of-type(5)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>p:nth-of-type(1)",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>p:nth-of-type(1)",
    "original": "\"I used to sleep with socks because my feet became so cold during the night. But over the last few weeks I stopped wearing them in bed!! My feet and also my hands feel a lot warmer, my husband doesn't say they feel like a fridge anymore. I feel like they also have more feeling compared to a month ago... It's hard to explain but it feels like I finally got something back I felt like I lost. Love that it's without any chemicals or additives.\"",
    "new": "\"I used to hate taking supplements, especially with my sensitive stomach. But over the last few weeks I noticed I could use something for my energy levels and to support my heart and artery health. I started taking these every morning and no reflux, no burning feeling, no stomach issues! I finally got something back I felt like I lost. Love that it's without any chemicals or additives.\""
   },
@@ -210,7 +210,7 @@
   },
   {
    "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
-   "path": "section:nth-of-type(3)>div>div>div:nth-of-type(1)>h2",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>h2",
    "original": "SUPPORT CIRCULATION",
    "new": "WHY THIS CAYENNE PEPPER FORMULA WORKS"
   },
@@ -222,7 +222,7 @@
   },
   {
    "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
-   "path": "section:nth-of-type(3)>div>div>div:nth-of-type(1)>p",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>p",
    "original": "7 botanicals, each chosen for what it does inside your vessels.",
    "new": "7 botanicals, each chosen to support your A1C and remove your insulin resistance belly"
   }
@@ -235,49 +235,49 @@
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#11",
+   "key": ".ed-img#3",
    "label": "Customer photo 1",
    "src": "/cayenne/assets/uploads/ed-img-14.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#12",
+   "key": ".ed-img#4",
    "label": "Customer photo 2",
    "src": "/cayenne/assets/uploads/ed-img-15.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#13",
+   "key": ".ed-img#5",
    "label": "Customer photo 3",
    "src": "/cayenne/assets/uploads/ed-img-16.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#14",
+   "key": ".ed-img#6",
    "label": "Customer photo 4",
    "src": "/cayenne/assets/uploads/ed-img-17.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#15",
+   "key": ".ed-img#7",
    "label": "Customer photo 5",
    "src": "/cayenne/assets/uploads/ed-img-18.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#16",
+   "key": ".ed-img#8",
    "label": "Customer photo 6",
    "src": "/cayenne/assets/uploads/ed-img-19.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#17",
+   "key": ".ed-img#9",
    "label": "Customer photo 7",
    "src": "/cayenne/assets/uploads/ed-img-20.webp?v=mwk9w7g0",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#18",
+   "key": ".ed-img#10",
    "label": "Customer photo 8",
    "src": "/cayenne/assets/uploads/ed-img-21.webp?v=mwka23c3",
    "type": "image/webp"
