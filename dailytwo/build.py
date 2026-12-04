@@ -46,6 +46,18 @@ src = src.replace('</head>', _css + '</head>', 1)
 _js = "$('#mn').onclick=()=>$('#md').showModal();$('#bg').onclick=()=>$('#cd').showModal();"
 assert _js in src
 src = src.replace(_js, '', 1)
+# Prijzen (4 dec 2026): Buy 1 $29.95 (was $60), Buy 2 $54.95 (was $120), Buy 3 $74.95 (was $180). Kortingspercentage wordt uitgerekend.
+for _o, _n in [('prices:{1:39.95,2:null,3:null}', 'prices:{1:29.95,2:54.95,3:74.95}'), ('was:{1:null,2:null,3:null}', 'was:{1:60,2:120,3:180}')]:
+    assert _o in src, _o
+    src = src.replace(_o, _n, 1)
+for _q in '123':
+    _o = f'<b data-price="{_q}"></b>'
+    assert _o in src
+    src = src.replace(_o, f'<em class="sv" data-save="{_q}"></em>' + _o, 1)
+_fill = "$$('[data-price]').forEach(e=>e.textContent=m(P[e.dataset.price]));"
+assert _fill in src
+src = src.replace(_fill, _fill + "$$('[data-save]').forEach(e=>{const q=e.dataset.save,w=CFG.was[q],p=P[q];e.textContent=(w&&p)?'Save '+Math.floor((1-p/w)*100)+'%':''});", 1)
+src = src.replace('</head>', '<style>.bp .sv{display:block;font-style:normal;font-weight:800;font-size:13px;color:#FF7A52;letter-spacing:.02em;margin-bottom:2px}</style>\n</head>', 1)
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>The Daily Two | Just Jenny</title>', '<title>The Daily Two – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
