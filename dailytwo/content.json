@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-04T08:33:59.460070+00:00",
+ "saved": "2026-12-04T09:32:05.650906+00:00",
  "texts": [
   {
    "section": "The Daily Two",
@@ -36,6 +36,25 @@
    "path": "main>div>div:nth-of-type(2)>ul>li:nth-of-type(4)>span",
    "original": "Taken from within, no messy creams",
    "new": "Reduces swelling in 24 hours"
+  },
+  {
+   "section": "Why",
+   "path": "main>section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "What pregnancy leaves behind",
+   "new": "Childbirth Hemorrhoids"
+  },
+  {
+   "section": "Why",
+   "path": "main>section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(2)>h2",
+   "original": "It was never about willpower",
+   "new": "Why your hemorrhoids show up after childbirth"
+  },
+  {
+   "section": "Why",
+   "path": "main>section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(2)",
+   "original": "You were told to eat fiber and buy a cream.",
+   "new": "Most women after childbirth are told to live with it, or use creams and suppositories.\n\nCreams do nothing to drain the blood in your anal cushions. You need to contract the vein wall to drain the accumulated blood.\n\nThe fibers around your pillows are torn from the constant pushing during your delivery. Until you have reinforced the elasticity of the fibers around your anal cushions, your hemorrhoids will remain present.",
+   "html": "Most women after childbirth are told to live with it, or use creams and suppositories.<br><br>Creams do nothing to drain the blood in your anal cushions. You need to contract the vein wall to drain the accumulated blood.<br><br>The fibers around your pillows are torn from the constant pushing during your delivery. Until you have reinforced the elasticity of the fibers around your anal cushions, your hemorrhoids will remain present."
   }
  ],
  "images": []
