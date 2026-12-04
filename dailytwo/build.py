@@ -102,6 +102,13 @@ src = src.replace('</head>', '<style>.pms{list-style:none;margin:14px 0 0!import
 for _q in '123':
     _rep(f'<span class="bots n{_q}">', f'<span class="bots n{_q} ed-img">')
 src = src.replace('</head>', '<style>.bots.ed-img{background:center/contain no-repeat;min-height:64px}.bots.has-img>*{visibility:hidden}</style>\n</head>', 1)
+# Garantiekaart optie B (donker blok) + nieuwe tekst; timer 10 uur per bezoeker (4 dec 2026)
+_GO = '<div class="gua "><h3><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9.5C7.500 20 4 17 4 12V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg>90‑Day Money‑Back Guarantee</h3><p>Take it for 90 days. If it isn’t for you, write to us and we refund the product price. You don’t have to explain why.</p></div>'
+_GN = '<div class="gua gb"><span class="gb-t">Risk-free</span><h3>90-Day Money-Back Guarantee</h3><p>If your hemorrhoids don\'t shrink, the pain doesn\'t go away, or your bathroom trips don\'t get shorter, <b>we pay you back. No questions asked.</b></p></div>'
+_rep(_GO, _GN, 2)
+src = src.replace('</head>', '<style>.gua.gb,.exp .gua.gb{background:#15174A;color:#fff;border-radius:16px;padding:22px 24px;position:relative;overflow:hidden}.exp .gua.gb{box-shadow:0 0 0 2px #ffffff33}.gb .gb-t{display:inline-block;background:#FFDF6B;color:#15174A;font:800 12px/1 Figtree,Arial;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:7px;margin-bottom:12px}.gb h3{color:#fff;font-size:23px;margin-bottom:8px;display:block}.gb p{color:#D5D8F5;font-size:16px;line-height:1.5;position:relative;z-index:1}.gb p b{color:#FFDF6B}.gb:after{content:"90";position:absolute;right:-6px;bottom:-38px;font:600 140px/1 Fraunces,Georgia;color:#ffffff10}@media(max-width:767px){.gb h3{font-size:21px}}</style>\n</head>', 1)
+_rep("function tick(){if(!CFG.saleEnds)return;let s=Math.max(0,(new Date(CFG.saleEnds)-Date.now())/1000|0);",
+     "function tick(){let E=CFG.saleEnds?new Date(CFG.saleEnds).getTime():null;if(!E){try{E=+localStorage.getItem('jj-dt-deadline');if(!E||E<Date.now()-36e5){E=Date.now()+36e6;localStorage.setItem('jj-dt-deadline',E)}}catch(x){E=Date.now()+36e6}}let s=Math.max(0,(E-Date.now())/1000|0);")
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>The Daily Two | Just Jenny</title>', '<title>The Daily Two – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
