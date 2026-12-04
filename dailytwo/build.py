@@ -58,6 +58,46 @@ _fill = "$$('[data-price]').forEach(e=>e.textContent=m(P[e.dataset.price]));"
 assert _fill in src
 src = src.replace(_fill, _fill + "$$('[data-save]').forEach(e=>{const q=e.dataset.save,w=CFG.was[q],p=P[q];e.textContent=(w&&p)?'Save '+Math.floor((1-p/w)*100)+'%':''});", 1)
 src = src.replace('</head>', '<style>.bp .sv{display:block;font-style:normal;font-weight:800;font-size:13px;color:#FF7A52;letter-spacing:.02em;margin-bottom:2px}</style>\n</head>', 1)
+# Cadeaus, badges en verzendregel (4 dec 2026)
+def _rep(o, n, cnt=1):
+    global src
+    assert src.count(o) >= cnt, o
+    src = src.replace(o, n, cnt)
+_rep('<span class="bdg">Most popular</span>', '<span class="bdg">+1 FREE GIFT</span>')
+_rep('<span class="bn">Buy 2<em>+1 FREE GIFT</em></span>', '<span class="bn">Buy 2</span>')
+_rep('<span class="bc"><span class="top"><span class="bots n3">', '<span class="bc"><span class="bdg">+2 FREE GIFTS</span><span class="top"><span class="bots n3">')
+_rep('<span class="bn">Buy 3<em>+2 FREE GIFTS</em></span>', '<span class="bn">Buy 3</span>')
+_rep('<b>FREE Travel Box</b>', '<b>FREE Habit Tracker</b>')
+_rep('<b>FREE <span class="tbd">Gift 3</span></b>', '<b>FREE Secret Gift</b>')
+_rep('giftValue:{1:null,2:null}', 'giftValue:{1:null,2:29.95}')
+_rep("$$('[data-gv]').forEach(e=>e.textContent=m(CFG.giftValue[e.dataset.gv]));", "$$('[data-gv]').forEach(e=>e.textContent=CFG.giftValue[e.dataset.gv]==null?'':m(CFG.giftValue[e.dataset.gv]));")
+# fotovakjes voor de 3 cadeaus: de tekening blijft staan tot er in de editor een foto in gesleept wordt
+_ui = src.index('<div class="ui">'); _ue = src.index('<p class="stk', _ui)
+_box = src[_ui:_ue]
+import re as _re
+_n = [0]
+def _wrap(m_):
+    _n[0] += 1
+    return '<div class="u' + (m_.group(1) or '') + '" data-u="' + m_.group(2) + '"><div class="ed-img gimg">' + m_.group(3) + '</div>'
+_box = _re.sub(r'<div class="u( on)?" data-u="(\d)">(<svg.*?</svg>)', _wrap, _box)
+assert _n[0] == 3
+src = src[:_ui] + _box + src[_ue:]
+src = src.replace('</head>', '<style>.gimg{width:72px;height:60px;display:grid;place-items:center;background:center/contain no-repeat;border-radius:8px}.gimg.has-img>svg{display:none}@media(max-width:767px){.gimg{width:58px;height:50px}}</style>\n</head>', 1)
+_rep("if(CFG.shipsBy)$('#ship').textContent='In stock, ready to ship by '+CFG.shipsBy;", "$('#ship').textContent='In stock, ready to ship by '+(CFG.shipsBy||new Date().toLocaleDateString('en-US',{month:'long',day:'numeric'}));")
+# Galerij: sticky op desktop binnen de hero, en elke slide een fotovak (tekening blijft tot er een foto in staat) (4 dec 2026)
+_n2 = src.count('<div class="sld">')
+assert _n2 == 6
+src = src.replace('<div class="sld">', '<div class="sld ed-img">')
+src = src.replace('</head>', '<style>@media(min-width:768px){.gal{position:sticky;top:16px}}.sld.ed-img{background:center/cover no-repeat;border-radius:20px}.sld.has-img>*{visibility:hidden}.ths button.th-img>div{visibility:hidden}.ths button.th-img{background:center/cover no-repeat}</style>\n</head>', 1)
+_rep('</script></body>', ";(function(){const s=()=>{$$('.sld').forEach((e,i)=>{const b=ths[i];if(b&&e.classList.contains('has-img')){b.classList.add('th-img');b.style.backgroundImage=e.style.backgroundImage}})};s();new MutationObserver(s).observe(document.querySelector('.trk'),{attributes:true,subtree:true,attributeFilter:['class','style']})})();</script></body>")
+# Betaalbadges zoals op de cayenne-pagina, en de knop: "Add To Cart · prijs doorgestreept" + garantieregel (4 dec 2026)
+_ps = src.index('<div class="pay">'); _pe = src.index('</div></div>', _ps) + len('</div></div>')
+_PM = [('amex', 'American Express'), ('applepay', 'Apple Pay'), ('googlepay', 'Google Pay'), ('diners', 'Diners Club'), ('discover', 'Discover'), ('mastercard', 'Mastercard'), ('paypal', 'PayPal'), ('visa', 'Visa')]
+src = src[:_ps] + '<ul class="pms" aria-label="Accepted payment methods">' + ''.join(f'<li class="pc pc-{k}"><img src="/cayenne/assets/pay/{k}.svg" alt="{n}" loading="lazy"></li>' for k, n in _PM) + '</ul>' + src[_pe:]
+_rep("$('.atc').innerHTML='Add to cart • '+m(P[b])+' <s>'+m(CFG.was[b])+'</s>';",
+     "$('.atc').innerHTML='<span class=\"a1\">Add To Cart <i>&middot;</i> '+m(P[b])+(CFG.was[b]?' <s>'+m(CFG.was[b])+'</s>':'')+'</span><span class=\"a2\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z\" fill=\"currentColor\"/><path d=\"m8.6 12 2.4 2.4 4.4-4.6\" fill=\"none\" stroke=\"#3440CF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>90 Day Money-Back Guarantee</span>';")
+src = src.replace('</head>', '<style>.pms{list-style:none;margin:14px 0 0!important;padding:0;display:grid;grid-template-columns:repeat(8,1fr);gap:8px}.pc{aspect-ratio:1.5/1;background:#fff;border:1px solid #DCDCDC;border-radius:6px;display:grid;place-items:center;overflow:hidden}.pc img{display:block;max-width:74%;max-height:62%;width:auto;height:auto}.pc-amex{border-color:#2557D6;background:#2557D6}@media(max-width:767px){.pms{gap:5px}.pc{border-radius:5px}}'
+                    '.atc{padding:16px 12px 14px;line-height:1.2}.atc .a1{display:block;font-size:22px;font-weight:700}.atc .a1 i{font-style:normal;opacity:.7;margin:0 4px}.atc .a1 s{font-weight:600;opacity:.6;margin-left:6px}.atc .a2{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:6px;font-size:15px;font-weight:500;opacity:.9}@media(max-width:767px){.atc .a1{font-size:19px}.atc .a2{font-size:13.5px}}</style>\n</head>', 1)
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>The Daily Two | Just Jenny</title>', '<title>The Daily Two – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
