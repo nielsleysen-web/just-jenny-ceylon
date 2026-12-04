@@ -1,0 +1,658 @@
+{
+ "saved": "2026-12-01T09:33:11.585Z",
+ "texts": [
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(3)>span:nth-of-type(2)>span:nth-of-type(1)>span",
+   "original": "Save 70%",
+   "new": "Save 77%"
+  },
+  {
+   "section": "Selected customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(1)>p:nth-of-type(2)",
+   "original": "Individual results vary.",
+   "new": ""
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>h1",
+   "original": "JUST JENNY™ CARDIOVASCULAIR HEALTH CAYENNE PEPPER SOFTGELS",
+   "new": "JUST JENNY™ CAYENNE PEPPER SOFTGELS"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "A clean, cold-pressed formula built to support your body's natural blood circulation, widens the veins and increases the oxygen to the nerves and stabilizes the blood pressure. 94% notice a difference within two weeks.",
+   "new": "Restores insulin sensitivity to steady A1C, and calms the inflammation that stores belly fat."
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(1)>div>p",
+   "original": "It supports blood flow, opens the veins and reduces the vessel inflammation so your arteries can push the blood to where it belongs.",
+   "new": "Cayenne: lowers the insulin spike after eating and increases the fat burning procedure\nTurmeric: inhibits inflammation of belly fat.\nVitamin D3: supports how your cells respond to insulin.\nPanax ginseng: helps combat the energy slump after lunch.\nRed beet: improved blood circulation and energy.\nHawthorn: supports the heart and blood vessels.\nGrape seed extract: protects the blood vessel walls against damage caused by high sugar.\nBlack pepper: ensures that the other ingredients are better absorbed.",
+   "html": "<b>Cayenne: </b>lowers the insulin spike after eating and increases the fat burning procedure<br><b>Turmeric:</b> inhibits inflammation of belly fat.<br><b>Vitamin D3:</b> supports how your cells respond to insulin.<br><b>Panax ginseng:</b> helps combat the energy slump after lunch.<br><b>Red beet:</b> improved blood circulation and energy.<br><b>Hawthorn: </b>supports the heart and blood vessels.<br><b>Grape seed extract:</b> protects the blood vessel walls against damage caused by high sugar.<br><b>Black pepper:</b> ensures that the other ingredients are better absorbed."
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(3)>div>p",
+   "original": "You will feel a slight change in the first few days. We recommend to keep using it for at least 2 weeks consistently to feel the results.",
+   "new": "No, because the capsaicin is dissolved in MCT oil, in a sealed softgel.\nCapsaicin dissolves in fat.\nThe oil holds and coats it, allowing it to be absorbed gradually with the oil instead of ending up as a powder on your stomach lining."
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>div:nth-of-type(5)>p",
+   "original": "\"I thought that nerve damage couldn't be reversed, but these capsules actually removed the tingling feeling in my feet, and made them feel warm again. It doesn't burn, taste spicy or gives me stomach issues. Been using for 2 months now and I can finally sleep without having to wear socks to bed.\"",
+   "new": "\"I thought that these capsaicin soft gels were going to give me stomach issues, reflux, or give a burning feeling down my throat. But 2 weeks in and it doesn't burn, taste spicy or gives me stomach issues. Been using for 2 months now.\""
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(1)>p",
+   "original": "Cayenne's capsaicin helps open the tiny capillaries so the blood can flow again to support your body.",
+   "new": "Cayenne's capsaicin activates the TRPV1 receptors, so the fat stored in deep fat cells is released and your body can burn it."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>p",
+   "original": "Capsaicin from high-Scoville cayenne helps blood get through to the small capillaries through your entire body.",
+   "new": "Releases fat from deep fat cells."
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(1)",
+   "original": "For years my clothes were starting to feel more. No matter how clean I ate, how much water I drank, how much I went for walks, I kept gaining weight. Then my doctor took my A1C, it as 5.7 and he said I was pre-diabetic. Since starting with Just Jenny, my numbers started decreasing. And my stubborn belly almost started shrinking! I can take it with my current medication and for the first time in a long time, I feel confident going to the gym!",
+   "new": "For years my clothes were starting to feel more tight around my belly. No matter how clean I ate, how much water I drank, how much I went for walks, I kept gaining weight. Then my doctor took my A1C, it as 5.7 and he said I was pre-diabetic. Since starting with Just Jenny, my numbers started decreasing. And my stubborn belly almost started shrinking! I can take it with my current medication and for the first time in a long time, I feel confident going to the gym!"
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>h3",
+   "original": "Because of my sensitive stomach...",
+   "new": "I was skeptical..."
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>p:nth-of-type(1)",
+   "original": "\"I used to hate taking supplements, especially with my sensitive stomach. But over the last few weeks I noticed I could use something for my energy levels and to support my heart and artery health. I started taking these every morning and no reflux, no burning feeling, no stomach issues! I finally got something back I felt like I lost. Love that it's without any chemicals or additives.\"",
+   "new": "I was skeptical about another supplement because I'd tried so many and honestly, I didn’t believe it could move my belly. But my neighbor insisted these capsaicin soft gels were different because it's concentrated and in oil form instead of powder. After 8 weeks, my doctor noticed my A1C went from 6.1 to 5.6, he asked what I'd changed. I told him about the capsaicin soft gels and he said whatever I'm doing, keep it up. No stomach issues like the other brands gave me either."
+  },
+  {
+   "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>h3",
+   "original": "FIRST FEELING",
+   "new": "THE CRAVINGS DISAPPEAR"
+  },
+  {
+   "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "Capsaicin gets to work from the first softgel. Your arteries open up and their flexibility returns, you start feeling this throughout your entire body.",
+   "new": "Your insulin no longer spikes after every meal. So your body stores less belly fat, and you're not hungry all the time."
+  },
+  {
+   "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>h3",
+   "original": "ENERGY COMES BACK",
+   "new": "YOUR A1C NORMALIZES"
+  },
+  {
+   "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "The crash after 2pm, the brain fog that makes you forget what you were doing. All of this disappears, because the increase in blood circulation returned the overal energy levels.",
+   "new": "You go for a check-up and your A1C went from 6.1 to 5.7. Your stop feeling tired by 3 PM and the cravings disapper."
+  },
+  {
+   "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "Steadier energy, warm feeling through your body, lighter legs and a clearer head. Two softgels a day has become routine.",
+   "new": "You notice that your waistband starts to feel loose and you tuck in your shirt again, because the belly that used to stick out shrinks every week."
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(2)>summary>span:nth-of-type(1)>b",
+   "original": "Overal Energy Levels",
+   "new": "Releases the fat cells"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(2)>summary>span:nth-of-type(1)>span",
+   "original": "Returns the natural energy levels",
+   "new": "So that the fat cells can burn"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(2)>div>p",
+   "original": "The Cayenne Pepper softgels are designed to reopen your smallest blood vessels, so oxygen-rich blood can flow back to your cells and brain.",
+   "new": "Release the fat from the abdominal fat cells into the bloodstream so that the muscles can burn it."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(4)>div>p",
+   "original": "You will feel a slight change in the first few days. We recommend to keep using it for at least 2 weeks consistently to feel the results.",
+   "new": "You don't need a strict diet. It works best alongside what you're probably already doing: a walk after meals and fewer refined carbs."
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>div:nth-of-type(1)>p",
+   "original": "Approved by Dr. Wasim Hanif | Certified Phlebologist",
+   "new": "Approved by Dr. Wasim Hanif | Certified Diabetologist",
+   "html": "Approved by <b>Dr. Wasim Hanif</b> | Certified Diabetologist"
+  },
+  {
+   "section": "#top JUST JENNY™ CARDIOVASCULAIR HEALTH CAYENNE PEPPER ",
+   "path": "#top>div>div:nth-of-type(2)>div:nth-of-type(6)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "Review on Trustpilot",
+   "new": "Confirmed by Trustpilot",
+   "html": "Confirmed by <b>Trustpilot</b>"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>div:nth-of-type(6)>p",
+   "original": "\"My legs were feeling so heavy by the end of each day, and I was always hiding them in tight jeans, even in the summer! My sister told me to try these, and I laughed at first, but thought, why not, let's give it a try. After the third day my legs stopped itching and aching at night! And now I actually stopped wearing long jeans. Only downside is they sell out all the time.\"",
+   "new": "I was eating clean, walking everyday, counting my calories, but still my jeans were getting more tight and my A1C numbers were creeping up. My doctor kept saying to check it again next year. I saw these soft gels and thought, why not? I’ve been taking it now for 3 weeks and my A1C went from 6.1 to 5.7, my doctor asked what I changed."
+  },
+  {
+   "section": "#top JUST JENNY™ CARDIOVASCULAIR HEALTH CAYENNE PEPPER ",
+   "path": "#top>div>div:nth-of-type(2)>div:nth-of-type(6)>div:nth-of-type(2)>span:nth-of-type(1)",
+   "original": "Adam F.",
+   "new": "Amanda F."
+  },
+  {
+   "section": "",
+   "path": "div:nth-of-type(1)>div>div:nth-of-type(1)>b",
+   "original": "EARLY BLACK FRIDAY",
+   "new": "CYBER WEEK GIFTS"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>span",
+   "original": "Circulation Support",
+   "new": "No Sugarspikes"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>span",
+   "original": "Blood Pressure",
+   "new": "Reduces Inflammation"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(5)>span",
+   "original": "Sensitive Stomach",
+   "new": "No Burning"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(2)>h2",
+   "original": "EARLY BLACK FRIDAY SALE LIVE",
+   "new": "CYBER WEEK SALE"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(1)>summary>span:nth-of-type(1)",
+   "original": "What does this formula support?",
+   "new": "Clinically supported ingredients"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(2)>summary>span:nth-of-type(1)",
+   "original": "How many do I take?",
+   "new": "How does it work?"
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(2)>div>p",
+   "original": "Take 2 softgels daily with a glass of water.",
+   "new": "Capsaicin binds to the TRPV1 receptors in your belly fat, releasing the stored fat so your body can burn it.\n\n\nTurmeric calms the inflammation your belly fat sends to your liver, so your cells take in sugar normally again and your pancreas stops overproducing insulin.\n\n\nVitamin D3 helps your cells respond to insulin again.\n\n\nThe result: no more sugar spikes, energy dips or cravings, and no new fat piling up around your belly."
+  },
+  {
+   "section": "#top JUST JENNY™ CAYENNE PEPPER SOFTGELS",
+   "path": "#top>div>div:nth-of-type(1)>div:nth-of-type(4)>details:nth-of-type(3)>summary>span:nth-of-type(1)",
+   "original": "How long before I notice something?",
+   "new": "Does it burn?"
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>h2",
+   "original": "SUPPORT CIRCULATION",
+   "new": "WHY THIS CAYENNE PEPPER FORMULA WORKS"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>h2",
+   "original": "WHAT MAKES JUST JENNY DIFFERENT",
+   "new": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>b",
+   "original": "3,000 mg",
+   "new": "89%"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>p",
+   "original": "Said they would continue using Metabolae Ceylon Cinnamon as part of their daily routin",
+   "new": "Said they got 3 inches off their waist in 8 weeks"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>b",
+   "original": "30×",
+   "new": "73%"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>b",
+   "original": "12-in-1",
+   "new": "91%"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(4)>b",
+   "original": "928",
+   "new": "69%"
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>p",
+   "original": "7 botanicals, each chosen for what it does inside your vessels.",
+   "new": "7 botanicals, each chosen to support your A1C and remove your insulin resistance belly"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>p",
+   "original": "More capsaicin per serving than typical supermarket cayenne capsules (3 mg vs ~0.1 mg)",
+   "new": "Reported that their A1C went down for the first time in years"
+  },
+  {
+   "section": "WHAT CUSTOMERS REPORT AFTER USING JUST JENNY",
+   "path": "section:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>p",
+   "original": "Cayenne plus grape seed, hawthorn, beetroot, turmeric, black pepper and vitamin D3+K2 in one softgel",
+   "new": "Said that their daily energy stabilized again"
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(1)>h3",
+   "original": "Opens Your Smallest Vessels",
+   "new": "Opens the TRPV-1 Receptors"
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(2)>h3",
+   "original": "Prevents Diabetic Fatigue",
+   "new": "Inhibits inflammation"
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(2)>p",
+   "original": "Beetroot supplies natural nitrates your body turns into nitric oxide, for steadier energy through the day.",
+   "new": "Inhibits inflammatory substances reaching the liver, so that insulin production is stabilized and we no longer accumulate new fat."
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(3)>h3",
+   "original": "Protects Heart & Arteries",
+   "new": "Restores insuline sensitivity"
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(3)>p",
+   "original": "Hawthorn berry and grape seed extract support your heart and help keep artery walls flexible.",
+   "new": "As a result, the pancreas no longer produces extra insulin and production stabilizes."
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(4)>h3",
+   "original": "Boosts Absorption",
+   "new": "Stabilizes sugar spikes"
+  },
+  {
+   "section": "WHY THIS CAYENNE PEPPER FORMULA WORKS",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>div>div:nth-of-type(4)>p",
+   "original": "Black pepper helps your body take up the other botanicals, so less of the formula goes to waste.",
+   "new": "No more energy dips, no more cravings."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "A natural source of nitrates, which your body turns into nitric oxide to help vessels relax and carry oxygen further.",
+   "new": "Restores the energy levels."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(2)>p",
+   "original": "Traditionally used for the heart, and included here to support flexible arteries.",
+   "new": "Stabilizes blood pressure"
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>p",
+   "original": "Supports your body's response to the vessel inflammation that often comes with high blood sugar.",
+   "new": "Inhibits inflammatory substances so that sugar absorption is normalized."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(5)>div:nth-of-type(2)>p",
+   "original": "Included for steadier energy, to take the edge off the afternoon crash.",
+   "new": "Restores the energy levels."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(6)>div:nth-of-type(2)>p",
+   "original": "Piperine helps your body absorb the other botanicals, so more of the formula is put to use.",
+   "new": "Increases the absorption of capsaicin and turmeric."
+  },
+  {
+   "section": "7 BOTANICALS. TWO DAILY SOFTGELS.",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>div:nth-of-type(7)>div:nth-of-type(2)>p",
+   "original": "Rich in antioxidants that help protect vessel walls from oxidative stress.",
+   "new": "Protects the vessels against high blood sugar."
+  },
+  {
+   "section": "WHAT TO EXPECT IN YOUR FIRST 8 WEEKS",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(2)>h3",
+   "original": "YOUR NEW BASELINE",
+   "new": "YOUR BELLY FLATTENS"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(1)>summary>span:nth-of-type(1)>b",
+   "original": "Boost blood flow",
+   "new": "Restores insuline sensitivity"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(1)>summary>span:nth-of-type(1)>span",
+   "original": "Restores the blood flow in the veins",
+   "new": "No more insuline peaks."
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(1)>div>p",
+   "original": "Cayenne Pepper is studied for supporting healthy glucose metabolism. Just Jenny uses a concentrated 12:1 extract with MCT oil to help your body actually absorb and use it.",
+   "new": "Activates the TRPV1 receptors, which stabilizes the insulin peak after every meal."
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(3)>div>p",
+   "original": "Just Jenny uses a liquid cayenne pepper extract suspended in MCT oil. No harsh powder. No stomach irritation. No burps hours later, no burning feeling.",
+   "new": "Made with liquid cayenne pepper extract suspended in MCT oil. No harsh powder. No stomach irritation."
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(4)>summary>span:nth-of-type(1)>b",
+   "original": "Enhanced Absorption",
+   "new": "Inhibits inflammation"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(4)>summary>span:nth-of-type(1)>span",
+   "original": "Easily absorbed by the stomach lining",
+   "new": "Inhibits inflammation in fat cells."
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(1)>div>details:nth-of-type(4)>div>p",
+   "original": "Cayenne Pepper compounds are fat soluble. MCT oil acts as a carrier, helping the 3,000 mg equivalent Cayenne Pepper extract absorb efficiently instead of passing through unused.",
+   "new": "The liver cells can absorb the sugar better again and our pancreas needs to produce less insulin."
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>h3",
+   "original": "Steadier Energy, Warmer Hands",
+   "new": "For years my..."
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(2)",
+   "original": "Rob G.",
+   "new": "Suzy G."
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>h3",
+   "original": "No burning feeling!",
+   "new": "I used to hate!"
+  },
+  {
+   "section": "Verified customer reviews",
+   "path": "section:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "I used to hate trying on old jeans because my stupid abdomen didnt move!!\nI thought yea right, another metabolism booster, supplements don’t do sh***.\nI tried every ‘health-fix’ out there, but I saw they had a 90 day money back guarantee, so why not. The first week nothing changed, but then I kept on trying. We are now on week 3, and my cravings are under control! I lost 3 inches around my waist and can fit in my favorite jeans again. Finally something that does what it says.",
+   "new": "I used to hate trying on old jeans because my stupid abdomen didnt move!!\nI thought yea right, another metabolism booster, supplements don’t work.\nI tried every ‘health-fix’ out there, but I saw they had a 90 day money back guarantee, so why not. The first week nothing changed, but then I kept on trying. We are now on week 3, and my cravings are under control! I lost 3 inches around my waist and can fit in my favorite jeans again. Finally something that does what it says."
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(2)>div>span:nth-of-type(1)>span",
+   "original": "Boosts blood flow",
+   "new": "Opens TRPV-1 Receptors"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(2)>div>span:nth-of-type(2)>span",
+   "original": "Prevents diabetic fatigue",
+   "new": "Inhibits inflammation"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(2)>div>span:nth-of-type(3)>span",
+   "original": "Calms vessel inflammation",
+   "new": "Restores insuline sensitivity"
+  },
+  {
+   "section": "Real Benefits.",
+   "path": "section:nth-of-type(7)>div:nth-of-type(2)>div>span:nth-of-type(4)>span",
+   "original": "Protects Heart & Arteries",
+   "new": "Stabilizes sugar spikes"
+  },
+  {
+   "section": "SO WHAT MAKES THE DIFFERENCE?",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(1)>span:nth-of-type(1)",
+   "original": "3,000mg High-Scoville Cayenne",
+   "new": "Stabilizes the insuline production"
+  },
+  {
+   "section": "SO WHAT MAKES THE DIFFERENCE?",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>span:nth-of-type(1)",
+   "original": "Reaches Capillaries",
+   "new": "Reduces cravings"
+  },
+  {
+   "section": "SO WHAT MAKES THE DIFFERENCE?",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(3)>span:nth-of-type(1)",
+   "original": "Black Pepper For Better Absorption",
+   "new": "Stabilizes energy"
+  },
+  {
+   "section": "SO WHAT MAKES THE DIFFERENCE?",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(4)>span:nth-of-type(1)",
+   "original": "Supports Heart and Arteries",
+   "new": "Supports arteries"
+  },
+  {
+   "section": "SO WHAT MAKES THE DIFFERENCE?",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(5)>span:nth-of-type(1)",
+   "original": "Manages Arterial Calcium",
+   "new": "Inhibits inflammation"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(1)>summary>span:nth-of-type(1)",
+   "original": "How is this different from other cayenne supplements?",
+   "new": "I've already tried berberine and cinnamon. Why would this be different?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(1)>div>p",
+   "original": "Many cayenne capsules are dry powder, with little said about their strength. Just Jenny uses a concentrated liquid cayenne extract (3,000 mg equivalent) in MCT oil, combined with 6 more botanicals chosen for circulation.",
+   "new": "Berberine and cinnamon mainly work on the sugar in your blood. They don't touch the belly fat that keeps the loop going. Just Jenny works on both sides: capsaicin helps release stored belly fat, turmeric calms the inflammation that belly fat sends to your liver, and D3 helps your cells respond to insulin again."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(2)>summary>span:nth-of-type(1)",
+   "original": "Which herb does what in this formula?",
+   "new": "How long until I notice something?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(2)>div>p",
+   "original": "For blood flow and warmth: cayenne and beetroot. For heart and arteries: hawthorn and grape seed. For energy: ginseng. Turmeric and black pepper round out the formula, so you don't have to choose.",
+   "new": "94% of our customers notice steadier energy and fewer cravings in the first 1–2 weeks. Changes around the waist take longer, usually 3–5 weeks of daily use. Your A1C reflects about 2 months, so check it at your next blood test."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(3)>summary>span:nth-of-type(1)",
+   "original": "How do I use this product?",
+   "new": "Will cayenne burn my stomach or give me reflux?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(3)>div>p",
+   "original": "Take 2 softgels daily with a glass of water.",
+   "new": "No it wont, most cayenne capsules contain dry powder that sits on your stomach lining. Ours is a liquid extract dissolved in MCT oil, which works the way milk cools down spicy food. Take them with a meal if you want to be sure."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(4)>summary>span:nth-of-type(1)",
+   "original": "How long until I notice a difference?",
+   "new": "Do I still have to diet, or can I eat whatever I want?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(5)>summary>span:nth-of-type(1)",
+   "original": "Is this product suitable for daily use?",
+   "new": "If it doesn't burn, is it actually strong enough?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(5)>div>p",
+   "original": "Yes. Just Jenny Cayenne Pepper Softgels are made for everyday use. Taking them at the same time each day makes it an easy routine.",
+   "new": "Yes. Each serving contains 3 mg of capsaicin from a concentrated 12:1 extract (3,000 mg cayenne equivalent). That's more than most cayenne capsules. You don't feel it because the oil protects your stomach, not because there's less in it."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(6)>summary>span:nth-of-type(1)",
+   "original": "Can I take this with other supplements or medication?",
+   "new": "What if it doesn't work for me?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(6)>div>p",
+   "original": "The botanicals in this formula are generally well tolerated. If you take prescription medication, especially for diabetes, blood pressure or blood thinning, talk to your doctor before starting any new supplement.",
+   "new": "You're covered by our 90-day money-back guarantee. If it doesn't work, send us an email, and we will refund you within 24 hours. No questions asked."
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(7)>summary>span:nth-of-type(1)",
+   "original": "What does each ingredient actually do?",
+   "new": "Can I take it with metformin or my other medication?"
+  },
+  {
+   "section": "Our 8 Most Common Questions, Answered",
+   "path": "section:nth-of-type(10)>div>div>details:nth-of-type(7)>div>p",
+   "original": "Cayenne helps open the smallest vessels. Beetroot supplies nitrates your body turns into nitric oxide. Hawthorn supports the heart. Turmeric supports a healthy inflammation response. Panax ginseng supports energy. Black pepper aids absorption. Grape seed extract supports the vessel walls.",
+   "new": "Yes, If you take medication for blood sugar, blood pressure or blood thinning, the capsaicin soft gels will not impact the results."
+  }
+ ],
+ "images": [
+  {
+   "key": ".ed-pic#11",
+   "label": "ed-pic",
+   "src": "/cayenne/assets/uploads/ed-pic-9.webp?v=mwk0j0ei",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#3",
+   "label": "Customer photo 1",
+   "src": "/cayenne/assets/uploads/ed-img-14.webp?v=mwk9w7g0",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#4",
+   "label": "Customer photo 2",
+   "src": "/cayenne/assets/uploads/ed-img-15.webp?v=mwk9w7g0",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#5",
+   "label": "Customer photo 3",
+   "src": "/cayenne/assets/uploads/ed-img-16.webp?v=mwk9w7g0",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#6",
+   "label": "Customer photo 4",
+   "src": "/cayenne/assets/uploads/ed-img-17.webp?v=mwk9w7g0",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#7",
+   "label": "Customer photo 5",
+   "src": "/cayenne/assets/uploads/ed-img-18.webp?v=mwk9w7g0",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#8",
+   "label": "Customer photo 6",
+   "src": "/cayenne/assets/uploads/ed-img-19.webp?v=mwk9w7g0",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#9",
+   "label": "Customer photo 7",
+   "src": "/cayenne/assets/uploads/ed-img-20.webp?v=mwk9w7g0",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#10",
+   "label": "Customer photo 8",
+   "src": "/cayenne/assets/uploads/ed-img-21.webp?v=mwka23c3",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#19",
+   "label": "Timeline 1",
+   "src": "assets/uploads/tl-1.webp?v=3",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#20",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-20.webp?v=mx4hzqdz",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#23",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-23.webp?v=mx4hzqdz",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-pic#4",
+   "label": "Kenmerken (galerij)",
+   "src": "assets/uploads/gallery-features.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-pic#17",
+   "label": "ed-pic",
+   "src": "assets/uploads/ed-pic-16.webp?v=mwu6lge9",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#21",
+   "label": "Timeline 3",
+   "src": "assets/uploads/tl-3.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#22",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-22.webp?v=mx4hzqdz",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#25",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-25.webp?v=mx4hzqdz",
+   "type": "image/webp"
+  }
+ ]
+}

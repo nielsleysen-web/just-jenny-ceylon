@@ -391,4 +391,19 @@ G_ED = ED_HEAD.replace(CFG, GCFG).replace('JJ_REPO_PREFIX="cayenne/"', 'JJ_REPO_
 assert GCFG != CFG and G_ED != ED_HEAD
 open(G + 'index.html', 'w').write(ghtml.replace('<!--HEAD-EXTRA-->', G_LIVE + '\n' + TRACK_HEAD).replace('<!--BODY-EXTRA-->', ''))
 open(G + 'editor/index.html', 'w').write(ghtml.replace('<title>Just Jenny Cayenne Pepper Softgels</title>', '<title>Cayenne (general) – Edit &amp; publish</title>').replace('<meta name="robots" content="noindex">', '<meta name="robots" content="noindex,nofollow">').replace('<!--HEAD-EXTRA-->', G_ED).replace('<!--BODY-EXTRA-->', ''))
+
+# Derde versie: kopie van /general om verder te veralgemenen (/cayenne/broad, 4 dec 2026). Zelfde opbouw als /general,
+# eigen teksten en foto's (eigen content.json en editor). Bij de eerste run worden de teksten en foto's van /general gekopieerd.
+import shutil
+B = 'cayenne/broad/'
+os.makedirs(B + 'editor', exist_ok=True)
+if not os.path.exists(B + 'content.json'):
+    shutil.copy(G + 'content.json', B + 'content.json')
+    shutil.copytree(G + 'assets', B + 'assets', dirs_exist_ok=True)
+BCFG = CFG.replace('"/cayenne/content.json"', '"/cayenne/broad/content.json"').replace('JJ_ASSET_BASE="/cayenne/"', 'JJ_ASSET_BASE="/cayenne/broad/"')
+B_LIVE = LIVE_HEAD.replace(CFG, BCFG)
+B_ED = ED_HEAD.replace(CFG, BCFG).replace('JJ_REPO_PREFIX="cayenne/"', 'JJ_REPO_PREFIX="cayenne/broad/"').replace('location.origin+"/cayenne"', 'location.origin+"/cayenne/broad"')
+assert BCFG != CFG and B_ED != ED_HEAD
+open(B + 'index.html', 'w').write(ghtml.replace('<!--HEAD-EXTRA-->', B_LIVE + '\n' + TRACK_HEAD).replace('<!--BODY-EXTRA-->', ''))
+open(B + 'editor/index.html', 'w').write(ghtml.replace('<title>Just Jenny Cayenne Pepper Softgels</title>', '<title>Cayenne (broad) – Edit &amp; publish</title>').replace('<meta name="robots" content="noindex">', '<meta name="robots" content="noindex,nofollow">').replace('<!--HEAD-EXTRA-->', B_ED).replace('<!--BODY-EXTRA-->', ''))
 print('ok')
