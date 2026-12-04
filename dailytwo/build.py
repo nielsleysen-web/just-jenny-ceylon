@@ -34,7 +34,18 @@ _ban = src[_bs:_be]; src = src[:_bs] + src[_be:].lstrip('\n')
 _css = _css.replace('</style>', '.ban b{white-space:nowrap}.ban>div{flex-wrap:nowrap}.ban .tm{flex-direction:row;align-items:baseline;gap:6px;padding:5px 12px;font-size:20px}.ban .tm small{display:inline;font-size:11px;margin-left:2px}@media(max-width:767px){.ban>div{justify-content:center;gap:12px}.ban b{font-size:17px}.ban .tm{font-size:16px;gap:4px;padding:4px 8px}.ban .tm small{font-size:9px}}</style>')
 
 assert src.count('<header>') == 1
-src = src.replace('<header>', _ban + '\n' + _tick + '<header>', 1).replace('</head>', _css + '</head>', 1)
+_hs = src.index('<header>'); _he = src.index('</header>', _hs) + len('</header>')
+_hdr = src[_hs:_he]
+# Menu- en winkelmandknop weg (4 dec 2026): alleen het logo blijft, gecentreerd
+_hdr = _hdr[:_hdr.index('<button id="mn"')] + _hdr[_hdr.index('</button>') + len('</button>'):]
+_hdr = _hdr[:_hdr.index('<button id="bg"')] + _hdr[_hdr.index('</button>', _hdr.index('<button id="bg"')) + len('</button>'):]
+src = src[:_hs] + _ban + '\n' + _hdr + '\n' + _tick + src[_he:]
+_css = _css.replace('</style>', 'header{display:flex;justify-content:center}</style>')
+src = src.replace('</head>', _css + '</head>', 1)
+# script verwijst naar de verwijderde knoppen
+_js = "$('#mn').onclick=()=>$('#md').showModal();$('#bg').onclick=()=>$('#cd').showModal();"
+assert _js in src
+src = src.replace(_js, '', 1)
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>The Daily Two | Just Jenny</title>', '<title>The Daily Two – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
