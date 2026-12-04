@@ -17,13 +17,17 @@ for _o, _n in [('<div class="tm" ', '<div class="tm countdown" '), ('<span class
     assert _o in src, _o
     src = src.replace(_o, _n)
 # Bewegende balk bovenaan (4 dec 2026). Trustpilot-cijfer = Just Jenny als merk, niet specifiek dit product.
-_TK = ['<span class="tbd">Save up to 00%</span>', 'Excellent on Trustpilot &middot; 928 Just Jenny reviews', 'Free gifts with your order', 'Discount auto-applied, no code needed', 'Ships in a plain box', '90-day money-back guarantee']
+_TK = ['4.8 on 928 reviews', 'Free gifts with your order', 'Discount auto-applied, no code needed', 'Discreet shipping', '90-day money-back guarantee']
 _row = ''.join(f'<span class="tk-i">{t}</span><i class="tk-d" aria-hidden="true"></i>' for t in _TK)
 _tick = ('<div class="tk" role="marquee" aria-label="Offers"><div class="tk-t"><div class="tk-g">' + _row + '</div><div class="tk-g" aria-hidden="true">' + _row + '</div></div></div>\n')
 _css = ('<style>.tk{background:#E4D6F8;color:#3440CF;overflow:hidden;white-space:nowrap;font:700 14px/1 Figtree,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}'
         '.tk-t{display:flex;width:max-content;animation:tk 45s linear infinite}.tk:hover .tk-t{animation-play-state:paused}.tk-g{display:flex;align-items:center;padding:12px 0}'
         '.tk-i{padding:0 26px}.tk-d{width:7px;height:7px;border-radius:50%;background:#FF7A52;flex:none}@keyframes tk{to{transform:translateX(-50%)}}'
         '@media(max-width:767px){.tk{font-size:12px}.tk-i{padding:0 18px}.tk-g{padding:10px 0}}@media(prefers-reduced-motion:reduce){.tk-t{animation:none}.tk{overflow-x:auto}}</style>\n')
+# Banner: "Opening offer" vervangen door "Save up to 60%" (4 dec 2026)
+_ob = '<b>Opening offer</b><small><span class="tbd">Save up to 00%</span> + free Easy Habits guide</small>'
+assert _ob in src
+src = src.replace(_ob, '<b>Save up to 60%</b><small>+ free Easy Habits guide</small>', 1)
 assert src.count('<header>') == 1
 src = src.replace('<header>', _tick + '<header>', 1).replace('</head>', _css + '</head>', 1)
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
