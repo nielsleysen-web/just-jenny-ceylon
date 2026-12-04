@@ -27,9 +27,14 @@ _css = ('<style>.tk{background:#E4D6F8;color:#3440CF;overflow:hidden;white-space
 # Banner: "Opening offer" vervangen door "Save up to 60%" (4 dec 2026)
 _ob = '<b>Opening offer</b><small><span class="tbd">Save up to 00%</span> + free Easy Habits guide</small>'
 assert _ob in src
-src = src.replace(_ob, '<b>Save up to 60%</b><small>+ free Easy Habits guide</small>', 1)
+src = src.replace(_ob, '<b>Christmas Discount</b>', 1)
+# Banner (met timer) bovenaan, bewegende balk eronder, alles op één regel (4 dec 2026)
+_bs = src.index('<div class="ban">'); _be = src.index('</div></div></div>', _bs) + len('</div></div></div>')
+_ban = src[_bs:_be]; src = src[:_bs] + src[_be:].lstrip('\n')
+_css = _css.replace('</style>', '.ban b{white-space:nowrap}.ban>div{flex-wrap:nowrap}.ban .tm{flex-direction:row;align-items:baseline;gap:6px;padding:5px 12px;font-size:20px}.ban .tm small{display:inline;font-size:11px;margin-left:2px}@media(max-width:767px){.ban>div{justify-content:center;gap:12px}.ban b{font-size:17px}.ban .tm{font-size:16px;gap:4px;padding:4px 8px}.ban .tm small{font-size:9px}}</style>')
+
 assert src.count('<header>') == 1
-src = src.replace('<header>', _tick + '<header>', 1).replace('</head>', _css + '</head>', 1)
+src = src.replace('<header>', _ban + '\n' + _tick + '<header>', 1).replace('</head>', _css + '</head>', 1)
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>The Daily Two | Just Jenny</title>', '<title>The Daily Two – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
