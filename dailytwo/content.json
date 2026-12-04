@@ -1,5 +1,24 @@
 {
- "saved": "",
- "texts": [],
+ "saved": "2026-12-04T08:17:08.280310Z",
+ "texts": [
+  {
+   "section": "The Daily Two",
+   "path": "main>div>div:nth-of-type(2)>h1",
+   "original": "The Daily Two",
+   "new": "Diosmin + Hesperdin Complex"
+  },
+  {
+   "section": "The Daily Two",
+   "path": "main>div>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Two small capsules a day with ingredient + dose, for women whose bodies changed with pregnancy and never quite changed back. Daily support for healthy veins and circulation.†",
+   "new": "The clinically dosed, 1,000 mg Diosmin and Hesperidin helps to contract the vein cushion to push the accumulated blood back and restores the elasticity of the anal cushion fibers"
+  },
+  {
+   "section": "The Daily Two",
+   "path": "main>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span",
+   "original": "Supports healthy veins and circulation†",
+   "new": "Clears pooled blood and firms up the anal cushions"
+  }
+ ],
  "images": []
 }
