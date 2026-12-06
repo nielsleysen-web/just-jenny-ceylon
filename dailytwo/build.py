@@ -118,7 +118,7 @@ _SS = 'fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="roun
 _BI = ['<path fill="currentColor" d="M12 2.8s-6 6.4-6 10.6a6 6 0 0 0 12 0C18 9.2 12 2.8 12 2.8z"/><path d="M12 9v7M9.3 13.3 12 16l2.7-2.7" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
        f'<path {_SS} d="M4 12a8 8 0 1 0 2.4-5.7"/><path {_SS} d="M4 4v4h4"/><path {_SS} d="M9 12l2 2 4-4"/>',
        f'<ellipse fill="currentColor" cx="12" cy="13" rx="8" ry="6"/><path d="M8 11.2c1.2-1.3 2.6-1.8 4-1.8" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><path {_SS} d="M12 2.5v3M9.8 4.5 12 6.5l2.2-2"/>',
-       f'<circle {_SS} cx="12" cy="12" r="8.5"/><text x="12" y="14.6" text-anchor="middle" font-family="Figtree,Arial" font-weight="800" font-size="6.8" fill="currentColor">24h</text>']
+       f'<circle {_SS} cx="12" cy="12" r="9.5" stroke-dasharray="2.2 2.4" opacity=".55"/><circle fill="currentColor" cx="12" cy="12" r="4.2"/><path {_SS} d="M4.2 4.2l3.3 3.3M7.5 4.9v2.6H4.9M19.8 4.2l-3.3 3.3M16.5 4.9v2.6h2.6M4.2 19.8l3.3-3.3M7.5 19.1v-2.6H4.9M19.8 19.8l-3.3-3.3M16.5 19.1v-2.6h2.6"/>']
 for _ic in _BI:
     _ul = _ul.replace(_CK, '<li><i class="bt"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">' + _ic + '</svg></i>', 1)
 src = src[:_bu] + _ul + src[_bue:]
