@@ -109,6 +109,20 @@ _rep(_GO, _GN, 2)
 src = src.replace('</head>', '<style>.gua.gb,.exp .gua.gb{background:#15174A;color:#fff;border-radius:16px;padding:22px 24px;position:relative;overflow:hidden}.exp .gua.gb{box-shadow:0 0 0 2px #ffffff33}.gb .gb-t{display:inline-block;background:#FFDF6B;color:#15174A;font:800 12px/1 Figtree,Arial;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:7px;margin-bottom:12px}.gb h3{color:#fff;font-size:23px;margin-bottom:8px;display:block}.gb p{color:#D5D8F5;font-size:16px;line-height:1.5;position:relative;z-index:1}.gb p b{color:#FFDF6B}.gb:after{content:"90";position:absolute;right:-6px;bottom:-38px;font:600 140px/1 Fraunces,Georgia;color:#ffffff10}@media(max-width:767px){.gb h3{font-size:21px}}</style>\n</head>', 1)
 _rep("function tick(){if(!CFG.saleEnds)return;let s=Math.max(0,(new Date(CFG.saleEnds)-Date.now())/1000|0);",
      "function tick(){let E=CFG.saleEnds?new Date(CFG.saleEnds).getTime():null;if(!E){try{E=+localStorage.getItem('jj-dt-deadline');if(!E||E<Date.now()-36e5){E=Date.now()+36e6;localStorage.setItem('jj-dt-deadline',E)}}catch(x){E=Date.now()+36e6}}let s=Math.max(0,(E-Date.now())/1000|0);")
+# Benefit-icoontjes in tegeltjes (6 dec 2026): 1D bloeddruppel met pijl, 2C klok met vinkje, 3C kussen met pijl, 4A 24h-klok
+_CK = '<li><svg class="ic" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12.5l3 3 5.5-7"/></svg>'
+_bu = src.index('<ul class="ben"'); _bue = src.index('</ul>', _bu)
+_ul = src[_bu:_bue]
+assert _ul.count(_CK) == 4
+_SS = 'fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'
+_BI = ['<path fill="currentColor" d="M12 2.8s-6 6.4-6 10.6a6 6 0 0 0 12 0C18 9.2 12 2.8 12 2.8z"/><path d="M12 9v7M9.3 13.3 12 16l2.7-2.7" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
+       f'<path {_SS} d="M4 12a8 8 0 1 0 2.4-5.7"/><path {_SS} d="M4 4v4h4"/><path {_SS} d="M9 12l2 2 4-4"/>',
+       f'<ellipse fill="currentColor" cx="12" cy="13" rx="8" ry="6"/><path d="M8 11.2c1.2-1.3 2.6-1.8 4-1.8" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><path {_SS} d="M12 2.5v3M9.8 4.5 12 6.5l2.2-2"/>',
+       f'<circle {_SS} cx="12" cy="12" r="8.5"/><text x="12" y="14.6" text-anchor="middle" font-family="Figtree,Arial" font-weight="800" font-size="6.8" fill="currentColor">24h</text>']
+for _ic in _BI:
+    _ul = _ul.replace(_CK, '<li><i class="bt"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">' + _ic + '</svg></i>', 1)
+src = src[:_bu] + _ul + src[_bue:]
+src = src.replace('</head>', '<style>.ben .bt{flex:none;width:44px;height:44px;border-radius:12px;background:#fff;color:#3440CF;display:grid;place-items:center;box-shadow:0 0 0 1px #D9DEFB}.ben li{gap:14px}.ben .bt svg{width:30px;height:30px}@media(max-width:767px){.ben .bt{width:40px;height:40px}.ben .bt svg{width:23px;height:23px}}</style>\n</head>', 1)
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>The Daily Two | Just Jenny</title>', '<title>The Daily Two – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
