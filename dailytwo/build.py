@@ -154,6 +154,17 @@ _i=src.index('<div class="f4">'); _j=src.index('<div class="tri">',_i)
 _f=src[_i:_j].replace('<path d="M12 3l8 3v6c0 5-3.5 8-8 9.5C7.500 20 4 17 4 12V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/>','<path d="M7 12h1.2l1.3-3 2 6 2-6 2 6 1.3-3H17"/><path d="M2 12h3M19 12h3M4 10l-2 2 2 2M20 10l2 2-2 2"/>',1)
 assert 'M7 12h1.2' in _f
 src=src[:_i]+_f+src[_j:]
+
+# promise tiles: texts + 3 new tiles (7 Dec)
+for _o,_n in [('<span class="tbd">Third-party tested</span>','<span class="tbd">Medically Approved</span>'),('<span class="tbd">Non-GMO</span>','<span class="tbd">100% Natural Ingredients</span>'),('<b>No fillers or hidden blends</b>','<b>Discreet Shipping</b>')]:
+    _rep(_o,_n)
+_NEWPC=''.join('<div class="pc"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">'+_ic+'</svg><b>'+_t+'</b></div>' for _t,_ic in [
+ ('Small Capsules','<rect x="3" y="8.5" width="18" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M9.9 9l4.2 6"/>'),
+ ('Results in 24 Hours','<path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/><text x="11.5" y="15" text-anchor="middle" font-size="7.5" font-weight="700" font-family="system-ui" fill="currentColor" stroke="none">24</text>'),
+ ('Made for Post-Labor Women','<circle cx="12" cy="6" r="3"/><path d="M6 21c0-5 2.5-8 6-8s6 3 6 8"/><path d="M12 15.5l-1.5-1.4a1 1 0 0 1 1.5-1.2 1 1 0 0 1 1.5 1.2z" fill="currentColor"/>')])
+_k='<b>90-day guarantee</b></div>'
+_rep(_k,_k+_NEWPC)
+src=src.replace('</head>','<style>@media(min-width:900px){.pcs{display:flex!important;flex-wrap:wrap;justify-content:center}.pcs .pc{flex:0 0 calc((100% - 70px)/6)}}</style></head>',1)
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>' + PNAME + ' | Just Jenny</title>', '<title>' + PNAME + ' – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
