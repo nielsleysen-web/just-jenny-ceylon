@@ -154,6 +154,12 @@
    "label": "Gallery 3",
    "src": "assets/uploads/ed-img-3.webp?v=g3",
    "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#4",
+   "label": "Gallery 4",
+   "src": "assets/uploads/ed-img-4.webp?v=g4",
+   "type": "image/webp"
   }
  ]
 }
