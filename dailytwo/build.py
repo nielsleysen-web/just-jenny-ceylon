@@ -135,6 +135,15 @@ _rep('<blockquote>A cream is for the moment. A routine is for the other 23 hours
 
 for _o,_n in [('You pick the chair before you pick the restaurant','Every bathroom visit hurts so badly, and the pain lasts for hours after.'),('You know the bathroom at every rest stop','Using almost a quarter roll of toilet paper to get clean.'),('You own more tubes than lipsticks','Blood on the toilet paper and in the toilet bowl every time you wipe.'),('You do everything right and still think about it daily','Constant itching and burning that drives you crazy.')]:
     _rep(_o,_n)
+
+# f4 strip icons (1A, 3A, 4A)
+_i=src.index('<div class="f4">'); _j=src.index('<div class="tri">',_i)
+_f=src[_i:_j]
+for _o,_n in [('<path d="M3 8c3-3 6 3 9 0s6-3 9 0M3 16c3-3 6 3 9 0s6-3 9 0"/>','<path d="M12 3c3 4 5.5 6.8 5.5 9.6a5.5 5.5 0 0 1-11 0C6.5 9.8 9 7 12 3z"/><path d="M12 10v6M9.5 13.5 12 16l2.5-2.5"/>'),
+ ('<path d="M12 6c-2-2-5-2.500-8-2v15c3-.5 6 0 8 2 2-2 5-2.500 8-2V4c-3-.5-6 0-8 2zM12 6v15"/>','<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 3h4"/>'),
+ ('<path d="M12 3.5c3 4 6 7.4 6 10.5a6 6 0 0 1-12 0c0-3.1 3-6.5 6-10.5z"/>','<path d="M7 3h10l-1.5 11h-7z"/><path d="M10 14h4v3h-4z"/><path d="M4 4l16 16"/>')]:
+    assert _o in _f,_o; _f=_f.replace(_o,_n,1)
+src=src[:_i]+_f+src[_j:]
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>' + PNAME + ' | Just Jenny</title>', '<title>' + PNAME + ' – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
