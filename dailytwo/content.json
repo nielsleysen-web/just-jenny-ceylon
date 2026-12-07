@@ -118,5 +118,12 @@
    "new": "You need a quarter roll to get clean after every toilet visit. And you feel embarrassed during intimate moments. You dread every toilet visit and are afraid this is permanent."
   }
  ],
- "images": []
+ "images": [
+  {
+   "key": ".ed-img#1",
+   "label": "Gallery 1",
+   "src": "assets/uploads/ed-img-1.webp?v=hero1",
+   "type": "image/webp"
+  }
+ ]
 }
