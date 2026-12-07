@@ -243,7 +243,7 @@ _i=src.index('<div class="tri">'); _j=src.index('</div>',_i)+6
 src=src[:_i]+'<div class="tri tri-ph"><img src="/dailytwo/assets/bottles3.webp" alt="Three bottles of Diosmin + Hesperidin Hemorrhoids Capsules"></div>'+src[_j:]
 _i=src.index('<div class="cmp"><div class="ch">'); _k=src.index('</svg>',_i)+6
 _s=src.index('<svg class="bt',_i); src=src[:_s]+'<img class="bt-ph" src="/dailytwo/assets/bottle1.webp" alt="Bottle of Diosmin + Hesperidin Hemorrhoids Capsules">'+src[_k:]
-src=src.replace('</head>','<style>.tri.tri-ph{top:-70px;width:44%;right:4%}.tri-ph img{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 18px #0b0d3355)}@media(max-width:899px){.tri.tri-ph{width:100%;top:auto}}.ch .bt-ph{width:96px;height:auto;filter:drop-shadow(0 10px 10px #15174a33)}@media(min-width:900px){.w.pdp{max-width:1320px;grid-template-columns:minmax(0,620fr) minmax(0,480fr)}}</style></head>',1)
+src=src.replace('</head>','<style>.tri.tri-ph{top:-70px;width:44%;right:4%}.tri-ph img{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 18px #0b0d3355)}@media(max-width:899px){.tri.tri-ph{width:100%;top:auto}}.ch .bt-ph{width:96px;height:auto;filter:drop-shadow(0 10px 10px #15174a33)}@media(min-width:900px){.w.pdp{max-width:1240px;grid-template-columns:minmax(0,550fr) minmax(0,480fr)}}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
