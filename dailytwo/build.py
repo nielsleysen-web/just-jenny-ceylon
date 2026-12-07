@@ -190,6 +190,18 @@ _TL=[('Week 1','Calming the itching &amp; burning','The blood is slowly being dr
 _i=src.index('<ol class="tln">'); _j=src.index('</ol>',_i)
 src=src[:_i]+'<ol class="tln">'+''.join(f'<li><span class="dot"></span><p class="wk">{w}</p><p class="wt"><span class="wm">{w}: </span>{t}</p><p>{b}</p><p class="wc">{_CK}{c1}</p><p class="wc">{_CK}{c2}</p></li>' for w,t,b,c1,c2 in _TL)+src[_j:]
 _rep('What to expect over time<sup>†</sup></h2>','What to expect over time</h2>')
+
+# FAQ (7 Dec)
+_FQ=[("Does this actually work for hemorrhoids after giving birth? How is it different?","Yes, it's made for exactly that. Pregnancy relaxes your vein walls, and pushing during labor stretches and tears the fibers that hold your cushions in place. Creams never reach that. These capsules tighten your vein walls with 1,000 mg of diosmin and hesperidin, and rebuild the stretched fibers with centella asiatica."),
+ ("How can a capsule help with something I feel on the outside?","What you feel on the outside starts on the inside: swollen veins and stretched fibers under the skin. Just Jenny's Hemorrhoid Capsules work through your bloodstream to tighten those veins and firm up those fibers. Fix the cause, and the outside follows."),
+ ("I've had this since my first baby. Is it too late for me?","Never. Whether your baby is 1 or 25, the cause is the same, and it can be strengthened at any age. 67% of our customers are 40+ and have recently started using these capsules to treat their hemorrhoids."),
+ ("Are there any side effects?","Just Jenny's Hemorrhoid Capsules are made from plant-based ingredients, and most women take them without any issues. Some feel a little gassy at first. This means the product is being absorbed by the stomach lining."),
+ ("Can I take it with my medication, HRT, or while breastfeeding?","The capsules are made from plant-based ingredients, but if you take medication or HRT, or you're breastfeeding, check with your doctor or pharmacist first. They know your situation best."),
+ ("Do I have to take it forever?","No. After 2 full bottles, your hemorrhoids should be gone. Gastroenterologists recommend taking 1 capsule a week to keep them from coming back."),
+ ("What if it doesn't work for me?","If your hemorrhoids don't shrink, the pain doesn't go away, or your bathroom trips don't get shorter, we pay you back. No questions asked.")]
+def _dq(q,a): return f'<details><summary>{q}<span class="pl" aria-hidden="true"></span></summary><div class="an">{a}</div></details>'
+_i=src.index('<div class="fq">'); _j=src.index('</section>',_i)
+src=src[:_i]+'<div class="fq"><div>'+''.join(_dq(*x) for x in _FQ[:4])+'</div><div>'+''.join(_dq(*x) for x in _FQ[4:])+'</div></div></div>'+src[_j:]
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
