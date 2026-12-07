@@ -85,8 +85,20 @@ src = src[:_ui] + _box + src[_ue:]
 src = src.replace('</head>', '<style>.gimg{width:72px;height:60px;display:grid;place-items:center;background:center/contain no-repeat;border-radius:8px}.gimg.has-img>svg{display:none}@media(max-width:767px){.gimg{width:58px;height:50px}}</style>\n</head>', 1)
 _rep("if(CFG.shipsBy)$('#ship').textContent='In stock, ready to ship by '+CFG.shipsBy;", "$('#ship').textContent='In stock, ready to ship by '+(CFG.shipsBy||new Date().toLocaleDateString('en-US',{month:'long',day:'numeric'}));")
 # Galerij: sticky op desktop binnen de hero, en elke slide een fotovak (tekening blijft tot er een foto in staat) (4 dec 2026)
+
+# remove gallery slide 5 ("It was never about willpower") + its thumb (7 Dec)
+def _block(t,start,tag):
+    d=0;k=start
+    import re as _r
+    for m in _r.finditer(r'<(/?)'+tag+r'\b',t[start:]):
+        d+= -1 if m.group(1) else 1
+        if d==0: return start+m.start()+t[start+m.start():].index('>')+1
+_i=src.index('<h3>It was never about willpower</h3>'); _i=src.rfind('<div class="sld',0,_i)
+src=src[:_i]+src[_block(src,_i,'div'):]
+_i=src.index('<button aria-label="Image 5">'); src=src[:_i]+src[_block(src,_i,'button'):]
+src=src.replace('<button aria-label="Image 6">','<button aria-label="Image 5">',1)
 _n2 = src.count('<div class="sld">')
-assert _n2 == 6
+assert _n2 == 5
 src = src.replace('<div class="sld">', '<div class="sld ed-img">')
 src = src.replace('</head>', '<style>@media(min-width:768px){.gal{position:sticky;top:16px}}.sld.ed-img{background:center/cover no-repeat;border-radius:20px}.sld.has-img>*{visibility:hidden}.ths button.th-img>div{visibility:hidden}.ths button.th-img{background:center/cover no-repeat}</style>\n</head>', 1)
 _rep('</script></body>', ";(function(){const s=()=>{$$('.sld').forEach((e,i)=>{const b=ths[i];if(b&&e.classList.contains('has-img')){b.classList.add('th-img');b.style.backgroundImage=e.style.backgroundImage}})};s();new MutationObserver(s).observe(document.querySelector('.trk'),{attributes:true,subtree:true,attributeFilter:['class','style']})})();</script></body>")
@@ -214,6 +226,13 @@ _i=src.index('<div class="fine">'); _j=src.index('</div>',_i)+6
 src=src[:_i]+src[_j:]
 src=src.replace('</head>','<style>@media(max-width:767px){.sld.ed-img.has-img{background-size:contain!important;background-color:#FFFAEE}}</style></head>',1)
 src=src.replace('</head>','<style>.bots.ed-img.has-img{background-size:contain!important;background-position:center!important;background-repeat:no-repeat!important}</style></head>',1)
+
+# product photos in panel (3 bottles) + comparison (1 bottle), bigger gallery (7 Dec)
+_i=src.index('<div class="tri">'); _j=src.index('</div>',_i)+6
+src=src[:_i]+'<div class="tri tri-ph"><img src="/dailytwo/assets/bottles3.webp" alt="Three bottles of Diosmin + Hesperidin Hemorrhoids Capsules"></div>'+src[_j:]
+_i=src.index('<div class="cmp"><div class="ch">'); _k=src.index('</svg>',_i)+6
+_s=src.index('<svg class="bt',_i); src=src[:_s]+'<img class="bt-ph" src="/dailytwo/assets/bottle1.webp" alt="Bottle of Diosmin + Hesperidin Hemorrhoids Capsules">'+src[_k:]
+src=src.replace('</head>','<style>.tri.tri-ph{top:-70px;width:44%;right:4%}.tri-ph img{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 18px #0b0d3355)}@media(max-width:899px){.tri.tri-ph{width:100%;top:auto}}.ch .bt-ph{width:96px;height:auto;filter:drop-shadow(0 10px 10px #15174a33)}@media(min-width:900px){.w.pdp{max-width:1320px;grid-template-columns:minmax(0,620fr) minmax(0,480fr)}}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
