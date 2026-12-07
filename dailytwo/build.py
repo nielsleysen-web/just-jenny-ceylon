@@ -167,6 +167,19 @@ _rep(_k,_k+_NEWPC)
 src=src.replace('</head>','<style>@media(min-width:900px){.pcs{display:flex!important;flex-wrap:wrap;justify-content:center}.pcs .pc{flex:0 0 calc((100% - 70px)/6)}}</style></head>',1)
 
 _rep('<h2>Made to a standard you can check</h2>','<h2>Tested by third-party laboratories.<br>Recommended by gastroenterologists.</h2>')
+
+# comparison table (7 Dec): his rows, all X on the cream side
+_X='<div class="th"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class=vh>No</span></div>'
+for _o,_n in [('Taken with water, nothing to apply','Works permanently'),('Nothing greasy on your clothes','No touching your hemorrhoids'),('A daily habit instead of a rescue','No burning or itching'),('No applicators, pads or wiping off','100% Natural'),('Plain, unmarked box</div><div class="th">Varies</div>','Delivered discreetly</div>'+_X),('90 days to get your money back</div><div class="th">Varies</div>','90-Day Money-Back Guarantee</div>'+_X)]:
+    _rep(_o,_n)
+# daily carousel: editable photos, duplicates mirror the originals
+_i=src.index('<div class="mq">'); _j=src.index('</section>',_i)
+_f=src[_i:_j]
+_f=_f.replace('<figure class="mo"><div class="scn"','<figure class="mo"><div class="scn ed-img"').replace('<figure aria-hidden="true" class="mo"><div class="scn"','<figure aria-hidden="true" class="mo"><div class="scn mo-dup"')
+assert _f.count('scn ed-img')==9 and _f.count('scn mo-dup')==9
+src=src[:_i]+_f+src[_j:]
+src=src.replace('</head>','<style>.scn.ed-img,.scn.mo-dup{background-size:cover!important;background-position:center!important}.scn.has-img>*{visibility:hidden}.mo:has(.scn.has-img) figcaption{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}</style></head>',1)
+src=src.replace('</body>','<script>(function(){function sync(){var o=document.querySelectorAll(".mq .scn.ed-img"),d=document.querySelectorAll(".mq .scn.mo-dup");o.forEach(function(e,i){var t=d[i];if(!t)return;var h=e.classList.contains("has-img");if(t.dataset.b0===undefined)t.dataset.b0=t.style.backgroundImage;var b=h?e.style.backgroundImage:t.dataset.b0;if(t.style.backgroundImage!==b)t.style.backgroundImage=b;if(h!==t.classList.contains("has-img"))t.classList.toggle("has-img",h)})}var m=document.querySelector(".mq");if(m){new MutationObserver(sync).observe(m,{attributes:true,subtree:true,attributeFilter:["style","class"]});sync()}})()</script></body>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
