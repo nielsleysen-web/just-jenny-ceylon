@@ -180,6 +180,16 @@ assert _f.count('scn ed-img')==9 and _f.count('scn mo-dup')==9
 src=src[:_i]+_f+src[_j:]
 src=src.replace('</head>','<style>.scn.ed-img,.scn.mo-dup{background-size:cover!important;background-position:center!important}.scn.has-img>*{visibility:hidden}.mo:has(.scn.has-img) figcaption{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}</style></head>',1)
 src=src.replace('</body>','<script>(function(){function sync(){var o=document.querySelectorAll(".mq .scn.ed-img"),d=document.querySelectorAll(".mq .scn.mo-dup");o.forEach(function(e,i){var t=d[i];if(!t)return;var h=e.classList.contains("has-img");if(t.dataset.b0===undefined)t.dataset.b0=t.style.backgroundImage;var b=h?e.style.backgroundImage:t.dataset.b0;if(t.style.backgroundImage!==b)t.style.backgroundImage=b;if(h!==t.classList.contains("has-img"))t.classList.toggle("has-img",h)})}var m=document.querySelector(".mq");if(m){new MutationObserver(sync).observe(m,{attributes:true,subtree:true,attributeFilter:["style","class"]});sync()}})()</script></body>',1)
+
+# timeline "What to expect over time" (7 Dec, from editor)
+_CK='<svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12.5l3 3 5.5-7"/></svg>'
+_TL=[('Week 1','Calming the itching &amp; burning','The blood is slowly being drained from the hemorrhoids. They stop leaking fluid, so no more itching and burning.','No more burning &amp; itching','Easier bathroom visits'),
+ ('Week 2-3','The hemorrhoids pull back','The fibers around your hemorrhoids regain their elasticity and are pulled back into place.','No more bloody wipes','Clean in seconds'),
+ ('Week 3-5','The vein walls get stronger','Hesperidin strengthens the vein walls so they no longer let blood through and can no longer swell. This keeps the hemorrhoids from coming back.','No more flare-ups','Stronger vein walls'),
+ ('Week 6+','Lasting comfort','The pooled blood has been pushed out of the hemorrhoids and the surrounding fibers have healed. No more itching, pain or blood, and you can get fully clean again after every toilet visit.','Sit comfortably again','Confident in bed')]
+_i=src.index('<ol class="tln">'); _j=src.index('</ol>',_i)
+src=src[:_i]+'<ol class="tln">'+''.join(f'<li><span class="dot"></span><p class="wk">{w}</p><p class="wt"><span class="wm">{w}: </span>{t}</p><p>{b}</p><p class="wc">{_CK}{c1}</p><p class="wc">{_CK}{c2}</p></li>' for w,t,b,c1,c2 in _TL)+src[_j:]
+_rep('What to expect over time<sup>†</sup></h2>','What to expect over time</h2>')
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
