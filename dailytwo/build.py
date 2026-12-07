@@ -97,8 +97,19 @@ _i=src.index('<h3>It was never about willpower</h3>'); _i=src.rfind('<div class=
 src=src[:_i]+src[_block(src,_i,'div'):]
 _i=src.index('<button aria-label="Image 5">'); src=src[:_i]+src[_block(src,_i,'button'):]
 src=src.replace('<button aria-label="Image 6">','<button aria-label="Image 5">',1)
+
+# add 6th gallery slide (supplement facts, 7 Dec): clone last slide + thumb
+_i=src.index('<div class="sld">'); 
+_last=None; _k=0
+while True:
+    _f=src.find('<div class="sld">',_k)
+    if _f<0: break
+    _last=_f; _k=_f+5
+_e=_block(src,_last,'div'); src=src[:_e]+src[_last:_e]+src[_e:]
+_i=src.index('<button aria-label="Image 5">'); _e=_block(src,_i,'button')
+src=src[:_e]+src[_i:_e].replace('Image 5','Image 6',1)+src[_e:]
 _n2 = src.count('<div class="sld">')
-assert _n2 == 5
+assert _n2 == 6
 src = src.replace('<div class="sld">', '<div class="sld ed-img">')
 src = src.replace('</head>', '<style>@media(min-width:768px){.gal{position:sticky;top:16px}}.sld.ed-img{background:center/cover no-repeat;border-radius:20px}.sld.has-img>*{visibility:hidden}.ths button.th-img>div{visibility:hidden}.ths button.th-img{background:center/cover no-repeat}</style>\n</head>', 1)
 _rep('</script></body>', ";(function(){const s=()=>{$$('.sld').forEach((e,i)=>{const b=ths[i];if(b&&e.classList.contains('has-img')){b.classList.add('th-img');b.style.backgroundImage=e.style.backgroundImage}})};s();new MutationObserver(s).observe(document.querySelector('.trk'),{attributes:true,subtree:true,attributeFilter:['class','style']})})();</script></body>")
