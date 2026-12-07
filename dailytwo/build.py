@@ -165,6 +165,17 @@ _NEWPC=''.join('<div class="pc"><svg class="ic" width="34" height="34" viewBox="
 _k='<b>90-day guarantee</b></div>'
 _rep(_k,_k+_NEWPC)
 src=src.replace('</head>','<style>@media(min-width:900px){.pcs{display:flex!important;flex-wrap:wrap;justify-content:center}.pcs .pc{flex:0 0 calc((100% - 70px)/6)}}</style></head>',1)
+
+# promise tile icon picks (7 Dec)
+import json as _js, re as _re
+_pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
+_i=src.index('<div class="pcs">'); _j=src.index('</section>',_i)
+_f=src[_i:_j]; _n=[0]
+def _sv(m):
+    r='<svg class="ic" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">'+_pk[_n[0]]+'</svg>'; _n[0]+=1; return r
+_f=_re.sub(r'<svg class="ic"[^>]*>.*?</svg>',_sv,_f,flags=_re.S)
+assert _n[0]==9,_n
+src=src[:_i]+_f+src[_j:]
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>' + PNAME + ' | Just Jenny</title>', '<title>' + PNAME + ' – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
