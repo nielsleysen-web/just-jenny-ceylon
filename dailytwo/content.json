@@ -81,6 +81,41 @@
    "section": "Shipping & Returns",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(4)>details:nth-of-type(4)>div",
    "new": "All of our orders are shipped within 12 hours, and are tracked and insured by USPS. The delivery is discreet and will never mention anything."
+  },
+  {
+   "section": "Progression",
+   "path": "main>section:nth-of-type(2)>div>h2",
+   "new": "How Hemorrhoids Progress After Childbirth"
+  },
+  {
+   "section": "Progression",
+   "path": "main>section:nth-of-type(2)>div>div>div:nth-of-type(1)>div:nth-of-type(2)>h3",
+   "new": "The first signs after childbirth"
+  },
+  {
+   "section": "Progression",
+   "path": "main>section:nth-of-type(2)>div>div>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(2)",
+   "new": "You see some slight blood after each bowel movement. You have an itchy, burning feeling that just doesn't seem to go away."
+  },
+  {
+   "section": "Progression",
+   "path": "main>section:nth-of-type(2)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>h3",
+   "new": "Temporary fixes fail"
+  },
+  {
+   "section": "Progression",
+   "path": "main>section:nth-of-type(2)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(2)",
+   "new": "It hurts to go, and for hours after. And they don't shrink entirely anymore. You buy creams and suppositories, but they only help temporarily."
+  },
+  {
+   "section": "Progression",
+   "path": "main>section:nth-of-type(2)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>h3",
+   "new": "How it affects your daily life"
+  },
+  {
+   "section": "Progression",
+   "path": "main>section:nth-of-type(2)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(2)",
+   "new": "You need a quarter roll to get clean after every toilet visit. And you feel embarrassed during intimate moments. You dread every toilet visit and are afraid this is permanent."
   }
  ],
  "images": []
