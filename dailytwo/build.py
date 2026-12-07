@@ -144,6 +144,16 @@ for _o,_n in [('<path d="M3 8c3-3 6 3 9 0s6-3 9 0M3 16c3-3 6 3 9 0s6-3 9 0"/>','
  ('<path d="M12 3.5c3 4 6 7.4 6 10.5a6 6 0 0 1-12 0c0-3.1 3-6.5 6-10.5z"/>','<path d="M7 3h10l-1.5 11h-7z"/><path d="M10 14h4v3h-4z"/><path d="M4 4l16 16"/>')]:
     assert _o in _f,_o; _f=_f.replace(_o,_n,1)
 src=src[:_i]+_f+src[_j:]
+
+# blue panel texts + icon 2D (from editor, 7 Dec)
+_rep('<p class="ey">' + PNAME + '</p><h2>Support that starts on the inside<sup>†</sup></h2><p>One bottle, two small capsules, one glass of water. Nutrients for healthy veins and normal circulation<sup>†</sup>, with every milligram printed on the label so you can show it to your doctor.</p>',
+ '<p class="ey">1,000mg Diosmin + Hesperidin Hemorrhoids Capsules</p><h2>Drains the pooled blood from within</h2><p>Our high-potency Diosmin + Hesperidin capsules tighten the vein walls so pooled blood flows back to your heart. They also restore the elasticity of the fibers around your hemorrhoids, pulling them back into place. No more pain, no more itching.</p>')
+for _o,_n in [('Supports<br>circulation<sup>†</sup>','Drains Pooled Blood'),('Supports<br>vein health<sup>†</sup>','Restores Tissue Elasticity'),('Free Easy<br>Habits guide','Clean In<br>Seconds'),('No messy<br>creams','No Creams<br>No Suppositories')]:
+    _rep(_o,_n)
+_i=src.index('<div class="f4">'); _j=src.index('<div class="tri">',_i)
+_f=src[_i:_j].replace('<path d="M12 3l8 3v6c0 5-3.5 8-8 9.5C7.500 20 4 17 4 12V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/>','<path d="M7 12h1.2l1.3-3 2 6 2-6 2 6 1.3-3H17"/><path d="M2 12h3M19 12h3M4 10l-2 2 2 2M20 10l2 2-2 2"/>',1)
+assert 'M7 12h1.2' in _f
+src=src[:_i]+_f+src[_j:]
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>' + PNAME + ' | Just Jenny</title>', '<title>' + PNAME + ' – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
