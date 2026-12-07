@@ -208,6 +208,10 @@ _rep('<p><span class="tbd">support email</span></p><p><span class="tbd">phone</s
 _G='https://www.getjustjenny.com/pages/'
 _rep('<div class="fc"><a href="#">About Us</a><a href="#">Contact Us</a><a href="#">FAQ</a><a href="#">Track My Order</a><a href="#">Manage Subscription</a><a href="#">Your Privacy Choices</a></div><div><a href="#">Terms of Service</a><a href="#">Privacy Policy</a><a href="#">Return &amp; Refund Policy</a><a href="#">Shipping Policy</a><a href="#">Payment Policy</a><a href="#">Subscription &amp; Cancellation Policy</a></div>',
  '<div class="fc"><a href="'+_G+'contact" target="_blank" rel="noopener">Contact Us</a><a href="#faq">FAQ</a></div><div><a href="'+_G+'terms-of-service" target="_blank" rel="noopener">Terms of Service</a><a href="'+_G+'privacy-policy" target="_blank" rel="noopener">Privacy Policy</a><a href="'+_G+'refund-policy" target="_blank" rel="noopener">Return &amp; Refund Policy</a></div>')
+
+# remove footer fine print (his call, 7 Dec)
+_i=src.index('<div class="fine">'); _j=src.index('</div>',_i)+6
+src=src[:_i]+src[_j:]
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
