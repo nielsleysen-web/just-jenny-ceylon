@@ -123,6 +123,10 @@ for _ic in _BI:
     _ul = _ul.replace(_CK, '<li><i class="bt"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">' + _ic + '</svg></i>', 1)
 src = src[:_bu] + _ul + src[_bue:]
 src = src.replace('</head>', '<style>.ben .bt{flex:none;width:44px;height:44px;border-radius:12px;background:#fff;color:#3440CF;display:grid;place-items:center;box-shadow:0 0 0 1px #D9DEFB}.ben li{gap:14px}.ben .bt svg{width:30px;height:30px}@media(max-width:767px){.ben .bt{width:40px;height:40px}.ben .bt svg{width:23px;height:23px}}</style>\n</head>', 1)
+# Rondjes op galerijslide 1 (7 dec 2026)
+_rep('Two small<br>capsules', 'Made in<br>the USA')
+_rep('Plain box<br>delivery', 'Discreet<br>bottle +<br>shipping')
+src = src.replace('</head>', '<style>.sld .rnd.r2{font-size:10.5px;line-height:1.08}@media(max-width:767px){.sld .rnd.r2{font-size:8px}}</style>\n</head>', 1)
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>The Daily Two | Just Jenny</title>', '<title>The Daily Two – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
