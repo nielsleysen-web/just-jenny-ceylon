@@ -224,6 +224,11 @@ def _sv(m):
 _f=_re.sub(r'<svg class="ic"[^>]*>.*?</svg>',_sv,_f,flags=_re.S)
 assert _n[0]==9,_n
 src=src[:_i]+_f+src[_j:]
+
+# remove 3 promise tiles (7 Dec)
+import re as _re2
+for _t in ['FDA-registered facility','90-day guarantee','Small Capsules']:
+    _n0=len(src); src=_re2.sub(r'<div class="pc"><svg class="ic"[^>]*>(?:(?!</svg>).)*</svg><b>(?:<span class="tbd">)?'+_re2.escape(_t)+r'(?:</span>)?</b></div>','',src,count=1,flags=_re2.S); assert len(src)<_n0,_t
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>' + PNAME + ' | Just Jenny</title>', '<title>' + PNAME + ' – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)

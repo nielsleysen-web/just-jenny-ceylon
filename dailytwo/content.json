@@ -160,6 +160,12 @@
    "label": "Gallery 4",
    "src": "assets/uploads/ed-img-4.webp?v=g4",
    "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#6",
+   "label": "Gallery 6",
+   "src": "assets/uploads/ed-img-6.webp?v=g6",
+   "type": "image/webp"
   }
  ]
 }
