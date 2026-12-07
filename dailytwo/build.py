@@ -127,8 +127,12 @@ src = src.replace('</head>', '<style>.ben .bt{flex:none;width:44px;height:44px;b
 _rep('Two small<br>capsules', 'Made in<br>the USA')
 _rep('Plain box<br>delivery', 'Discreet<br>bottle +<br>shipping')
 src = src.replace('</head>', '<style>.sld .rnd.r2{font-size:10.5px;line-height:1.08}@media(max-width:767px){.sld .rnd.r2{font-size:8px}}</style>\n</head>', 1)
+# Productnaam (7 dec 2026)
+PNAME = 'Diosmin + Hesperidin Hemorrhoids Capsules'
+_rep('<title>The Daily Two | Just Jenny</title>', '<title>' + PNAME + ' | Just Jenny</title>')
+_rep('>The Daily Two</p><h2>Support that starts on', '>' + PNAME + '</p><h2>Support that starts on')
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
-ed = src.replace('<title>The Daily Two | Just Jenny</title>', '<title>The Daily Two – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
+ed = src.replace('<title>' + PNAME + ' | Just Jenny</title>', '<title>' + PNAME + ' – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
 open(D + 'editor/index.html', 'w').write(ed)
 print('ok')
