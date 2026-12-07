@@ -76,6 +76,11 @@
    "original": "",
    "new": "If your hemorrhoids don't shrink, the pain doesn't go away, or your bathroom trips don't get shorter, we pay you back. No questions asked.",
    "html": "If your hemorrhoids don't shrink, the pain doesn't go away, or your bathroom trips don't get shorter, we pay you back. No questions asked."
+  },
+  {
+   "section": "Shipping & Returns",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(4)>details:nth-of-type(4)>div",
+   "new": "All of our orders are shipped within 12 hours, and are tracked and insured by USPS. The delivery is discreet and will never mention anything."
   }
  ],
  "images": []
