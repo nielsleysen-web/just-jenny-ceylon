@@ -213,6 +213,7 @@ _rep('<div class="fc"><a href="#">About Us</a><a href="#">Contact Us</a><a href=
 _i=src.index('<div class="fine">'); _j=src.index('</div>',_i)+6
 src=src[:_i]+src[_j:]
 src=src.replace('</head>','<style>@media(max-width:767px){.sld.ed-img.has-img{background-size:contain!important;background-color:#FFFAEE}}</style></head>',1)
+src=src.replace('</head>','<style>.bots.ed-img.has-img{background-size:contain!important;background-position:center!important;background-repeat:no-repeat!important}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))

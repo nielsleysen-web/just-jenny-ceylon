@@ -124,6 +124,24 @@
    "label": "Gallery 1",
    "src": "assets/uploads/ed-img-1.webp?v=hero1",
    "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#7",
+   "label": "Bundle 1",
+   "src": "assets/uploads/ed-img-7.webp?v=b1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#8",
+   "label": "Bundle 2",
+   "src": "assets/uploads/ed-img-8.webp?v=b1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#9",
+   "label": "Bundle 3",
+   "src": "assets/uploads/ed-img-9.webp?v=b1",
+   "type": "image/webp"
   }
  ]
 }
