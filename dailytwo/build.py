@@ -131,6 +131,7 @@ src = src.replace('</head>', '<style>.sld .rnd.r2{font-size:10.5px;line-height:1
 PNAME = 'Diosmin + Hesperidin Hemorrhoids Capsules'
 _rep('<title>The Daily Two | Just Jenny</title>', '<title>' + PNAME + ' | Just Jenny</title>')
 _rep('>The Daily Two</p><h2>Support that starts on', '>' + PNAME + '</p><h2>Support that starts on')
+_rep('<blockquote>A cream is for the moment. A routine is for the other 23 hours.</blockquote>', "<blockquote>Surface creams and stool relaxants don't help to drain the pooled blood, you have to contract the vein wall muscles and restore the fibre elasticity around the hemorrhoids</blockquote>")
 live = src.replace('</head>', '<meta name="robots" content="noindex">\n' + LIVE + '</head>', 1)
 ed = src.replace('<title>' + PNAME + ' | Just Jenny</title>', '<title>' + PNAME + ' – Edit &amp; publish</title>').replace('</head>', '<meta name="robots" content="noindex,nofollow">\n' + ED + '</head>', 1)
 open(D + 'index.html', 'w').write(live)
