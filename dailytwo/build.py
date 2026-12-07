@@ -166,6 +166,7 @@ _k='<b>90-day guarantee</b></div>'
 _rep(_k,_k+_NEWPC)
 src=src.replace('</head>','<style>@media(min-width:900px){.pcs{display:flex!important;flex-wrap:wrap;justify-content:center}.pcs .pc{flex:0 0 calc((100% - 70px)/6)}}</style></head>',1)
 
+_rep('<h2>Made to a standard you can check</h2>','<h2>Tested by third-party laboratories.<br>Recommended by gastroenterologists.</h2>')
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
