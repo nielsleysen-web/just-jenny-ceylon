@@ -246,6 +246,10 @@ _s=src.index('<svg class="bt',_i); src=src[:_s]+'<img class="bt-ph" src="/dailyt
 src=src.replace('</head>','<style>.tri.tri-ph{top:-26px;width:50%;right:2%}.tri-ph img{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 18px #0b0d3355)}@media(max-width:899px){.tri.tri-ph{width:100%;top:auto}}.ch .bt-ph{width:96px;height:auto;filter:drop-shadow(0 10px 10px #15174a33)}@media(min-width:900px){.w.pdp{max-width:1240px;grid-template-columns:minmax(0,550fr) minmax(0,480fr)}}</style></head>',1)
 src=src.replace('</head>','<style>.gimg.has-img{width:96px!important;height:90px!important;background-size:contain!important}@media(max-width:600px){.gimg.has-img{width:70px!important;height:66px!important}}</style></head>',1)
 src=src.replace('</head>','<style>.ui{align-items:start!important}.u .gimg{flex:none}.u s{display:block;min-height:1.4em}.u b{min-height:2.4em;display:flex;align-items:flex-start;justify-content:center}.sv{white-space:nowrap}</style></head>',1)
+
+# timeline fills while scrolling (8 Dec)
+src=src.replace('</head>','<style>.tln li:not(:last-child):after{background:linear-gradient(90deg,#fff calc(var(--p,0)*100%),#8f97ea 0)!important}.tln .dot{transition:background .25s,transform .25s}.tln li.on .dot{background:#fff;transform:scale(1.15)}@media(max-width:899px){.tln li:not(:last-child):after{background:linear-gradient(180deg,#fff calc(var(--p,0)*100%),#8f97ea 0)!important}}</style></head>',1)
+src=src.replace('</body>','<script>(function(){var l=document.querySelector(".tln");if(!l)return;var li=[].slice.call(l.children),n=li.length-1;function u(){var r=l.getBoundingClientRect(),h=innerHeight;var t=Math.max(0,Math.min(1,(h*0.8-r.top)/(r.height*0.9+h*0.2)));var x=t*n;li.forEach(function(e,i){e.style.setProperty("--p",Math.max(0,Math.min(1,x-i)));e.classList.toggle("on",x>=i-0.001)})}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u()})()</script></body>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
