@@ -30,4 +30,6 @@ css='''<style>.bds{display:grid!important;grid-template-columns:repeat(3,1fr)!im
 s=s.replace('</head>',css+'</head>',1).replace('</body>','<div class="abtag">Preview: offer B</div></body>',1)
 s=s.replace('<meta name="robots"','<meta name="x"') 
 s=s.replace('<head>','<head><meta name="robots" content="noindex">',1)
+s=s.replace("new URL('https://checkout.getjustjenny.com/en/hemorrhoids')","new URL('https://checkout.getjustjenny.com/en/hemorrhoids-b')")
+assert 'en/hemorrhoids-b' in s
 os.makedirs(D+'/b',exist_ok=True); open(D+'/b/index.html','w').write(s); print('B ok')
