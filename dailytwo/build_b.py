@@ -15,17 +15,17 @@ def card(v,cls,name,free,n,pop):
 new=card(1,'','Buy One',False,1,False)+card(2,'pop','Buy 1 Get 1',True,2,True)+card(3,'val','Buy 2 Get 2',True,4,False)
 s=s[:i]+new+s[j:]
 s=s.replace("prices:{1:29.95,2:54.95,3:74.95}","prices:{1:39.95,2:39.95,3:79.95}").replace("was:{1:60,2:120,3:180}","was:{1:49.95,2:99.90,3:199.80}")
-css='''<style>.bds{display:grid!important;grid-template-columns:1fr!important;gap:10px!important}
+css='''<style>.bds{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:8px!important;align-items:stretch!important;margin-top:22px}
 .bd.bb .bc{padding:0!important;overflow:hidden;border-width:2px;border-radius:14px;height:auto!important}
 .bd.bb .mp{display:block;background:var(--b);color:#fff;font-weight:800;font-size:15px;text-align:center;padding:6px}
-.bd.bb .in{display:grid;grid-template-columns:40% 60%;align-items:center;padding:10px 10px;min-height:0}
+.bd.bb .in{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px 6px 12px;flex:1}.bd.bb .bc{display:flex!important;flex-direction:column}.bd.bb:not(.pop) .bc{margin-top:31px;height:calc(100% - 31px)!important}
 .bb-b{display:flex;justify-content:center;align-items:flex-end}.bb-b img{height:74px;margin:0 -10px;filter:drop-shadow(0 3px 3px #0002)}
 .bb-b.n4 img{height:56px;margin:0 -13px}.bb-b.n4 img:nth-child(2),.bb-b.n4 img:nth-child(3){height:66px;position:relative;z-index:1}
 .bd.bb .bt{display:flex;flex-direction:column;align-items:center;text-align:center}
-.bd.bb .nm{font-weight:800;font-size:17px;line-height:1.1}.bd.bb .fr{font-style:normal;font-weight:800;color:var(--b);font-size:18px;line-height:1.1}
+.bd.bb .nm{font-weight:800;font-size:16px;line-height:1.15}.bd.bb .fr{font-style:normal;font-weight:800;color:var(--b);font-size:18px;line-height:1.1}
 .bd.bb b{font-size:20px;font-weight:800;margin-top:6px;color:var(--i)}.bd.bb s{color:#8a8ca8;font-size:14px}
-.u[data-u="1"],.u[data-u="2"],.pl2{display:none!important}.ui{grid-template-columns:1fr!important;justify-items:center}
-@media(max-width:899px){.bds{grid-template-columns:1fr!important}.bd.bb .in{grid-template-columns:40% 60%;min-height:0;padding:12px 10px}.bb-b img{height:70px}.bb-b.n4 img{height:54px}.bb-b.n4 img:nth-child(2),.bb-b.n4 img:nth-child(3){height:62px}}
+.unl{display:none!important}.bd.bb .mp{font-size:13px;padding:6px 4px}
+.bb-b.n4 img{height:48px;margin:0 -12px}.bb-b.n4 img:nth-child(2),.bb-b.n4 img:nth-child(3){height:56px}.bb-b img{height:66px}
 .abtag{position:fixed;left:10px;bottom:10px;z-index:99;background:#15174A;color:#fff;font:700 12px Figtree;padding:6px 10px;border-radius:8px;opacity:.85}</style>'''
 s=s.replace('</head>',css+'</head>',1).replace('</body>','<div class="abtag">Preview: offer B</div></body>',1)
 s=s.replace('<meta name="robots"','<meta name="x"') 
