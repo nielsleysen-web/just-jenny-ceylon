@@ -279,6 +279,11 @@ _i=src.index('<div class="sgs">'); _j=src.index('</section>',_i)
 _f=src[_i:_j]; assert _f.count('<div class="sg"><div class="scn"')==3
 src=src[:_i]+_f.replace('<div class="sg"><div class="scn"','<div class="sg"><div class="scn ed-img sg-ph"')+src[_j:]
 src=src.replace('</head>','<style>.scn.sg-ph.has-img{background-size:cover!important;background-position:center 20%!important}.scn.sg-ph.has-img>*{visibility:hidden}.mo figcaption{display:none!important}.mo{width:220px!important;height:290px!important}@media(max-width:600px){.mo{width:170px!important;height:225px!important}}.prm h2{font-size:clamp(19px,4.6vw,34px)!important;max-width:none!important}.prm h2 br{display:block}</style></head>',1)
+
+# fibers before/after illustration replaces surface/within visual (8 Dec)
+_i=src.index('<div class="two">'); _e=_block(src,_i,'div')
+src=src[:_i]+'<div class="two fib"><img src="/dailytwo/assets/fibers.webp" alt="Before: torn fibers around a swollen hemorrhoid. After: elastic fibers holding it in place." width="1024" height="1024"></div>'+src[_e:]
+src=src.replace('</head>','<style>.two.fib{display:block!important;background:#fff;border-radius:22px;overflow:hidden;padding:0!important;aspect-ratio:1/1}.two.fib img{width:100%;height:100%;object-fit:cover;display:block}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
