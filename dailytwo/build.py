@@ -293,10 +293,10 @@ src=src.replace('</head>','<style>@media(max-width:600px){h1{font-size:clamp(20p
 
 # A/B-test offer (8 Dec): jjb-track (dashboard A/B Tests) + pageid; B-page overrides pageid in build_b.py
 src=src.replace('</head>','<meta name="pageid" content="offer-a"><script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" async></script></head>',1)
-# benefit 2 icon: toilet + check (painless), 8 Dec
+# benefit 2 icon: soft cloud (painless), 8 Dec
 _o='<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 1 0 2.4-5.7"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 4v4h4"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/>'
 assert src.count(_o)==1
-src=src.replace(_o,'<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h5v7H6zM4 10h13a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM8 15l-1 6h7l-1-6"/><path d="M15.5 5.5l1.7 1.7 3.3-3.3"/></g>',1)
+src=src.replace(_o,'<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-8 5.5 5.5 0 0 0-10.6 1.5A3.3 3.3 0 0 0 7 18z"/></g>',1)
 
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
