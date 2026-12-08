@@ -256,6 +256,8 @@ _TP='<a class="rate tp"><b class="tp-w">Excellent</b><span class="tp-stars" aria
 assert src.count('<h1>')==1
 src=src.replace('<h1>',_TP+'<h1>',1)
 src=src.replace('</head>','<style>.rate.tp{display:flex;align-items:center;gap:7px;flex-wrap:nowrap;white-space:nowrap;margin:0 0 10px;font-size:14px;color:var(--i);text-decoration:none}.tp-w{font-size:16px;font-weight:700}.tp-stars{display:inline-flex;gap:2px}.tp-stars i{font-style:normal;width:21px;height:21px;display:grid;place-items:center;background:#00B67A;color:#fff;font-size:14px;line-height:1}.tp-b{display:inline-flex;align-items:center;gap:3px;font-weight:700;font-size:15px}.tp-logo{width:18px;height:18px}@media(max-width:600px){.rate.tp{gap:5px;font-size:12.5px}.tp-w{font-size:14px}.tp-stars i{width:18px;height:18px;font-size:12px}.tp-b{font-size:13.5px}}</style></head>',1)
+src=src.replace('</head>','<style>.mq{animation:mq 70s linear infinite!important}.stp:hover .mq{animation-play-state:running!important}.stp{overflow:hidden}</style></head>',1)
+src=src.replace('<figcaption>Garden table</figcaption>','<figcaption>Two a day</figcaption>')
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))

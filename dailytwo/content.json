@@ -204,12 +204,6 @@
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#15",
-   "label": "Daily 3",
-   "src": "assets/uploads/daily-15.webp?v=1",
-   "type": "image/webp"
-  },
-  {
    "key": ".ed-img#21",
    "label": "Daily 9",
    "src": "assets/uploads/daily-21.webp?v=1",
@@ -225,6 +219,30 @@
    "key": ".ed-img#20",
    "label": "Daily 8",
    "src": "assets/uploads/daily-20.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#15",
+   "label": "Daily 3",
+   "src": "assets/uploads/daily-15.webp?v=2",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#16",
+   "label": "Daily 4",
+   "src": "assets/uploads/daily-16.webp?v=2",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#17",
+   "label": "Daily 5",
+   "src": "assets/uploads/daily-17.webp?v=2",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#19",
+   "label": "Daily 7",
+   "src": "assets/uploads/daily-19.webp?v=2",
    "type": "image/webp"
   }
  ]
