@@ -284,6 +284,7 @@ src=src.replace('</head>','<style>.scn.sg-ph.has-img{background-size:cover!impor
 _i=src.index('<div class="two">'); _e=_block(src,_i,'div')
 src=src[:_i]+'<div class="two fib"><img src="/dailytwo/assets/fibers.webp" alt="Before: torn fibers around a swollen hemorrhoid. After: elastic fibers holding it in place." width="1024" height="1024"></div>'+src[_e:]
 src=src.replace('</head>','<style>.two.fib{display:block!important;background:#fff;border-radius:22px;overflow:hidden;padding:0!important;aspect-ratio:1/1}.two.fib img{width:100%;height:100%;object-fit:cover;display:block}</style></head>',1)
+src=src.replace('</head>','<style>@media(min-width:900px){.sg{grid-template-columns:1fr!important;min-height:0!important;align-content:start}.sg .scn.sg-ph{aspect-ratio:2/3;height:auto!important;min-height:0!important}.sg>div:last-child{align-self:start}}@media(max-width:899px){.sg .scn.sg-ph{aspect-ratio:2/3;height:auto!important;align-self:start}}.scn.sg-ph.has-img{background-size:cover!important;background-position:center!important}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
