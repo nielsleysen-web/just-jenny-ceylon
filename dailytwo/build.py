@@ -258,6 +258,21 @@ src=src.replace('<h1>',_TP+'<h1>',1)
 src=src.replace('</head>','<style>.rate.tp{display:flex;align-items:center;gap:7px;flex-wrap:nowrap;white-space:nowrap;margin:0 0 10px;font-size:14px;color:var(--i);text-decoration:none}.tp-w{font-size:16px;font-weight:700}.tp-stars{display:inline-flex;gap:2px}.tp-stars i{font-style:normal;width:21px;height:21px;display:grid;place-items:center;background:#00B67A;color:#fff;font-size:14px;line-height:1}.tp-b{display:inline-flex;align-items:center;gap:3px;font-weight:700;font-size:15px}.tp-logo{width:18px;height:18px}@media(max-width:600px){.rate.tp{gap:5px;font-size:12.5px}.tp-w{font-size:14px}.tp-stars i{width:18px;height:18px;font-size:12px}.tp-b{font-size:13.5px}}</style></head>',1)
 src=src.replace('</head>','<style>.mq{animation:mq 70s linear infinite!important}.stp:hover .mq{animation-play-state:running!important}.stp{overflow:hidden}</style></head>',1)
 src=src.replace('<figcaption>Garden table</figcaption>','<figcaption>Two a day</figcaption>')
+
+# Add To Cart -> checkout (8 Dec): radio 1/2/3 -> ?b=1/3/5, keep UTM/fbclid
+src=src.replace("$('.atc').onclick=()=>{$('#ce').hidden=true;$('#ci').hidden=false;$('#cd').showModal()};","$('.atc').onclick=()=>{const v=$('[name=b]:checked').value,u=new URL('https://checkout.getjustjenny.com/en/hemorrhoids');u.searchParams.set('b',{1:1,2:3,3:5}[v]||3);new URLSearchParams(location.search).forEach((x,k)=>{if(k!=='b')u.searchParams.set(k,x)});location.href=u.toString()};",1)
+assert "checkout.getjustjenny.com/en/hemorrhoids" in src
+
+# gift badge under "Buy 2/3" (8 Dec) + Christmas gifts label
+import re as _re3
+for _q,_t in [('2','+1 FREE GIFT'),('3','+2 FREE GIFTS')]:
+    _b='<span class="bdg">'+_t+'</span>'; assert _b in src
+    src=src.replace(_b,'',1)
+    _k='<span class="bn">Buy '+_q+'</span>'; assert _k in src
+    src=src.replace(_k,_k+'<span class="bdg bdg-in">'+_t+'</span>',1)
+src=src.replace('</head>','<style>.bdg.bdg-in{position:static;transform:none;display:inline-block;margin:4px 0 2px;font-size:11.5px;padding:3px 8px}.bt2{display:flex;flex-direction:column;align-items:flex-end}@media(max-width:899px){.bt2{align-items:center}}</style></head>',1)
+src=src.replace('Opening gifts unlocked','Christmas gifts unlocked')
+src=src.replace('</head>','<style>main>section:nth-of-type(1) h2 b{color:var(--y);font-weight:inherit}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))

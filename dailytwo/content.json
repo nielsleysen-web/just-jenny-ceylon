@@ -47,7 +47,8 @@
    "section": "Why",
    "path": "main>section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(2)>h2",
    "original": "It was never about willpower",
-   "new": "Why your hemorrhoids show up after childbirth"
+   "new": "Why your hemorrhoids show up after childbirth",
+   "html": "Why your hemorrhoids show up after <b>childbirth</b>"
   },
   {
    "section": "Why",
