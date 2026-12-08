@@ -172,6 +172,24 @@
    "label": "Gallery 6",
    "src": "assets/uploads/ed-img-sf.webp?v=sf1",
    "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#10",
+   "label": "Gift 1",
+   "src": "assets/uploads/gift-10.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#11",
+   "label": "Gift 2",
+   "src": "assets/uploads/gift-11.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#12",
+   "label": "Gift 3",
+   "src": "assets/uploads/gift-12.webp?v=1",
+   "type": "image/webp"
   }
  ]
 }
