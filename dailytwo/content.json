@@ -190,6 +190,30 @@
    "label": "Gift 3",
    "src": "assets/uploads/gift-12.webp?v=1",
    "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#13",
+   "label": "Daily 1",
+   "src": "assets/uploads/daily-13.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#14",
+   "label": "Daily 2",
+   "src": "assets/uploads/daily-14.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#15",
+   "label": "Daily 3",
+   "src": "assets/uploads/daily-15.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#21",
+   "label": "Daily 9",
+   "src": "assets/uploads/daily-21.webp?v=1",
+   "type": "image/webp"
   }
  ]
 }
