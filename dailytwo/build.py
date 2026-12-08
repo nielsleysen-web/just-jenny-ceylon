@@ -250,6 +250,12 @@ src=src.replace('</head>','<style>.ui{align-items:start!important}.u .gimg{flex:
 # timeline fills while scrolling (8 Dec)
 src=src.replace('</head>','<style>.tln li:not(:last-child):after{background:linear-gradient(90deg,#fff calc(var(--p,0)*100%),#8f97ea 0)!important}.tln .dot{transition:background .25s,transform .25s}.tln li.on .dot{background:#fff;transform:scale(1.15)}@media(max-width:899px){.tln li:not(:last-child):after{background:linear-gradient(180deg,#fff calc(var(--p,0)*100%),#8f97ea 0)!important}}</style></head>',1)
 src=src.replace('</body>','<script>(function(){var l=document.querySelector(".tln");if(!l)return;var li=[].slice.call(l.children),n=li.length-1;function u(){var r=l.getBoundingClientRect(),h=innerHeight;var t=Math.max(0,Math.min(1,(h*0.8-r.top)/(r.height*0.9+h*0.2)));var x=t*n;li.forEach(function(e,i){e.style.setProperty("--p",Math.max(0,Math.min(1,x-i)));e.classList.toggle("on",x>=i-0.001)})}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u()})()</script></body>',1)
+
+# Trustpilot rating above title (8 Dec), same as cayenne pages
+_TP='<a class="rate tp"><b class="tp-w">Excellent</b><span class="tp-stars" aria-label="5 out of 5"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><span class="tp-n">928 reviews on</span><span class="tp-b"><svg class="tp-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00B67A" d="M12 1.5l2.9 7.6 8.1.4-6.3 5.1 2.1 7.9L12 18l-6.8 4.5 2.1-7.9L1 9.5l8.1-.4z"/></svg>Trustpilot</span></a>'
+assert src.count('<h1>')==1
+src=src.replace('<h1>',_TP+'<h1>',1)
+src=src.replace('</head>','<style>.rate.tp{display:flex;align-items:center;gap:7px;flex-wrap:nowrap;white-space:nowrap;margin:0 0 10px;font-size:14px;color:var(--i);text-decoration:none}.tp-w{font-size:16px;font-weight:700}.tp-stars{display:inline-flex;gap:2px}.tp-stars i{font-style:normal;width:21px;height:21px;display:grid;place-items:center;background:#00B67A;color:#fff;font-size:14px;line-height:1}.tp-b{display:inline-flex;align-items:center;gap:3px;font-weight:700;font-size:15px}.tp-logo{width:18px;height:18px}@media(max-width:600px){.rate.tp{gap:5px;font-size:12.5px}.tp-w{font-size:14px}.tp-stars i{width:18px;height:18px;font-size:12px}.tp-b{font-size:13.5px}}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
