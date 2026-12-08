@@ -69,7 +69,7 @@ _rep('<span class="bc"><span class="top"><span class="bots n3">', '<span class="
 _rep('<span class="bn">Buy 3<em>+2 FREE GIFTS</em></span>', '<span class="bn">Buy 3</span>')
 _rep('<b>FREE Travel Box</b>', '<b>FREE Habit Tracker</b>')
 _rep('<b>FREE <span class="tbd">Gift 3</span></b>', '<b>FREE Secret Gift</b>')
-_rep('giftValue:{1:null,2:null}', 'giftValue:{1:null,2:29.95}')
+_rep('giftValue:{1:null,2:null}', 'giftValue:{1:9.95,2:29.95}')
 _rep("$$('[data-gv]').forEach(e=>e.textContent=m(CFG.giftValue[e.dataset.gv]));", "$$('[data-gv]').forEach(e=>e.textContent=CFG.giftValue[e.dataset.gv]==null?'':m(CFG.giftValue[e.dataset.gv]));")
 # fotovakjes voor de 3 cadeaus: de tekening blijft staan tot er in de editor een foto in gesleept wordt
 _ui = src.index('<div class="ui">'); _ue = src.index('<p class="stk', _ui)
@@ -208,7 +208,7 @@ src=src.replace('</body>','<script>(function(){function sync(){var o=document.qu
 _CK='<svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12.5l3 3 5.5-7"/></svg>'
 _TL=[('Week 1','Calming the itching &amp; burning','The blood is slowly being drained from the hemorrhoids. They stop leaking fluid, so no more itching and burning.','No more burning &amp; itching','Easier bathroom visits'),
  ('Week 2-3','The hemorrhoids pull back','The fibers around your hemorrhoids regain their elasticity and are pulled back into place.','No more bloody wipes','Clean in seconds'),
- ('Week 3-5','The vein walls get stronger','Hesperidin strengthens the vein walls so they no longer let blood through and can no longer swell. This keeps the hemorrhoids from coming back.','No more flare-ups','Stronger vein walls'),
+ ('Week 3-5','The vein walls get stronger','Hesperidin strengthens the vein walls so they no longer let blood through and can no longer swell. This prevents the hemorrhoids from coming back.','No more flare-ups','Stronger vein walls'),
  ('Week 6+','Lasting comfort','The pooled blood has been pushed out of the hemorrhoids and the surrounding fibers have healed. No more itching, pain or blood, and you can get fully clean again after every toilet visit.','Sit comfortably again','Confident in bed')]
 _i=src.index('<ol class="tln">'); _j=src.index('</ol>',_i)
 src=src[:_i]+'<ol class="tln">'+''.join(f'<li><span class="dot"></span><p class="wk">{w}</p><p class="wt"><span class="wm">{w}: </span>{t}</p><p>{b}</p><p class="wc">{_CK}{c1}</p><p class="wc">{_CK}{c2}</p></li>' for w,t,b,c1,c2 in _TL)+src[_j:]
@@ -285,6 +285,11 @@ _i=src.index('<div class="two">'); _e=_block(src,_i,'div')
 src=src[:_i]+'<div class="two fib"><img src="/dailytwo/assets/fibers.webp?v=2" alt="Before: torn fibers around a swollen hemorrhoid. After: elastic fibers holding it in place." width="1024" height="1024"></div>'+src[_e:]
 src=src.replace('</head>','<style>.two.fib{display:block!important;background:#fff;border-radius:22px;overflow:hidden;padding:0!important;aspect-ratio:1/1}.two.fib img{width:100%;height:100%;object-fit:cover;display:block}</style></head>',1)
 src=src.replace('</head>','<style>@media(min-width:900px){.sg{grid-template-columns:1fr!important;min-height:0!important;align-content:start}.sg .scn.sg-ph{aspect-ratio:2/3;height:auto!important;min-height:0!important}.sg>div:last-child{align-self:start}}@media(max-width:899px){.sg .scn.sg-ph{aspect-ratio:2/3;height:auto!important;align-self:start}}.scn.sg-ph.has-img{background-size:cover!important;background-position:center!important}</style></head>',1)
+
+# 8 Dec: shipping gift value $4.95, h1 smaller on mobile
+assert '<s><span class="tbd">$0.00</span>' in src
+src=src.replace('<s><span class="tbd">$0.00</span>','<s>$4.95',1)
+src=src.replace('</head>','<style>@media(max-width:600px){h1{font-size:clamp(20px,7.6vw,34px)!important;line-height:1.12}}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
