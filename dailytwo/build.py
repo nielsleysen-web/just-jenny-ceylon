@@ -260,7 +260,7 @@ src=src.replace('</head>','<style>.mq{animation:mq 70s linear infinite!important
 src=src.replace('<figcaption>Garden table</figcaption>','<figcaption>Two a day</figcaption>')
 
 # Add To Cart -> checkout (8 Dec): radio 1/2/3 -> ?b=1/3/5, keep UTM/fbclid
-src=src.replace("$('.atc').onclick=()=>{$('#ce').hidden=true;$('#ci').hidden=false;$('#cd').showModal()};","$('.atc').onclick=()=>{const v=$('[name=b]:checked').value,u=new URL('https://checkout.getjustjenny.com/en/hemorrhoids');u.searchParams.set('b',{1:1,2:3,3:5}[v]||3);new URLSearchParams(location.search).forEach((x,k)=>{if(k!=='b')u.searchParams.set(k,x)});location.href=u.toString()};",1)
+src=src.replace("$('.atc').onclick=()=>{$('#ce').hidden=true;$('#ci').hidden=false;$('#cd').showModal()};","$('.atc').onclick=()=>{const v=$('[name=b]:checked').value,u=new URL('https://checkout.getjustjenny.com/en/hemorrhoids');u.searchParams.set('b',{1:1,2:3,3:5}[v]||3);new URLSearchParams(location.search).forEach((x,k)=>{if(k!=='b')u.searchParams.set(k,x)});const a=document.createElement('a');a.href=u.toString();a.style.display='none';document.body.appendChild(a);a.click()};",1)
 assert "checkout.getjustjenny.com/en/hemorrhoids" in src
 
 # gift badge under "Buy 2/3" (8 Dec) + Christmas gifts label
@@ -290,6 +290,9 @@ src=src.replace('</head>','<style>@media(min-width:900px){.sg{grid-template-colu
 assert '<s><span class="tbd">$0.00</span>' in src
 src=src.replace('<s><span class="tbd">$0.00</span>','<s>$4.95',1)
 src=src.replace('</head>','<style>@media(max-width:600px){h1{font-size:clamp(20px,7.6vw,34px)!important;line-height:1.12}}</style></head>',1)
+
+# A/B-test offer (8 Dec): jjb-track (dashboard A/B Tests) + pageid; B-page overrides pageid in build_b.py
+src=src.replace('</head>','<meta name="pageid" content="offer-a"><script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" async></script></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))

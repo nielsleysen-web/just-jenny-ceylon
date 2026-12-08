@@ -25,6 +25,18 @@ export default function middleware(request) {
   // in het dashboard bij de listicle-funnel blijven (funnel = domein + eerste padsegment)
   // /broad (en /broad/editor) → kopie van /general om verder te veralgemenen (cayenne/broad), eigen funnel
   // /general (en /general/editor) → de algemene versie van de salespagina (cayenne/general), eigen funnel in het dashboard
+  // A/B-test offer op shop.getjustjenny.com (8 dec 2026): 50% offer A (/dailytwo), 50% offer B (/dailytwo/b).
+  // Vaste toewijzing per bezoeker via cookie jj_offer (90 dagen); ?offer=a|b forceert een variant (testen).
+  // Meting: pageid offer-a / offer-b via jjb-track → dashboard "A/B Tests" (shop.getjustjenny.com/).
+  if (dir === '/dailytwo' && p === '') {
+    const ck = (request.headers.get('cookie') || '').match(/(?:^|;\s*)jj_offer=(a|b)/);
+    const force = (url.searchParams.get('offer') || '').toLowerCase();
+    const v = force === 'a' || force === 'b' ? force : ck ? ck[1] : (Math.random() < 0.5 ? 'a' : 'b');
+    url.pathname = v === 'b' ? '/dailytwo/b/' : '/dailytwo';
+    const h = new Headers({ 'x-middleware-rewrite': url.toString(), 'Cache-Control': 'private, no-store' });
+    if (!ck || ck[1] !== v) h.append('Set-Cookie', `jj_offer=${v}; Path=/; Max-Age=7776000; SameSite=Lax; Secure`);
+    return new Response(null, { headers: h });
+  }
   url.pathname = p === '/listicle/sales' ? dir : (p.startsWith('/listicle') || p.startsWith('/general') || p.startsWith('/broad')) ? dir + p : p.startsWith('/editor') ? dir + '/editor' : dir;
   return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } });
 }

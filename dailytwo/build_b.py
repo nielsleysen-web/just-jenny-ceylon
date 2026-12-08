@@ -27,9 +27,10 @@ css='''<style>.bds{display:grid!important;grid-template-columns:repeat(3,1fr)!im
 .unl{display:none!important}.bd.bb .mp{font-size:13px;padding:6px 4px}
 .bb-b.n4 img{height:48px;margin:0 -12px}.bb-b.n4 img:nth-child(2),.bb-b.n4 img:nth-child(3){height:56px}.bb-b img{height:66px}
 .abtag{position:fixed;left:10px;bottom:10px;z-index:99;background:#15174A;color:#fff;font:700 12px Figtree;padding:6px 10px;border-radius:8px;opacity:.85}.bd.bb .nm{font-size:clamp(10px,2.9vw,16px)!important;white-space:nowrap}.bd.bb .fr{font-size:clamp(12px,3.6vw,18px)!important}.bd.bb b{font-size:clamp(13px,4vw,20px)!important;margin-top:4px}.bd.bb s{font-size:clamp(10px,3vw,14px)!important}@media(min-width:900px){.bd.bb .nm{font-size:15px!important}.bd.bb .fr{font-size:16px!important}.bd.bb b{font-size:18px!important}.bd.bb s{font-size:13px!important}}.bb-b img{height:clamp(46px,14vw,70px)!important;margin:0 -8px!important}.bb-b.n4 img{height:clamp(34px,10vw,50px)!important;margin:0 -10px!important}.bb-b.n4 img:nth-child(2),.bb-b.n4 img:nth-child(3){height:clamp(40px,12vw,58px)!important}</style>'''
-s=s.replace('</head>',css+'</head>',1).replace('</body>','<div class="abtag">Preview: offer B</div></body>',1)
+s=s.replace('</head>',css+'</head>',1)
 s=s.replace('<meta name="robots"','<meta name="x"') 
-s=s.replace('<head>','<head><meta name="robots" content="noindex">',1)
 s=s.replace("new URL('https://checkout.getjustjenny.com/en/hemorrhoids')","new URL('https://checkout.getjustjenny.com/en/hemorrhoids-b')")
 assert 'en/hemorrhoids-b' in s
+assert '<meta name="pageid" content="offer-a">' in s
+s=s.replace('<meta name="pageid" content="offer-a">','<meta name="pageid" content="offer-b">')
 os.makedirs(D+'/b',exist_ok=True); open(D+'/b/index.html','w').write(s); print('B ok')
