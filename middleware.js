@@ -17,7 +17,7 @@ export default function middleware(request) {
     return; // andere domeinen (o.a. Vercel-previews): gewoon de map tonen
   }
   // cayenne.getjustjenny.com → /cayenne (zelfde patroon voor elk nieuw product: <product>.getjustjenny.com)
-  const dir = host.startsWith('sageleaf.') ? '/sage' : host.startsWith('cayenne.') ? '/cayenne' : null;
+  const dir = host.startsWith('sageleaf.') ? '/sage' : host.startsWith('cayenne.') ? '/cayenne' : host.startsWith('shop.') ? '/dailytwo' : null; // shop.getjustjenny.com → Hemorrhoids Capsules (dailytwo)
   if (!dir) return; // niets doen
   // /listicle (en /listicle/editor) → de listicle van dat product (cayenne/listicle)
   const p = url.pathname.replace(/\/$/, '');
