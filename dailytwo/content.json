@@ -193,57 +193,75 @@
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#13",
+   "key": ".ed-img#16",
    "label": "Daily 1",
    "src": "assets/uploads/daily-13.webp?v=1",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#14",
+   "key": ".ed-img#17",
    "label": "Daily 2",
    "src": "assets/uploads/daily-14.webp?v=1",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#21",
+   "key": ".ed-img#24",
    "label": "Daily 9",
    "src": "assets/uploads/daily-21.webp?v=1",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#18",
+   "key": ".ed-img#21",
    "label": "Daily 6",
    "src": "assets/uploads/daily-18.webp?v=1",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#20",
+   "key": ".ed-img#23",
    "label": "Daily 8",
    "src": "assets/uploads/daily-20.webp?v=1",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#15",
+   "key": ".ed-img#18",
    "label": "Daily 3",
    "src": "assets/uploads/daily-15.webp?v=2",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#16",
+   "key": ".ed-img#19",
    "label": "Daily 4",
    "src": "assets/uploads/daily-16.webp?v=2",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#17",
+   "key": ".ed-img#20",
    "label": "Daily 5",
    "src": "assets/uploads/daily-17.webp?v=2",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#19",
+   "key": ".ed-img#22",
    "label": "Daily 7",
    "src": "assets/uploads/daily-19.webp?v=2",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#13",
+   "label": "Stage 1",
+   "src": "assets/uploads/stage-1.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#14",
+   "label": "Stage 2",
+   "src": "assets/uploads/stage-2.webp?v=1",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#15",
+   "label": "Stage 3",
+   "src": "assets/uploads/stage-3.webp?v=1",
    "type": "image/webp"
   }
  ]

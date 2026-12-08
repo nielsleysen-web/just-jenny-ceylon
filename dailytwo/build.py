@@ -273,6 +273,12 @@ for _q,_t in [('2','+1 FREE GIFT'),('3','+2 FREE GIFTS')]:
 src=src.replace('</head>','<style>.bdg.bdg-in{position:static;transform:none;display:inline-block;margin:4px 0 2px;font-size:11.5px;padding:3px 8px}.bt2{display:flex;flex-direction:column;align-items:flex-end}@media(max-width:899px){.bt2{align-items:center}}</style></head>',1)
 src=src.replace('Opening gifts unlocked','Christmas gifts unlocked')
 src=src.replace('</head>','<style>main>section:nth-of-type(1) h2 b{color:var(--y);font-weight:inherit}</style></head>',1)
+
+# stage photos (8 Dec) + bigger captionless daily cards + promise headline
+_i=src.index('<div class="sgs">'); _j=src.index('</section>',_i)
+_f=src[_i:_j]; assert _f.count('<div class="sg"><div class="scn"')==3
+src=src[:_i]+_f.replace('<div class="sg"><div class="scn"','<div class="sg"><div class="scn ed-img sg-ph"')+src[_j:]
+src=src.replace('</head>','<style>.scn.sg-ph.has-img{background-size:cover!important;background-position:center 20%!important}.scn.sg-ph.has-img>*{visibility:hidden}.mo figcaption{display:none!important}.mo{width:220px!important;height:290px!important}@media(max-width:600px){.mo{width:170px!important;height:225px!important}}.prm h2{font-size:clamp(19px,4.6vw,34px)!important;max-width:none!important}.prm h2 br{display:block}</style></head>',1)
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
