@@ -310,3 +310,6 @@ ed = src.replace('<title>' + PNAME + ' | Just Jenny</title>', '<title>' + PNAME 
 open(D + 'index.html', 'w').write(live)
 open(D + 'editor/index.html', 'w').write(ed)
 print('ok')
+
+import subprocess as _sp, sys as _sys
+_sp.run([_sys.executable, __file__.rsplit("/",1)[0]+"/build_b.py"], check=True)
