@@ -270,7 +270,7 @@ for _q,_t in [('2','+1 FREE GIFT'),('3','+2 FREE GIFTS')]:
     src=src.replace(_b,'',1)
     _k='<span class="bn">Buy '+_q+'</span>'; assert _k in src
     src=src.replace(_k,_k+'<span class="bdg bdg-in">'+_t+'</span>',1)
-src=src.replace('</head>','<style>.bdg.bdg-in{position:static;transform:none;display:inline-block;margin:4px 0 2px;font-size:11.5px;padding:3px 8px}.bt2{display:flex;flex-direction:column;align-items:flex-end}@media(max-width:899px){.bt2{align-items:center}}</style></head>',1)
+src=src.replace('</head>','<style>.bdg.bdg-in{position:static;transform:none;display:inline-block;margin:4px 0 2px;font-size:11.5px;padding:3px 8px}.bt2{display:flex;flex-direction:column;align-items:flex-end}.bt2 .bp{margin-top:6px}@media(max-width:899px){.top{height:auto!important;align-content:start;gap:6px!important}.bt2{display:flex!important;flex-direction:column;align-items:center;gap:0}.bn{order:0!important;min-height:0!important;margin-top:2px}.bdg.bdg-in{margin:6px 0 0!important}.bt2 .bp{margin-top:6px!important}.bc{padding:10px 6px!important}.bots{height:72px!important}}</style></head>',1)
 src=src.replace('Opening gifts unlocked','Christmas gifts unlocked')
 src=src.replace('</head>','<style>main>section:nth-of-type(1) h2 b{color:var(--y);font-weight:inherit}</style></head>',1)
 
@@ -282,7 +282,7 @@ src=src.replace('</head>','<style>.scn.sg-ph.has-img{background-size:cover!impor
 
 # fibers before/after illustration replaces surface/within visual (8 Dec)
 _i=src.index('<div class="two">'); _e=_block(src,_i,'div')
-src=src[:_i]+'<div class="two fib"><img src="/dailytwo/assets/fibers.webp" alt="Before: torn fibers around a swollen hemorrhoid. After: elastic fibers holding it in place." width="1024" height="1024"></div>'+src[_e:]
+src=src[:_i]+'<div class="two fib"><img src="/dailytwo/assets/fibers.webp?v=2" alt="Before: torn fibers around a swollen hemorrhoid. After: elastic fibers holding it in place." width="1024" height="1024"></div>'+src[_e:]
 src=src.replace('</head>','<style>.two.fib{display:block!important;background:#fff;border-radius:22px;overflow:hidden;padding:0!important;aspect-ratio:1/1}.two.fib img{width:100%;height:100%;object-fit:cover;display:block}</style></head>',1)
 src=src.replace('</head>','<style>@media(min-width:900px){.sg{grid-template-columns:1fr!important;min-height:0!important;align-content:start}.sg .scn.sg-ph{aspect-ratio:2/3;height:auto!important;min-height:0!important}.sg>div:last-child{align-self:start}}@media(max-width:899px){.sg .scn.sg-ph{aspect-ratio:2/3;height:auto!important;align-self:start}}.scn.sg-ph.has-img{background-size:cover!important;background-position:center!important}</style></head>',1)
 # promise tile icon picks (7 Dec)
