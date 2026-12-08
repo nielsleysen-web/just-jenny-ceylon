@@ -293,6 +293,11 @@ src=src.replace('</head>','<style>@media(max-width:600px){h1{font-size:clamp(20p
 
 # A/B-test offer (8 Dec): jjb-track (dashboard A/B Tests) + pageid; B-page overrides pageid in build_b.py
 src=src.replace('</head>','<meta name="pageid" content="offer-a"><script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" async></script></head>',1)
+# benefit 2 icon: smiley (painless), 8 Dec
+_o='<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 1 0 2.4-5.7"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 4v4h4"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/>'
+assert src.count(_o)==1
+src=src.replace(_o,'<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14.2c1 1.5 2.4 2.3 4 2.3s3-.8 4-2.3"/></g><circle cx="9" cy="9.8" r="1.2" fill="currentColor"/><circle cx="15" cy="9.8" r="1.2" fill="currentColor"/>',1)
+
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
