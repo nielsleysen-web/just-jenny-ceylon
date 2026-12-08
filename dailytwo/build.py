@@ -298,6 +298,12 @@ _o='<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="r
 assert src.count(_o)==1
 src=src.replace(_o,'<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-8 5.5 5.5 0 0 0-10.6 1.5A3.3 3.3 0 0 0 7 18z"/></g>',1)
 
+# remove placeholder texts from source (8 Dec)
+import re as _re
+src=_re.sub(r'<div class="rv"><span class="tbd">Verified review goes here</span><small>[^<]*</small></div>','',src)
+src=src.replace(' <span class="tbd">Formula and full Supplement Facts go here.</span>','').replace(' <span class="tbd">Shipping time and costs to confirm.</span>','')
+assert 'goes here' not in src and 'go here' not in src and 'to confirm' not in src
+
 # promise tile icon picks (7 Dec)
 import json as _js, re as _re
 _pk=_js.load(open(__file__.rsplit('/',1)[0]+'/pc_icons.json'))
