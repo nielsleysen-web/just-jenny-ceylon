@@ -1,7 +1,7 @@
 // sageleaf.justjenny.com → de Sage Leaf-salespagina (map /sage) op de root van dat domein.
 // Alle andere domeinen (cannella.getjustjenny.com …) blijven ongewijzigd, behalve de oude cayenne-adressen
 // op cannella.getjustjenny.com: die sturen door naar cayenne.getjustjenny.com (één funnel in het dashboard).
-export const config = { matcher: ['/', '/editor', '/editor/', '/listicle', '/listicle/', '/listicle/editor', '/listicle/editor/', '/listicle/sales', '/listicle/sales/', '/cayenne', '/cayenne/', '/cayenne/listicle', '/cayenne/listicle/', '/general', '/general/', '/general/editor', '/general/editor/', '/broad', '/broad/', '/broad/editor', '/broad/editor/'] };
+export const config = { matcher: ['/', '/2', '/2/', '/editor', '/editor/', '/listicle', '/listicle/', '/listicle/editor', '/listicle/editor/', '/listicle/sales', '/listicle/sales/', '/cayenne', '/cayenne/', '/cayenne/listicle', '/cayenne/listicle/', '/general', '/general/', '/general/editor', '/general/editor/', '/broad', '/broad/', '/broad/editor', '/broad/editor/'] };
 
 export default function middleware(request) {
   const url = new URL(request.url);
@@ -37,6 +37,8 @@ export default function middleware(request) {
     if (!ck || ck[1] !== v) h.append('Set-Cookie', `jj_offer=${v}; Path=/; Max-Age=7776000; SameSite=Lax; Secure`);
     return new Response(null, { headers: h });
   }
+  // /2 → nieuwe versie van de landingspagina (dailytwo/2), los van de A/B-split (10 dec 2026)
+  if (dir === '/dailytwo' && p === '/2') { url.pathname = '/dailytwo/2/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   url.pathname = p === '/listicle/sales' ? dir : (p.startsWith('/listicle') || p.startsWith('/general') || p.startsWith('/broad')) ? dir + p : p.startsWith('/editor') ? dir + '/editor' : dir;
   return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } });
 }
