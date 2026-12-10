@@ -91,6 +91,9 @@ _NQ = [
 ]
 _new = ['<details><summary>%s<span class="pl" aria-hidden="true"></span></summary><div class="an">%s</div></details>' % x for x in _NQ] + _keep
 s = s[:_a] + '<div class="fq"><div>' + ''.join(_new[:6]) + '</div><div>' + ''.join(_new[6:]) + '</div></div></div>' + s[_b:]
+# why section image: gut before/after (10 Dec)
+_a = s.index('<div class="two fib"><img'); _b = s.index('>', s.index('<img', _a)) + 1
+s = s[:_a] + '<div class="two fib"><img src="/dailytwo/assets/gut-before-after.webp" alt="Before: a dry intestine with hard, cracked stool. After: a healthy intestine with soft stool moving down." width="1200" height="1200">' + s[_b:]
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
 if not os.path.exists(D + '2/content.json'):
