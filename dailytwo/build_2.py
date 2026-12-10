@@ -56,7 +56,7 @@ for _k in (3, 2, 1, 0):
     if _v: _f = _f[:_m[_k].start()] + _v.replace('width="44" height="44"', 'width="34" height="34" aria-hidden="true" style="display:block;margin:0 auto 12px;color:var(--y)"') + _f[_m[_k].end():]
 s = s[:_i] + _f + s[_j:]
 # stage cards on desktop: photo left, text right (like the reference), 10 Dec
-s = s.replace('</head>', '<style>@media(min-width:900px){.sg{grid-template-columns:38fr 62fr!important;min-height:330px!important;align-content:stretch!important}.sg .scn.sg-ph{aspect-ratio:auto!important;height:100%!important;min-height:330px!important}.scn.sg-ph.has-img{background-position:center 15%!important}.sg>div:last-child{align-self:center!important;padding:26px 24px}}</style></head>', 1)
+s = s.replace('</head>', '<style>@media(min-width:900px){.sg{grid-template-columns:38fr 62fr!important;min-height:330px!important;align-content:stretch!important}.sg .scn.sg-ph{aspect-ratio:auto!important;height:100%!important;min-height:330px!important}.scn.sg-ph.has-img{background-position:center 15%!important}.sg:first-child .scn.sg-ph.has-img{background-position:78% 15%!important}.sg>div:last-child{align-self:center!important;padding:26px 24px}}</style></head>', 1)
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
 if not os.path.exists(D + '2/content.json'):
