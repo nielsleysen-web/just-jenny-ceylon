@@ -7,9 +7,9 @@ for o, n in [('<meta name="pageid" content="offer-a">', '<meta name="pageid" con
     assert o in s, o; s = s.replace(o, n, 1)
 if '<meta name="robots" content="noindex">' not in s:
     s = s.replace('</head>', '<meta name="robots" content="noindex"></head>', 1)
-# extra bold line under the subheadline (div, not p, so content.json p:nth-of-type paths stay valid)
+# extra bold line under the subheadline (<b>, not p/div, so content.json nth-of-type paths stay valid)
 _i = s.index('<p class="ld">'); _j = s.index('</p>', _i) + 4
-s = s[:_j] + '<div class="nb" style="margin:12px 0 22px;font-weight:700;color:var(--b);font-size:1.02em;line-height:1.4">No temporary disgusting creams or awkward doctor visits</div>' + s[_j:]
+s = s[:_j] + '<b class="nb" style="display:block;margin:12px 0 22px;font-weight:700;color:var(--b);font-size:1.02em;line-height:1.4">No temporary disgusting creams or awkward doctor visits</b>' + s[_j:]
 # benefit icons for the 4 new benefits (10 Dec)
 _G = '<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
 _ICONS = [
@@ -24,6 +24,8 @@ for _k in range(4):
     _e = _parts[_k + 1].index('</i>')
     _parts[_k + 1] = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">' + _ICONS[_k] + '</svg>' + _parts[_k + 1][_e:]
 s = s[:_i] + '<i class="bt">'.join(_parts) + s[_j:]
+# guarantee text (10 Dec)
+s = s.replace("If your hemorrhoids don't shrink, the pain doesn't go away, or your bathroom trips don't get shorter,", "If your bathroom visits aren't painless and the itching and burning aren't gone after 90 days,")
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
 if not os.path.exists(D + '2/content.json'):
