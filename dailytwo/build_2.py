@@ -37,6 +37,15 @@ for _o, _n in [
  ("Blood on the toilet paper and in the toilet bowl every time you wipe.", "You have to strain very hard, which hurts even more."),
 ]:
     assert _o in s, _o; s = s.replace(_o, _n)
+# blue panel: two-stage angle (10 Dec)
+for _o, _n in [
+ ('<p class="ey">1,000mg Diosmin + Hesperidin Hemorrhoids Capsules</p>', '<p class="ey">Two-Stage Release Hemorrhoids Capsules</p>'),
+ ("Our high-potency Diosmin + Hesperidin capsules tighten the vein walls so pooled blood flows back to your heart. They also restore the elasticity of the fibers around your hemorrhoids, pulling them back into place. No more pain, no more itching.",
+  "The first two-stage mechanism that drains the pooled blood from your hemorrhoids by contracting the vein walls, and restores the healthy gut bacteria that soften and hydrate your stool. So you don't have to strain so hard and you stop developing hemorrhoids."),
+ ('Drains Pooled Blood</div>', 'Supports Healthy<br>Gut Bacteria</div>'), ('Restores Tissue Elasticity</div>', 'Supports Painless<br>Bowel Movements</div>'),
+ ('Clean In<br>Seconds</div>', 'Reduces Hemorrhoid<br>Swelling</div>'), ('No Creams<br>No Suppositories</div>', 'Reduces Itching<br>&amp; Burning</div>'),
+]:
+    assert s.count(_o) == 1, (_o, s.count(_o)); s = s.replace(_o, _n)
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
 if not os.path.exists(D + '2/content.json'):
