@@ -53,7 +53,7 @@ _i = s.index('<div class="f4">'); _j = s.index('<div class="tri', _i)
 _f = s[_i:_j]; _m = list(_re2.finditer(r'<svg class="ic".*?</svg>', _f, _re2.S)); assert len(_m) == 4
 for _k in (3, 2, 1, 0):
     _v = _PP.get(str(_k + 1))
-    if _v: _f = _f[:_m[_k].start()] + _v.replace('width="44" height="44"', 'width="34" height="34" aria-hidden="true" style="display:block;margin:0 auto 10px;color:var(--y)"') + _f[_m[_k].end():]
+    if _v: _f = _f[:_m[_k].start()] + _v.replace('width="44" height="44"', 'width="34" height="34" aria-hidden="true" style="display:block;margin:0 auto 12px;color:var(--y)"') + _f[_m[_k].end():]
 s = s[:_i] + _f + s[_j:]
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
