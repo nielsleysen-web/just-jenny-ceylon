@@ -293,6 +293,14 @@ src=src.replace('</head>','<style>@media(max-width:600px){h1{font-size:clamp(20p
 
 # A/B-test offer (8 Dec): jjb-track (dashboard A/B Tests) + pageid; B-page overrides pageid in build_b.py
 src=src.replace('</head>','<meta name="pageid" content="offer-a"><script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" async></script></head>',1)
+# Meta pixel on the landing page (10 Dec): same pixel + product id scheme as the cayenne page and the checkout.
+# PageView + ViewContent on load, InitiateCheckout on Add To Cart. Never in the editor (JJ_EDITOR).
+_PIX = ("<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');"
+        "window.JJ_PID='10759731052810';document.addEventListener('DOMContentLoaded',function(){if(window.JJ_EDITOR)return;window.JJ_PX=true;fbq('init','2040844393290901');fbq('track','PageView');fbq('track','ViewContent',{content_ids:[JJ_PID],content_type:'product',currency:'USD'})});</script>")
+src=src.replace('</head>',_PIX+'</head>',1)
+_o="document.body.appendChild(a);a.click()};"
+assert src.count(_o)==1
+src=src.replace(_o,"document.body.appendChild(a);if(window.JJ_PX){try{fbq('track','InitiateCheckout',{content_ids:[JJ_PID],content_type:'product',num_items:(window.JJ_QTY||{1:1,2:2,3:3})[v]||1,value:CFG.prices[v]||0,currency:'USD'})}catch(e){}setTimeout(()=>a.click(),250)}else a.click()};",1)
 # benefit 2 icon: soft cloud (painless), 8 Dec
 _o='<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 1 0 2.4-5.7"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 4v4h4"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/>'
 assert src.count(_o)==1

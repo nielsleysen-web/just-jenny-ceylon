@@ -33,4 +33,7 @@ s=s.replace("new URL('https://checkout.getjustjenny.com/en/hemorrhoids')","new U
 assert 'en/hemorrhoids-b' in s
 assert '<meta name="pageid" content="offer-a">' in s
 s=s.replace('<meta name="pageid" content="offer-a">','<meta name="pageid" content="offer-b">')
+# Meta pixel: offer B bundles hold 1 / 2 / 4 bottles (num_items for InitiateCheckout)
+assert "window.JJ_PID='10759731052810';" in s
+s=s.replace("window.JJ_PID='10759731052810';","window.JJ_PID='10759731052810';window.JJ_QTY={1:1,2:2,3:4};",1)
 os.makedirs(D+'/b',exist_ok=True); open(D+'/b/index.html','w').write(s); print('B ok')
