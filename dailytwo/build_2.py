@@ -46,6 +46,15 @@ for _o, _n in [
  ('Clean In<br>Seconds</div>', 'Reduces Hemorrhoid<br>Swelling</div>'), ('No Creams<br>No Suppositories</div>', 'Reduces Itching<br>&amp; Burning</div>'),
 ]:
     assert s.count(_o) == 1, (_o, s.count(_o)); s = s.replace(_o, _n)
+# blue panel icons (picked): 2/pan_icons.json maps position -> full svg
+import json as _json2, re as _re2
+_PP = _json2.load(open(D + '2/pan_icons.json'))
+_i = s.index('<div class="f4">'); _j = s.index('<div class="tri', _i)
+_f = s[_i:_j]; _m = list(_re2.finditer(r'<svg class="ic".*?</svg>', _f, _re2.S)); assert len(_m) == 4
+for _k in (3, 2, 1, 0):
+    _v = _PP.get(str(_k + 1))
+    if _v: _f = _f[:_m[_k].start()] + _v.replace('width="44" height="44"', 'width="34" height="34" aria-hidden="true" style="display:block;margin:0 auto 10px;color:var(--y)"') + _f[_m[_k].end():]
+s = s[:_i] + _f + s[_j:]
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
 if not os.path.exists(D + '2/content.json'):
