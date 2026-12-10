@@ -75,6 +75,22 @@ _TL2 = [
 _ol = '<ol class="tln">' + ''.join('<li><span class="dot"></span><p class="wk">%s</p><p class="wt"><span class="wm">%s: </span>%s</p><p>%s</p>%s</li>' % (w, w, t, p, ''.join('<p class="wc">' + _chk + c + '</p>' for c in cs)) for w, t, p, cs in _TL2) + '</ol>'
 s = s[:_a] + _ol + s[_b:]
 s = s.replace('</head>', '<style>@media(min-width:768px){.tln{grid-template-columns:repeat(3,1fr)!important}}</style></head>', 1)
+# FAQ: 7 objection questions + the 4 practical ones (10 Dec)
+import re as _re4
+_a = s.index('<div class="fq">'); _b = s.index('</section>', _a)
+_old = _re4.findall(r'<details>.*?</details>', s[_a:_b], _re4.S); assert len(_old) == 7
+_keep = _old[3:]
+_NQ = [
+ ("I've tried everything and it always comes back. Why would this be different?", "Creams, wipes and sitz baths only treat the skin on the outside. The swollen veins and the hard stools that cause them stay untouched, so it returns the moment you stop. The two-stage capsule works on both from within: it tightens the vein walls and restores the gut bacteria that keep your stool soft."),
+ ("Creams only gave me relief for a few hours. How long does this last?", "A cream numbs the surface for 2 to 3 hours and then wears off. A capsule doesn't numb anything. It drains the pooled blood day after day, so the relief builds up instead of wearing off."),
+ ("Fiber and laxatives left me bloated and crampy. Will this do the same?", "No. Fiber adds bulk and laxatives force your bowels to move, which is why they cause gas and cramps. Hesperidin feeds the bacteria you already have, so your stool softens naturally. No bloating, no cramps, no dependency."),
+ ("I already took probiotics and they did nothing. Isn't this the same?", "Most probiotics are destroyed by stomach acid before they reach your gut. This formula doesn't add new bacteria. It feeds your own, right where they live, in your intestines."),
+ ("Do I still need wipes, sitz baths and my cushion?", "That whole routine exists because nothing fixed the cause. Two capsules with a glass of water is the whole routine. Nothing to apply, nothing to carry in your handbag."),
+ ("My doctor just told me to eat more fiber. Why did nobody explain this?", "Most advice stops at \"eat more fiber\" or \"wait until you need surgery\". Nobody explains that as you age, your gut bacteria decline, your stool hardens and you strain more. That pressure is what creates hemorrhoids. This capsule was made for exactly that cause."),
+ ("I'm scared of banding or surgery. Is this an alternative?", "Many women try it first because they want to avoid one to two weeks of pain and time off work. There's no procedure and no recovery, and you have 90 days to see if it works for you, or your money back."),
+]
+_new = ['<details><summary>%s<span class="pl" aria-hidden="true"></span></summary><div class="an">%s</div></details>' % x for x in _NQ] + _keep
+s = s[:_a] + '<div class="fq"><div>' + ''.join(_new[:6]) + '</div><div>' + ''.join(_new[6:]) + '</div></div></div>' + s[_b:]
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
 if not os.path.exists(D + '2/content.json'):
