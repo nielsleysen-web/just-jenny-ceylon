@@ -327,3 +327,4 @@ print('ok')
 
 import subprocess as _sp, sys as _sys
 _sp.run([_sys.executable, __file__.rsplit("/",1)[0]+"/build_b.py"], check=True)
+_sp.run([_sys.executable, __file__.rsplit("/",1)[0]+"/build_2.py"], check=True)
