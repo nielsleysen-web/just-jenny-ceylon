@@ -13,10 +13,10 @@ s = s[:_j] + '<div class="nb" style="margin:12px 0 22px;font-weight:700;color:va
 # benefit icons for the 4 new benefits (10 Dec)
 _G = '<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
 _ICONS = [
- _G + '<path d="M6 3h5v7H6zM4 10h13a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM8 15l-1 6h7l-1-6"/><path d="M15.5 5.5l1.7 1.7 3.3-3.3"/></g>',
- _G + '<rect x="5" y="7" width="14" height="10" rx="5"/><path d="M5 12H2.5M19 12h2.5M8 7V4.5M16 17v2.5M12 7V5M12 17v2"/></g><circle cx="9.5" cy="12" r="1.2" fill="currentColor"/><circle cx="14.5" cy="11" r="1" fill="currentColor"/>',
+ _G + '<ellipse cx="8" cy="9" rx="4" ry="5"/><path d="M8 4h9c2.2 0 4 2.2 4 5s-1.8 5-4 5h-3v6H8V14"/></g><ellipse cx="8" cy="9" rx="1.3" ry="1.7" fill="currentColor"/>',
+ _G + '<path d="M7 4h10a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-2"/><path d="M7 4a3 3 0 0 0-3 3v9a3 3 0 0 0 3 3h1"/><path d="M8 8h8M8 8c-1.2 0-1.2 2.5 0 2.5h8c1.2 0 1.2 2.5 0 2.5H8c-1.2 0-1.2 2.5 0 2.5h4v4.5"/></g>',
  _G + '<path d="M10.2 13.8 6.7 17.3a3.5 3.5 0 0 1-5-5l3.5-3.5z" transform="translate(2.5 1)"/><path d="M13.8 10.2l3.5-3.5a3.5 3.5 0 0 1 5 5l-3.5 3.5z" transform="translate(-2.5 -1)"/><path d="M12 3v2M12 19v2"/></g>',
- _G + '<path d="M12 21c-3.9 0-6.5-2.6-6.5-6 0-4 3.3-6 4.5-11 2.6 2.300 3.4 4.500 3.400 6.300 1-.900 1.500-2.100 1.600-3.300 2 1.800 3.500 4.600 3.500 8 0 3.400-2.600 6-6.500 6z"/><path d="M3 3l18 18"/></g>',
+ _G + '<path d="M20.5 12A8.5 8.5 0 1 1 18 6"/><path d="M18.5 2.5V6.5h-4"/></g><text x="12" y="15.2" text-anchor="middle" font-size="8.5" font-weight="800" font-family="Arial,sans-serif" fill="currentColor">24</text>',
 ]
 _i = s.index('<ul class="ben">'); _j = s.index('</ul>', _i)
 _u = s[_i:_j]; _parts = _u.split('<i class="bt">'); assert len(_parts) == 5
