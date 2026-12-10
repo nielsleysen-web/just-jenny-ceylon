@@ -29,6 +29,14 @@ for _k in range(4):
 s = s[:_i] + '<i class="bt">'.join(_parts) + s[_j:]
 # guarantee text (10 Dec)
 s = s.replace("If your hemorrhoids don't shrink, the pain doesn't go away, or your bathroom trips don't get shorter,", "If your bathroom visits aren't painless and the itching and burning aren't gone after 90 days,")
+# "why" section: constipation angle (10 Dec)
+for _o, _n in [
+ ("Creams and softeners can't reach the cause. Your vein walls need to tighten and your fibers need their elasticity back.", "To get rid of your bulging hemorrhoids, you need to restore the production of healthy gut bacteria in your intestines."),
+ ("Every bathroom visit hurts so badly, and the pain lasts for hours after.", "You see blood every time you wipe."),
+ ("Using almost a quarter roll of toilet paper to get clean.", "You feel like you can never get completely clean down there."),
+ ("Blood on the toilet paper and in the toilet bowl every time you wipe.", "You have to strain very hard, which hurts even more."),
+]:
+    assert _o in s, _o; s = s.replace(_o, _n)
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
 if not os.path.exists(D + '2/content.json'):
