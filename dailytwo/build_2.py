@@ -9,7 +9,7 @@ if '<meta name="robots" content="noindex">' not in s:
     s = s.replace('</head>', '<meta name="robots" content="noindex"></head>', 1)
 # extra bold line under the subheadline (div, not p, so content.json p:nth-of-type paths stay valid)
 _i = s.index('<p class="ld">'); _j = s.index('</p>', _i) + 4
-s = s[:_j] + '<div class="nb" style="margin:12px 0 22px;font-weight:700;color:var(--b);font-size:1.02em;line-height:1.4">No temporary sticky creams or awkward doctor visits</div>' + s[_j:]
+s = s[:_j] + '<div class="nb" style="margin:12px 0 22px;font-weight:700;color:var(--b);font-size:1.02em;line-height:1.4">No temporary disgusting creams or awkward doctor visits</div>' + s[_j:]
 # benefit icons for the 4 new benefits (10 Dec)
 _G = '<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
 _ICONS = [
