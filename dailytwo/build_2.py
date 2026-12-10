@@ -19,10 +19,13 @@ _ICONS = [
  _G + '<path d="M20.5 12A8.5 8.5 0 1 1 18 6"/><path d="M18.5 2.5V6.5h-4"/></g><text x="12" y="15.2" text-anchor="middle" font-size="8.5" font-weight="800" font-family="Arial,sans-serif" fill="currentColor">24</text>',
 ]
 _i = s.index('<ul class="ben">'); _j = s.index('</ul>', _i)
+import json as _json
+_PK = _json.load(open(D + '2/ben_icons.json'))  # picked icons (full svg) for benefits 1-3
 _u = s[_i:_j]; _parts = _u.split('<i class="bt">'); assert len(_parts) == 5
 for _k in range(4):
     _e = _parts[_k + 1].index('</i>')
-    _parts[_k + 1] = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">' + _ICONS[_k] + '</svg>' + _parts[_k + 1][_e:]
+    _svg = _PK.get(str(_k + 1), '').replace('width="44" height="44"', 'width="26" height="26" aria-hidden="true"') or '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">' + _ICONS[_k] + '</svg>'
+    _parts[_k + 1] = _svg + _parts[_k + 1][_e:]
 s = s[:_i] + '<i class="bt">'.join(_parts) + s[_j:]
 # guarantee text (10 Dec)
 s = s.replace("If your hemorrhoids don't shrink, the pain doesn't go away, or your bathroom trips don't get shorter,", "If your bathroom visits aren't painless and the itching and burning aren't gone after 90 days,")
