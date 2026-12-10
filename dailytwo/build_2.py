@@ -63,6 +63,18 @@ s = s[:_a] + '<svg class="ic" width="34" height="34" viewBox="0 0 24 24" aria-hi
 # comparison: generic hemorrhoid cream tube (no brand)
 _a = s.index('<svg class="tb"'); _b = s.index('</svg>', _a) + 6
 s = s[:_a] + '<svg class="tb" viewBox="0 0 64 118" role="img" aria-label="A tube of hemorrhoid cream"><defs><linearGradient id="tbg" x1="0" x2="1"><stop offset="0" stop-color="#d9d9de"/><stop offset=".3" stop-color="#ffffff"/><stop offset=".7" stop-color="#f3f3f6"/><stop offset="1" stop-color="#c9c9d0"/></linearGradient></defs><path d="M5 3h54v7H5z" fill="#b9b9c2"/><path d="M9 3v7M15 3v7M21 3v7M27 3v7M33 3v7M39 3v7M45 3v7M51 3v7" stroke="#9a9aa5" stroke-width="1"/><path d="M5 10h54l-8 78H13z" fill="url(#tbg)" stroke="#b9b9c2" stroke-width=".8"/><path d="M7.6 36h48.8l-2.9 28H10.5z" fill="#C8372D"/><text x="32" y="47.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="6.2" font-weight="8" fill="#fff" letter-spacing=".2">HEMORRHOID</text><text x="32" y="58" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="8" fill="#fff" letter-spacing=".6">CREAM</text><path d="M9.3 28h45.4" stroke="#C8372D" stroke-width="1.6"/><path d="M11.2 70h41.600M11.7 75h30" stroke="#a9a9b3" stroke-width="1.4" stroke-linecap="round"/><path d="M22 88h20v5H22z" fill="#d0d0d7"/><rect x="18" y="93" width="28" height="22" rx="3.5" fill="#f4f4f6" stroke="#b9b9c2" stroke-width=".8"/><path d="M23 95v18M28 95v18M32 95v18M36 95v18M41 95v18" stroke="#cfcfd6" stroke-width="1"/></svg>' + s[_b:]
+# timeline: 3 weeks, gut angle (10 Dec)
+import re as _re3
+_a = s.index('<ol class="tln">'); _b = s.index('</ol>', _a) + 5
+_chk = _re3.search(r'<p class="wc">(<svg.*?</svg>)', s[_a:_b], _re3.S).group(1)
+_TL2 = [
+ ('Week 1', 'The itching and burning ease', 'Your hemorrhoids shrink and stop leaking fluid. So the burning, itchy feeling fades.', ['Less burning and itching', 'More comfort every day']),
+ ('Week 2', 'Painless bathroom visits', 'Your stool feels softer and more hydrated. You stop straining hard at every toilet visit, and the pressure on your hemorrhoids drops.', ['Less straining on the toilet', 'No more pressure on your hemorrhoids']),
+ ('Week 3', 'The lumps are completely gone', "The flare-ups don't come back. You no longer feel anxious every time you have to go to the toilet. You see no more blood when you wipe, and you forget you ever had them.", ['The hemorrhoids are gone for good', 'You feel like yourself again']),
+]
+_ol = '<ol class="tln">' + ''.join('<li><span class="dot"></span><p class="wk">%s</p><p class="wt"><span class="wm">%s: </span>%s</p><p>%s</p>%s</li>' % (w, w, t, p, ''.join('<p class="wc">' + _chk + c + '</p>' for c in cs)) for w, t, p, cs in _TL2) + '</ol>'
+s = s[:_a] + _ol + s[_b:]
+s = s.replace('</head>', '<style>@media(min-width:768px){.tln{grid-template-columns:repeat(3,1fr)!important}}</style></head>', 1)
 os.makedirs(D + '2', exist_ok=True)
 open(D + '2/index.html', 'w').write(s)
 if not os.path.exists(D + '2/content.json'):
