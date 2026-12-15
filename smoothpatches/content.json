@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T11:14:23.703Z",
+ "saved": "2026-12-15T11:14:41.192Z",
  "texts": [
   {
    "section": "",
@@ -445,6 +445,12 @@
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(5)>div:nth-of-type(3)>span:nth-of-type(2)",
    "original": "XL MicroNeedle Smooth Patches",
    "new": "XL MicroNeedle Skin Patches"
+  },
+  {
+   "section": "3 Clinically Studied Ingredients Working Together",
+   "path": "section:nth-of-type(2)>h2",
+   "original": "3 Carefully Chosen Ingredients Working Together",
+   "new": "3 Clinically Studied Ingredients Working Together"
   }
  ],
  "images": [
