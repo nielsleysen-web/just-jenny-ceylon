@@ -15,7 +15,7 @@
   th.forEach((t,i)=>t.addEventListener('click',()=>show(i)));setInterval(sync,500);
   $$('.ga.l,.ta.l').forEach(b=>b.onclick=()=>show(cur-1));$$('.ga.r,.ta.r').forEach(b=>b.onclick=()=>show(cur+1));
   // bundles unlock gifts (gift 1 and 2 from the second bundle, gift 3 with the third)
-  function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));const sel=$('.bd[data-b="'+v+'"]');$('#atcNow').textContent=$('.bp b',sel).textContent.trim();$('#atcWas').textContent=$('.bp s',sel).textContent.trim();$$('.gf').forEach((g,k)=>{const lk=!ED&&v<[1,2,3][k],was=g.classList.contains('lk');g.classList.toggle('lk',lk);if(was&&!lk){g.classList.remove('pop');void g.offsetWidth;g.classList.add('pop')}})}
+  function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));const cu=new URL('https://checkout.getjustjenny.com/en/smoothpatches');cu.searchParams.set('b',{1:1,2:3,3:5}[v]||3);new URLSearchParams(location.search).forEach((x,k)=>{if(k!=='b')cu.searchParams.set(k,x)});if(!ED)$('#atc').href=cu.toString();const sel=$('.bd[data-b="'+v+'"]');$('#atcNow').textContent=$('.bp b',sel).textContent.trim();$('#atcWas').textContent=$('.bp s',sel).textContent.trim();$$('.gf').forEach((g,k)=>{const lk=!ED&&v<[1,2,3][k],was=g.classList.contains('lk');g.classList.toggle('lk',lk);if(was&&!lk){g.classList.remove('pop');void g.offsetWidth;g.classList.add('pop')}})}
   $$('.bd input').forEach(i=>i.onchange=()=>pick(+i.value));pick(2);
   // ingredients label
   const md=$('#lblModal'),close=()=>{md.hidden=true;document.documentElement.style.overflow=''};
