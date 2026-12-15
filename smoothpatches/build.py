@@ -29,7 +29,7 @@ SEAL = '''<svg class="seal" viewBox="0 0 340 340" aria-hidden="true"><defs><path
 <circle cx="170" cy="170" r="104" fill="#fff"/><text x="170" y="188" text-anchor="middle" font-size="84" font-weight="800" fill="var(--dk)">90</text><text x="170" y="222" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="5" fill="var(--dk)">DAY</text></svg>'''
 def wave(c1, c2): return f'<div class="wave" style="background:{c1}"><svg viewBox="0 0 1728 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C420 4 860 -6 1728 30V80H0z" fill="#B9C9C4"/><path d="M0 44C420 12 860 2 1728 40V80H0z" fill="{c2}"/></svg></div>'
 
-bullets = ['Shrinks and removes SKs (Barnacles) within 30 days', '9 patches per box, one per spot, not a $250 appointment for each',
+bullets = ['Shrinks and removes SKs (Barnacles) within 30 days', 'One patch per spot, not a $250 appointment for each',
            'Breaks down the keratin that form rough, raised skin texture', 'Stop looking ten years older than you feel']
 acc = [
  ('How to Use?', "<p>Apply right before going to bed on clean, dry skin over the affected area(s). Make sure it sticks on very well and doesn't fall off when sleeping. Suitable for daily use, and won't irritate the skin.</p>"

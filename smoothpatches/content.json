@@ -11,7 +11,7 @@
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>p",
-   "original": "MicroNeedle SK Treatment that breaks down seborrheic Keratosis",
+   "original": "MicroNeedle SK Treatment that breaks down\u00a0seborrheic Keratosis",
    "new": "MicroNeedle SK Treatment that breaks down Sebborrheic Keratosis",
    "html": "MicroNeedle SK Treatment that breaks down <b>Sebborrheic Keratosis</b>"
   },
@@ -19,8 +19,8 @@
    "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>span",
    "original": "Key ingredient goes here with one short proof line about why this formula suits stubborn rough spots.",
-   "new": "Centella Asiatica is the #1 dermatologist-recommended compound for for stubborn skin growths.",
-   "html": "<b>Centella Asiatica is the #1 dermatologist-recommended compound for for stubborn skin growths.</b><br>"
+   "new": "Centella Asiatica\u00a0is the #1 dermatologist-recommended compound for for stubborn skin growths.",
+   "html": "<b>Centella Asiatica\u00a0is the #1 dermatologist-recommended compound for for stubborn skin growths.</b><br>"
   },
   {
    "section": "61,000+ Women Use Just Jenny",
@@ -140,7 +140,7 @@
    "section": "61,000+ Women Use Just Jenny",
    "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(5)>div:nth-of-type(2)>div>strong",
    "original": "Name S., 00",
-   "new": "Lisa Calloway"
+   "new": "Lisa\u00a0Calloway"
   },
   {
    "section": "61,000+ Women Use Just Jenny",
@@ -238,8 +238,8 @@
   {
    "section": "What Women's Skin Specialists Are Saying",
    "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>div>span",
-   "original": "Expert name — Title | 00 Years Of Practice",
-   "new": "Dr. Barbara Ridgeway — Dermatologist | 25 Years Clinical Practice"
+   "original": "Expert name \u2014 Title | 00 Years Of Practice",
+   "new": "Dr. Barbara Ridgeway \u2014 Dermatologist | 25 Years Clinical Practice"
   },
   {
    "section": "What Women's Skin Specialists Are Saying",
@@ -317,7 +317,7 @@
    "section": "Proven Benefits. Backed By Results",
    "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>p",
    "original": "Would recommend Just Jenny MicroNeedle Smooth Patches to a friend or family member, from your own survey",
-   "new": "Would recommend Just Jenny's MicroNeedle Smooth Patches to a friend or family member dealing with rough, raised skin texture"
+   "new": "Would recommend Just Jenny's MicroNeedle Smooth Patches\u00a0to a friend or family member dealing with rough, raised skin texture"
   },
   {
    "section": "Proven Benefits. Backed By Results",
@@ -329,7 +329,7 @@
    "section": "90-Day Money-Back Guarantee",
    "path": "section:nth-of-type(6)>div>div>p:nth-of-type(2)",
    "original": "We are confident the MicroNeedle Smooth Patches work, so every order is covered for 90 days. If you are not completely happy with your results, email us at hello@justjennybeauty.com within 90 days and we will refund every single dollar you paid.",
-   "new": "We’re so confident the MicroNeedle Patches works that we back every order with a 90-day guarantee. If you’re not completely happy with your results, email us at support@purefora.store within 60 days and we’ll refund every dollar."
+   "new": "We\u2019re so confident the MicroNeedle Patches works that we back every order with a 90-day guarantee. If you\u2019re not completely happy with your results, email us at support@purefora.store within 60 days and we\u2019ll refund every dollar."
   },
   {
    "section": "90-Day Money-Back Guarantee",
@@ -408,7 +408,7 @@
    "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(1)>div>p:nth-of-type(5)",
    "original": "",
-   "new": "Store cool and dry (15-25°C). Keep out of direct sunlight and away from eyes. External use only. Keep out of reach of children."
+   "new": "Store cool and dry (15-25\u00b0C). Keep out of direct sunlight and away from eyes. External use only. Keep out of reach of children."
   },
   {
    "section": "",
@@ -431,14 +431,14 @@
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(3)>label:nth-of-type(2)>span:nth-of-type(1)",
-   "original": "Buy 2 + Free Secret Gift 🎁",
-   "new": "Buy 2 + 2 Free Gifts 🎁"
+   "original": "Buy 2 + Free Secret Gift \ud83c\udf81",
+   "new": "Buy 2 + 2 Free Gifts \ud83c\udf81"
   },
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(3)>label:nth-of-type(3)>span:nth-of-type(1)",
    "original": "Buy 3 + Free XL Patches",
-   "new": "Buy 3 + 3 Free Gifts 🎁"
+   "new": "Buy 3 + 3 Free Gifts \ud83c\udf81"
   },
   {
    "section": "",
