@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T08:07:08.900Z",
+ "saved": "2026-12-15T08:13:12.636Z",
  "texts": [
   {
    "section": "",
@@ -306,6 +306,42 @@
    "path": "section:nth-of-type(5)>div>div>div:nth-of-type(3)>span",
    "original": "00%",
    "new": "90%"
+  },
+  {
+   "section": "Proven Benefits. Backed By Results",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>p",
+   "original": "Short result claim from your own customer survey goes here, first one",
+   "new": "Reported that their barnacles shrinkled visibly within the first 14 days of use."
+  },
+  {
+   "section": "Proven Benefits. Backed By Results",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>p",
+   "original": "Would recommend Just Jenny MicroNeedle Smooth Patches to a friend or family member, from your own survey",
+   "new": "Would recommend Just Jenny's MicroNeedle Smooth Patches to a friend or family member dealing with rough, raised skin texture"
+  },
+  {
+   "section": "Proven Benefits. Backed By Results",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(3)>p",
+   "original": "Short result claim from your own customer survey goes here, third one",
+   "new": "Reported noticeably smoother, softer skin after consistent use"
+  },
+  {
+   "section": "90-Day Money-Back Guarantee",
+   "path": "section:nth-of-type(6)>div>div>p:nth-of-type(2)",
+   "original": "We are confident the MicroNeedle Smooth Patches work, so every order is covered for 90 days. If you are not completely happy with your results, email us at hello@justjennybeauty.com within 90 days and we will refund every single dollar you paid.",
+   "new": "We’re so confident the MicroNeedle Patches works that we back every order with a 90-day guarantee. If you’re not completely happy with your results, email us at support@purefora.store within 60 days and we’ll refund every dollar."
+  },
+  {
+   "section": "90-Day Money-Back Guarantee",
+   "path": "section:nth-of-type(6)>div>div>ul>li:nth-of-type(4)",
+   "original": "Kind to Mature Skin",
+   "new": "Gentle to Mature Skin"
+  },
+  {
+   "section": "61,000+ Women Love Just Jenny!",
+   "path": "section:nth-of-type(7)>h2",
+   "original": "00,000+ Women Love Just Jenny!",
+   "new": "61,000+ Women Love Just Jenny!"
   }
  ],
  "images": []
