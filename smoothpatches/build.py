@@ -87,7 +87,7 @@ w(f'''<!doctype html>
     <div class="gal-m"><div id="galMain" style="background-image:url({A}f-g1.webp)"></div>
       <button class="ga l" aria-label="Previous">{AL}</button><button class="ga r" aria-label="Next">{AR}</button></div>
     <div class="th"><button class="ta l" aria-label="Previous">{AL}</button><div class="th-v"><ul class="th-t">''')
-for i in range(1, 8):
+for i in range(1, 11):
     w(f'<li class="ed-img{" on" if i == 1 else ""}" style="background-image:url({A}f-g{i}.webp)"></li>')
 w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     <button class="lbl" type="button">View Ingredients Label</button>
