@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T09:16:21.629Z",
+ "saved": "2026-12-15T09:39:36.276Z",
  "texts": [
   {
    "section": "",
@@ -423,5 +423,48 @@
    "new": "Grace S., 55. Colorado, USA."
   }
  ],
- "images": []
+ "images": [
+  {
+   "key": ".ed-img#1",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-1.webp?v=mxoifl0d",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#2",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-2.webp?v=mxoifl0d",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#3",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-3.webp?v=mxoifl0d",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#4",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-4.webp?v=mxoifl0d",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#5",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-5.webp?v=mxoifl0d",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#6",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-6.webp?v=mxoifl0d",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#7",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-7.webp?v=mxoifl0d",
+   "type": "image/webp"
+  }
+ ]
 }
