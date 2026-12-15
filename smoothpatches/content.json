@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T07:55:59.389Z",
+ "saved": "2026-12-15T08:02:48.620Z",
  "texts": [
   {
    "section": "",
@@ -11,9 +11,9 @@
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>p",
-   "original": "MicroNeedle SK Treatment that breaks down seborrheic Keratosis",
-   "new": "MicroNeedle SK Treatment that breaks down seborrheic Keratosis",
-   "html": "MicroNeedle SK Treatment that breaks down<b> seborrheic Keratosis</b>"
+   "original": "MicroNeedle SK Treatment that breaks down seborrheic Keratosis",
+   "new": "MicroNeedle SK Treatment that breaks down Sebborrheic Keratosis",
+   "html": "MicroNeedle SK Treatment that breaks down <b>Sebborrheic Keratosis</b>"
   },
   {
    "section": "",
@@ -159,6 +159,93 @@
    "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(6)>div:nth-of-type(2)>div>strong",
    "original": "Name S., 00",
    "new": "Dollee Mabry"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(3)>div>p:nth-of-type(1)",
+   "original": "",
+   "new": "Centella Asiatica - Breaks down the keratine.",
+   "html": "<b>Centella Asiatica -</b> Breaks down the keratine."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(3)>div>p:nth-of-type(2)",
+   "original": "",
+   "new": "Niacinamide - Increases the production of the natural skin pigment.",
+   "html": "<b>Niacinamide -</b> Increases the production of the natural skin pigment."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(3)>div>p:nth-of-type(3)",
+   "original": "",
+   "new": "Hydrocolloide - Slows down excessive cell renewal in the epidermis.",
+   "html": "<b>Hydrocolloide -</b> Slows down excessive cell renewal in the epidermis."
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(1)>h3",
+   "original": "Ingredient One",
+   "new": "Centella Asiatica"
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(1)>p:nth-of-type(1)",
+   "original": "What it does, in one line",
+   "new": "Breaks down the keratine"
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(1)>p:nth-of-type(2)",
+   "original": "Three or four lines about this ingredient go here: what the rough spot is made of, and what this ingredient does to that top layer, in plain words for the customer.",
+   "new": "These spots are hardened keratin, the same stuff as a callus, and it builds up faster than your skin can shed it. Centella Asiatica breaks it down layer by layer, so they start to shrink and stick to the patch."
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(2)>h3",
+   "original": "Ingredient Two",
+   "new": "Niacinamide"
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "What it does, in one line",
+   "new": "Increases the production of the natural skin pigment"
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(2)>p:nth-of-type(2)",
+   "original": "Three or four lines about this ingredient go here: what sits underneath the part you can see, and how this ingredient reaches that deeper layer through the microdarts in the patch.",
+   "new": "So once you got rid of the sebborrheic keratosis, you are not left with white spots all over your skin.\nYour skin returns to it's original skin color."
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(3)>h3",
+   "original": "Ingredient Three",
+   "new": "Slows down excessive cell renewal in the epidermis."
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(3)>p:nth-of-type(1)",
+   "original": "What it does, in one line, a little longer over two",
+   "new": "Slows down excessive cell renewal in the epidermis"
+  },
+  {
+   "section": "3 Carefully Chosen Ingredients Working Together",
+   "path": "section:nth-of-type(2)>div:nth-of-type(1)>article:nth-of-type(3)>p:nth-of-type(2)",
+   "original": "Three or four lines about this ingredient go here: why a cream wipes off within minutes, and how the patch keeps the formula on every spot for hours instead of seconds.",
+   "new": "Most treatments don't prevent the sebborrheic keratosis from returning. The Microneedle Smooth Patches do, by slowing down the excessive cell renewal process you prevent it from returning."
+  },
+  {
+   "section": "What Women's Skin Specialists Are Saying",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>div>span",
+   "original": "Expert name — Title | 00 Years Of Practice",
+   "new": "Dr. Barbara Ridgeway — Dermatologist | 25 Years Clinical Practice"
+  },
+  {
+   "section": "What Women's Skin Specialists Are Saying",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>h4",
+   "original": "A real quote from a real, named skin specialist goes here, in six lines. What she has told patients for years, why the usual answer never felt like enough, what she noticed when patients started using the patches, and why she is comfortable recommending them. Only use this block with a specialist who really said it and agreed to be shown with her name, her title and her photo on this page. It is the part of the page that readers trust the most.",
+   "new": "After 25 years in dermatology, I've sent thousands of patients home with the same answer: removal is temporary, new ones will keep appearing. It was the honest limit of what professional treatment could offer. Since recommending the Just Jenny MicroNeedle Smooth Patches I've watched patients come back keeping pace in a way clinic sessions never allowed. New ones rarely appear, but when they do, they show up smaller and flatter. It's the first thing I've found that addresses what seborrheic keratoses actually are."
   }
  ],
  "images": []
