@@ -3,7 +3,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{font:400 16px/24px var(--f);color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img,svg{display:block}.ed-img,#galMain{background:center/cover no-repeat}.ed-img.ed-pic,#galMain{background-size:contain}ul{list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img,svg{display:block}.ed-img,#galMain{background:center/cover no-repeat}.ed-img.ed-pic{background-size:contain}#galMain{background-size:cover}ul{list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{padding:0 15px}.d-only{display:none!important}
 .stars{display:inline-flex;gap:2px}.stars svg{width:16px;height:16px}.stars.s14 svg{width:14px;height:14px}
 .ver{width:16px;height:16px;flex:none}.vb{font:400 12px/18px var(--f)}
