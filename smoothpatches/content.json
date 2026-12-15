@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T07:38:06.959Z",
+ "saved": "2026-12-15T07:55:59.389Z",
  "texts": [
   {
    "section": "",
@@ -12,15 +12,153 @@
    "section": "",
    "path": "main>div>div:nth-of-type(2)>p",
    "original": "MicroNeedle SK Treatment that breaks down seborrheic Keratosis",
-   "new": "MicroNeedle SK Treatment that breaks down\u00a0seborrheic Keratosis",
-   "html": "MicroNeedle SK Treatment that breaks down<b>\u00a0seborrheic Keratosis</b>"
+   "new": "MicroNeedle SK Treatment that breaks down seborrheic Keratosis",
+   "html": "MicroNeedle SK Treatment that breaks down<b> seborrheic Keratosis</b>"
   },
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>span",
    "original": "Key ingredient goes here with one short proof line about why this formula suits stubborn rough spots.",
-   "new": "Centella Asiatica\u00a0is the #1 dermatologist-recommended compound for for stubborn skin growths.",
-   "html": "<b>Centella Asiatica\u00a0is the #1 dermatologist-recommended compound for for stubborn skin growths.</b><br>"
+   "new": "Centella Asiatica is the #1 dermatologist-recommended compound for for stubborn skin growths.",
+   "html": "<b>Centella Asiatica is the #1 dermatologist-recommended compound for for stubborn skin growths.</b><br>"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>h2>em",
+   "original": "00,000+",
+   "new": "61,000+"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches.",
+   "new": "I'd had cryotherapy three times and kept watching them come back alongside white marks where they used to be. My dermatologist told me it was just the nature of them. Found this through a Facebook group and figured the 90 day guarantee meant nothing to lose. Genuinely wish I'd found this before spending hundreds on sessions that never held. Two months in and I'm actually keeping pace for the first time. Not a cure, new ones still arrive, but they stay smaller and flatter and I'm not counting new ones every morning anymore."
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(2)",
+   "original": "A second paragraph of the same review goes here. It tells where on the body she used them, how the spots looked week by week, and what surprised her the most about using the patches at home.",
+   "new": ""
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(3)",
+   "original": "A short closing line of the review goes here, about a small everyday moment.",
+   "new": ""
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(1)>div:nth-of-type(2)>div>span:nth-of-type(1)",
+   "original": "NS",
+   "new": "AF"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(1)>div:nth-of-type(2)>div>strong",
+   "original": "Name S., 00",
+   "new": "Amanda Fitzhugh"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches. A short closing line of the review goes here, about a small everyday moment.",
+   "new": "Want to be honest because I was skeptical. The patches are smaller then I expected them to be, but I bought the 3-pack and got some XL for free. Those were perfect for the big ones! Six weeks every other day. The ones on my chest that always made me reach for a higher neckline are barely there now. My husband noticed before I told him anything."
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(2)>div:nth-of-type(2)>div>span:nth-of-type(1)",
+   "original": "NS",
+   "new": "LT"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(2)>div:nth-of-type(2)>div>strong",
+   "original": "Name S., 00",
+   "new": "Lucy Tate"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(3)>div:nth-of-type(2)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches. A second paragraph of the same review goes here. It tells where on the body she used them, how the spots looked week by week, and what surprised her the most about using the patches at home.",
+   "new": "My daughter kept telling me to try this and I kept putting it off because I'd already spent so much on removal that never lasted.\n\nI have the flat ones AND the harder raised ones across my back and neck and honestly thought nothing would touch the raised ones. The flat ones started to shrink within the first week, and the small particles were sticking on the patches, eww!! New ones still appear but smaller than what I used to get."
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(3)>div:nth-of-type(2)>div>span:nth-of-type(1)",
+   "original": "NS",
+   "new": "NM"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(3)>div:nth-of-type(2)>div>strong",
+   "original": "Name S., 00",
+   "new": "Nancy Mcwreight"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches.",
+   "new": "I'd pretty much accepted that these ugly little things were just part of getting older. I've spent hundreds having them frozen off, only to find more under my bra line and across my chest a few months later... Someone in a skincare Facebook group mentioned these patches. I liked the idea of being able to deal with individual spots at home without paying for an expensive appointment. What I really want is to stop checking my chest every morning and feel comfortable wearing my summer dresses again."
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(2)",
+   "original": "A second paragraph of the same review goes here. It tells where on the body she used them, how the spots looked week by week, and what surprised her the most about using the patches at home.",
+   "new": ""
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(3)",
+   "original": "A short closing line of the review goes here, about a small everyday moment.",
+   "new": ""
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(4)>div:nth-of-type(2)>div>span:nth-of-type(1)",
+   "original": "NS",
+   "new": "CW"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(4)>div:nth-of-type(2)>div>strong",
+   "original": "Name S., 00",
+   "new": "Carmen Whitaker"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(5)>div:nth-of-type(2)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches. A short closing line of the review goes here, about a small everyday moment.",
+   "new": "My sister told me about these. Took me ages to actually order because I've got a bathroom drawer full of stuff that was supposed to do the same.\n\n\nSome of mine are almost flat, others feel like little pieces of stuck-on bark. Especially the ones around my neck that catch on my necklace.\n\nI like that you can put the patches directly on individual spots and leave them on overnight. No messy cream getting all over my pajamas."
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(5)>div:nth-of-type(2)>div>span:nth-of-type(1)",
+   "original": "NS",
+   "new": "LW"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(5)>div:nth-of-type(2)>div>strong",
+   "original": "Name S., 00",
+   "new": "Lisa Calloway"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(6)>div:nth-of-type(2)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches. A second paragraph of the same review goes here. It tells where on the body she used them, how the spots looked week by week, and what surprised her the most about using the patches at home.",
+   "new": "Wasn't convinced at first. I've tried enough creams to know better than to expect miracles. But the overnight patches seemed worth trying, especially for the rough spots along my neckline. At 59, I just want to wear a V-neck without thinking twice about it."
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(6)>div:nth-of-type(2)>div>span:nth-of-type(1)",
+   "original": "NS",
+   "new": "DM"
+  },
+  {
+   "section": "61,000+ Women Use Just Jenny",
+   "path": "section:nth-of-type(1)>div:nth-of-type(1)>article:nth-of-type(6)>div:nth-of-type(2)>div>strong",
+   "original": "Name S., 00",
+   "new": "Dollee Mabry"
   }
  ],
  "images": []
