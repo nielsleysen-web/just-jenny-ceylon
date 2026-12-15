@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T08:02:48.620Z",
+ "saved": "2026-12-15T08:07:08.900Z",
  "texts": [
   {
    "section": "",
@@ -246,6 +246,66 @@
    "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>h4",
    "original": "A real quote from a real, named skin specialist goes here, in six lines. What she has told patients for years, why the usual answer never felt like enough, what she noticed when patients started using the patches, and why she is comfortable recommending them. Only use this block with a specialist who really said it and agreed to be shown with her name, her title and her photo on this page. It is the part of the page that readers trust the most.",
    "new": "After 25 years in dermatology, I've sent thousands of patients home with the same answer: removal is temporary, new ones will keep appearing. It was the honest limit of what professional treatment could offer. Since recommending the Just Jenny MicroNeedle Smooth Patches I've watched patients come back keeping pace in a way clinic sessions never allowed. New ones rarely appear, but when they do, they show up smaller and flatter. It's the first thing I've found that addresses what seborrheic keratoses actually are."
+  },
+  {
+   "section": "Why Just Jenny\nis the\nperfect choice.",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)",
+   "original": "GOES TO WORK ON THE SPOT ITSELF",
+   "new": "BREAKS DOWN THE COMPACTED KERATIN FROM WITHIN"
+  },
+  {
+   "section": "Why Just Jenny\nis the\nperfect choice.",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)",
+   "original": "USE ON SEVERAL AREAS AT ONCE",
+   "new": "WORKS ON MULTIPLE AREAS AT ONCE"
+  },
+  {
+   "section": "Why Just Jenny\nis the\nperfect choice.",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(1)",
+   "original": "KIND TO MATURE SKIN",
+   "new": "GENTLE TO MATURE SKIN"
+  },
+  {
+   "section": "Why Just Jenny\nis the\nperfect choice.",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(2)>div:nth-of-type(5)>div:nth-of-type(1)",
+   "original": "MADE FOR ROUGH, RAISED AGE SPOTS & BARNACLES",
+   "new": "DESIGNER FOR SEBORRHEIC KERATOSES & BARNACLES"
+  },
+  {
+   "section": "Why Just Jenny\nis the\nperfect choice.",
+   "path": "section:nth-of-type(4)>div>div>div:nth-of-type(2)>div:nth-of-type(6)>div:nth-of-type(1)",
+   "original": "A FRACTION OF CLINIC PRICES",
+   "new": "NO PAYING HUNDREDS PER TREATMENT"
+  },
+  {
+   "section": "Proven Benefits. Backed By Results",
+   "path": "section:nth-of-type(5)>div>h2",
+   "original": "Real Results. Reported By Customers",
+   "new": "Proven Benefits. Backed By Results"
+  },
+  {
+   "section": "Proven Benefits. Backed By Results",
+   "path": "section:nth-of-type(5)>div>p",
+   "original": "From 0,000+ surveyed customers who decided enough was enough",
+   "new": "From 10,000+ Surveyed Customers Who Decided Enough Was Enough"
+  },
+  {
+   "section": "Proven Benefits. Backed By Results",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>span",
+   "original": "00%",
+   "new": "87%"
+  },
+  {
+   "section": "Proven Benefits. Backed By Results",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>span",
+   "original": "00%",
+   "new": "93%"
+  },
+  {
+   "section": "Proven Benefits. Backed By Results",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(3)>span",
+   "original": "00%",
+   "new": "90%"
   }
  ],
  "images": []
