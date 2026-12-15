@@ -76,7 +76,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=23">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=24">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -109,7 +109,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
       <div class="gf" data-g="3"><span class="gt">FREE <s>$24.99</s></span>{LOCK}{im('ed-pic gi', 'gift-secret')}<span class="gn">Secret Gift</span><span class="gl">Locked</span></div>
       <div class="gf" data-g="3"><span class="gt">FREE <s>$29.95</s></span>{LOCK}{im('ed-pic gi', 'gift-xl')}<span class="gn">XL MicroNeedle Smooth Patches</span><span class="gl">Locked</span></div>
     </div>
-    <a class="atc" href="#" id="atc"><strong>ADD TO CART</strong></a>
+    <a class="atc" href="#" id="atc"><strong>ADD TO CART</strong><span class="ap countdown"><s id="atcWas"></s><b id="atcNow"></b></span></a>
     <div class="stk"><span class="dot"></span><span>In stock, ready to ship</span>{BOX}<p>FREE Shipping</p></div>
     <div class="pays">{PAY}</div>
     <div class="gua">{SHIELD}<div><strong>See results or it is free!</strong><p>If you do not see a visible difference, we refund you within 90 days of delivery to your door.</p></div></div>
@@ -178,7 +178,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <a class="md-a" href="#atc"><strong>Try It Risk-Free</strong></a>
   <div class="md-k"><span>{TICK}90-Day Guarantee</span><span>{TICK}Free Shipping</span></div>
 </div></div>
-<script src="/smoothpatches/sp.js?v=23"></script>
+<script src="/smoothpatches/sp.js?v=24"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
 src = '\n'.join(h)

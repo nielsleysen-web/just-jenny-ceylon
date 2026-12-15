@@ -15,13 +15,14 @@
   th.forEach((t,i)=>t.addEventListener('click',()=>show(i)));setInterval(sync,500);
   $$('.ga.l,.ta.l').forEach(b=>b.onclick=()=>show(cur-1));$$('.ga.r,.ta.r').forEach(b=>b.onclick=()=>show(cur+1));
   // bundles unlock gifts (gift 1 and 2 from the second bundle, gift 3 with the third)
-  function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));$$('.gf').forEach((g,k)=>{const lk=!ED&&v<[1,2,3][k],was=g.classList.contains('lk');g.classList.toggle('lk',lk);if(was&&!lk){g.classList.remove('pop');void g.offsetWidth;g.classList.add('pop')}})}
+  function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));const sel=$('.bd[data-b="'+v+'"]');$('#atcNow').textContent=$('.bp b',sel).textContent.trim();$('#atcWas').textContent=$('.bp s',sel).textContent.trim();$$('.gf').forEach((g,k)=>{const lk=!ED&&v<[1,2,3][k],was=g.classList.contains('lk');g.classList.toggle('lk',lk);if(was&&!lk){g.classList.remove('pop');void g.offsetWidth;g.classList.add('pop')}})}
   $$('.bd input').forEach(i=>i.onchange=()=>pick(+i.value));pick(2);
   // ingredients label
   const md=$('#lblModal'),close=()=>{md.hidden=true;document.documentElement.style.overflow=''};
   $('.lbl').addEventListener('click',()=>{md.hidden=false;document.documentElement.style.overflow='hidden'});
   $('.md-x').onclick=close;md.addEventListener('click',e=>{if(e.target===md)close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
   $('.md-a').onclick=e=>{e.preventDefault();close();$('#atc').scrollIntoView({behavior:'smooth',block:'center'})};
+  setTimeout(()=>pick(+($('.bd.on')||{dataset:{b:2}}).dataset.b),1200);$$('.bp').forEach(e=>e.addEventListener('input',()=>pick(+$('.bd.on').dataset.b)));
   // sliders
   function slider(track,item,prev,next,dots){if(!track)return;const step=()=>{const e=$(item,track);return e.offsetWidth+parseFloat(getComputedStyle(track).gap||0)};
     prev.onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});next.onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});
