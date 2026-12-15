@@ -26,12 +26,24 @@ PAY = ''.join(f'<img class="pay" src="{A}pay/{f}.svg" alt="{t}" width="38" heigh
 SEAL = '''<svg class="seal" viewBox="0 0 340 340" aria-hidden="true"><defs><path id="sc" d="M170 170m-128 0a128 128 0 1 1 256 0a128 128 0 1 1-256 0"/></defs>
 <circle cx="170" cy="170" r="166" fill="none" stroke="#fff" stroke-width="2"/><circle cx="170" cy="170" r="150" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"/>
 <text font-size="17" font-weight="700" letter-spacing="5.200" fill="#fff"><textPath href="#sc">RISK-FREE · MONEY-BACK GUARANTEE · RISK-FREE · MONEY-BACK GUARANTEE ·</textPath></text>
-<circle cx="170" cy="170" r="104" fill="#fff"/><text x="170" y="188" text-anchor="middle" font-size="84" font-weight="800" fill="var(--dk)">60</text><text x="170" y="222" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="5" fill="var(--dk)">DAY</text></svg>'''
+<circle cx="170" cy="170" r="104" fill="#fff"/><text x="170" y="188" text-anchor="middle" font-size="84" font-weight="800" fill="var(--dk)">90</text><text x="170" y="222" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="5" fill="var(--dk)">DAY</text></svg>'''
 def wave(c1, c2): return f'<div class="wave" style="background:{c1}"><svg viewBox="0 0 1728 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C420 4 860 -6 1728 30V80H0z" fill="#B9C9C4"/><path d="M0 44C420 12 860 2 1728 40V80H0z" fill="{c2}"/></svg></div>'
 
 bullets = ['Shrinks and removes SKs (Barnacles) within 30 days', '9 patches per box, one per spot, not a $250 appointment for each',
            'Breaks down the keratin that form rough, raised skin texture', 'Stop looking ten years older than you feel']
-acc = ['How to Use?', 'Safe to use on face / scalp?', 'Ingredients', 'What to Expect', 'Shipping & Guarantee', 'How do I cancel my subscription?']
+acc = [
+ ('How to Use?', "<p>Apply right before going to bed on clean, dry skin over the affected area(s). Make sure it sticks on very well and doesn't fall off when sleeping. Suitable for daily use, and won't irritate the skin.</p>"
+  "<p>Targeted use</p><p><b>Seborrheic keratoses:</b> every other night on all affected areas - back, chest, neck, bra line. Consistency matters more than frequency. <b>Bumpy, textured skin (KP):</b> up to 2x a week to help smooth rough, bumpy areas. <b>After hair removal:</b> wait at least 8 hours before applying.</p>"
+  "<p>Storage</p><p>Store cool and dry (15-25°C). Keep out of direct sunlight and away from eyes. External use only. Keep out of reach of children.</p>"),
+ ('Safe to use on face / scalp?', "<p>Yes, our formula is designed to be <i>gentle enough for regular use on mature, sensitive skin, and SKs on your face & scalp.</i></p>"
+  "<p>Thanks to the <b>Centella Asiatica, Niacinamide and Hydrocolloide</b>. Which has been tested by third-party laboratories and is approved to use on a sensitive skin.</p>"
+  "<p>We <i>recommend starting every other day</i> regardless of skin type, then working up to daily only.</p><p>If irritation occurs, just reduce frequency.</p>"),
+ ('Ingredients', "<p><b>Centella Asiatica -</b> Breaks down the keratine.</p><p><b>Niacinamide -</b> Increases the production of the natural skin pigment.</p><p><b>Hydrocolloide -</b> Slows down excessive cell renewal in the epidermis.</p>"),
+ ('Shipping & Guarantee', "<p>Every order ships free within 1 to 2 business days. Most customers have their order in 5-12 business days.</p>"
+  "<p><b>You get a tracking number the moment your order ships</b>, and every order is covered by our 90-day money-back guarantee.</p>"
+  "<p><b>90-Day Money-Back Guarantee.</b> If you used the patches as directed and you are not satisfied, ask for a refund within 90 days of delivery — no return required.</p>"
+  "<p>We only ask that you give it a fair try first (most people see a difference within 2–4 weeks).</p>"
+  "<p>Contact us via <b>hello@justjennybeauty.com</b> or our <b>Contact Us Page</b>.</p><p>Order not shipped yet? Contact us and we will cancel it and refund you in full, right away.</p>")]
 PH_REV = ['Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches.',
           'A second paragraph of the same review goes here. It tells where on the body she used them, how the spots looked week by week, and what surprised her the most about using the patches at home.',
           'A short closing line of the review goes here, about a small everyday moment.']
@@ -40,7 +52,7 @@ ingr = [('Ingredient One', 'What it does, in one line', 'Three or four lines abo
         ('Ingredient Two', 'What it does, in one line', 'Three or four lines about this ingredient go here: what sits underneath the part you can see, and how this ingredient <b>reaches that deeper layer through the microdarts</b> in the patch.'),
         ('Ingredient Three', 'What it does, in one line, a little longer over two', 'Three or four lines about this ingredient go here: why a cream wipes off within minutes, and how the patch keeps <b>the formula on every spot for hours</b> instead of seconds.')]
 cmp_rows = ['Goes to work on the spot itself', 'Use on several areas at once', 'No freezing, burning or scabbing', 'Kind to mature skin',
-            'Made for rough, raised age spots & barnacles', 'A fraction of clinic prices', '60-day risk free trial']
+            'Made for rough, raised age spots & barnacles', 'A fraction of clinic prices', '90-day risk free trial']
 stats = ['Short result claim from your own customer survey goes here, first one', 'Would recommend <b>' + BRAND + ' ' + NAME + '</b> to a friend or family member, from your own survey',
          'Short result claim from your own customer survey goes here, third one']
 faq = ["I'm in my 70s — is it too late for me?", 'Will this work for my skin type?', 'How long does one box last?', 'Does it leave marks?',
@@ -63,7 +75,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=10">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=11">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -99,9 +111,9 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     <a class="atc" href="#" id="atc"><strong>ADD TO CART</strong></a>
     <div class="stk"><span class="dot"></span><span>In stock, ready to ship</span>{BOX}<p>FREE Shipping</p></div>
     <div class="pays">{PAY}</div>
-    <div class="gua">{SHIELD}<div><strong>See results or it is free!</strong><p>If you do not see a visible difference, we refund you within 60 days of delivery to your door.</p></div></div>
+    <div class="gua">{SHIELD}<div><strong>See results or it is free!</strong><p>If you do not see a visible difference, we refund you within 90 days of delivery to your door.</p></div></div>
     <div class="fact"><span><strong>Key ingredient</strong> goes here with <em>one short proof line</em> about why this formula suits stubborn rough spots.</span></div>
-    <div class="acc">''' + ''.join(f'<details><summary><strong>{a}</strong>{PLUS}</summary><div class="acc-c"><p>The answer goes here.</p></div></details>' for a in acc) + f'''</div>
+    <div class="acc">''' + ''.join(f'<details><summary><strong>{a}</strong>{PLUS}</summary><div class="acc-c">{t}</div></details>' for a, t in acc) + f'''</div>
   </div>
   <div class="qr">{stars('s14')}<p>Customer review goes here. A real review of five lines from a verified buyer, in her own words: what she tried before, why she was sceptical, what she noticed after a few weeks with the patches, where on the body she used them and what someone close to her said about it.</p>
     <div class="qr-f">{im('av', 'f-av')}<strong>Customer name, 00. State, USA.</strong>{VER}<span class="vb">Verified Buyer</span></div></div>
@@ -134,8 +146,8 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
 
 {wave('var(--bg2)', 'var(--dk)')}
 <section class="gr"><div class="gr-in">{SEAL}
-  <div class="gr-c"><p class="ey"><i></i>Zero Risk</p><h2>60-Day Money-Back Guarantee</h2>
-    <p class="tx">We are confident the {NAME} work, so every order is covered for 60 days. If you are not completely happy with your results, email us at hello@example.com within 60 days and we will refund every single dollar you paid.</p>
+  <div class="gr-c"><p class="ey"><i></i>Zero Risk</p><h2>90-Day Money-Back Guarantee</h2>
+    <p class="tx">We are confident the {NAME} work, so every order is covered for 90 days. If you are not completely happy with your results, email us at hello@justjennybeauty.com within 90 days and we will refund every single dollar you paid.</p>
     <ul><li>{TICK}100% Satisfaction</li><li>{TICK}Fast Shipping</li><li>{TICK}Easy Refunds</li><li>{TICK}Kind to Mature Skin</li></ul></div>
 </div></section>
 
@@ -148,7 +160,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
 {wave('#fff', 'var(--dk)')}
 <footer class="ft"><div class="ft-in">
   <div class="ft-g"><div class="ft-l"><span class="logo">just jenny</span></div>
-    <div class="ft-a"><p>Made to smooth the <strong><em>Rough, Raised Spots That Keep Showing Up</em></strong></p><p><strong>Questions?</strong></p><p>Email us about your order, your subscription, or whether the patches are right for you: <strong>hello@example.com</strong></p></div>
+    <div class="ft-a"><p>Made to smooth the <strong><em>Rough, Raised Spots That Keep Showing Up</em></strong></p><p><strong>Questions?</strong></p><p>Email us about your order, your subscription, or whether the patches are right for you: <strong>hello@justjennybeauty.com</strong></p></div>
     <div class="ft-m"><h2>Customer Account Menu</h2><a href="#">Orders</a><a href="#">Subscription management</a><a href="#">Profile</a><a href="#">Search</a></div>
     <div class="ft-m"><h2>Policies</h2><a href="#">Contact Information</a><a href="#">Legal Notice</a><a href="#">Privacy Policy</a><a href="#">Refund Policy</a><a href="#">Shipping Policy</a><a href="#">Terms of Service</a></div></div>
   <div class="ft-d"><p>† These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>

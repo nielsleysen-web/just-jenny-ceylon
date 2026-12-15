@@ -55,7 +55,7 @@ img,svg{display:block}.ed-img,#galMain{background:center/cover no-repeat}.ed-img
 summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between}summary::-webkit-details-marker{display:none}
 .acc summary{height:46.400px;padding:0 6px;color:var(--dk)}.acc summary strong{font:700 16px/22.400px var(--f)}.pl{width:10px;height:10px;flex:none}
 details[open] .pl{transform:rotate(45deg)}.fq details[open] .pl{transform:rotate(180deg)}
-.acc-c{padding:0 6px 14px;font:400 15px/22.500px var(--f);color:var(--tx)}
+.acc-c{padding:0 6px 14px;font:400 15px/22.500px var(--f);color:var(--tx)}.acc-c p+p{margin-top:12px}.acc-c b{color:var(--ink)}
 .pdp-g>.qr{margin-top:20px}
 
 .rv{padding:16px 0 36px;overflow:hidden}
