@@ -149,7 +149,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
 <section class="gr"><div class="gr-in">{SEAL}
   <div class="gr-c"><p class="ey"><i></i>Zero Risk</p><h2>90-Day Money-Back Guarantee</h2>
     <p class="tx">We are confident the {NAME} work, so every order is covered for 90 days. If you are not completely happy with your results, email us at hello@justjennybeauty.com within 90 days and we will refund every single dollar you paid.</p>
-    <ul><li>{TICK}100% Satisfaction</li><li>{TICK}Fast Shipping</li><li>{TICK}Easy Refunds</li><li>{TICK}Kind to Mature Skin</li></ul></div>
+    <ul><li>{TICK}<span>100% Satisfaction</span></li><li>{TICK}<span>Fast Shipping</span></li><li>{TICK}<span>Easy Refunds</span></li><li>{TICK}<span>Gentle to Mature Skin</span></li></ul></div>
 </div></section>
 
 <section class="ug"><h2>00,000+ Women Love {BRAND}!</h2>
