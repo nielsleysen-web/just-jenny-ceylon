@@ -100,8 +100,8 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     <div class="low"><span>LOW STOCK - SELLING FAST</span></div>
     <div class="bds">
       <label class="bd" data-b="1"><input type="radio" name="b" value="1">{im('ed-pic bi', 'f-b1')}<span class="bn">Buy 1</span><span class="bp"><b>$29.95</b><s>$58.00</s></span></label>
-      <label class="bd on" data-b="2"><input type="radio" name="b" value="2" checked><i class="bg">MOST POPULAR</i>{im('ed-pic bi', 'f-b2')}<span class="bn">Buy 1 Get 1 50% OFF</span><span class="bp"><b>$39.95</b><s>$116.00</s></span></label>
-      <label class="bd" data-b="3"><input type="radio" name="b" value="3"><i class="bg">BEST VALUE</i>{im('ed-pic bi', 'f-b3')}<span class="bn">Buy 2 Get 1 FREE</span><span class="bp"><b>$59.95</b><s>$174.00</s></span></label>
+      <label class="bd on" data-b="2"><input type="radio" name="b" value="2" checked><i class="bg">MOST POPULAR</i>{im('ed-pic bi', 'f-b2')}<span class="bn">Buy 2 + Free Secret Gift 🎁</span><span class="bp"><b>$39.95</b><s>$116.00</s></span></label>
+      <label class="bd" data-b="3"><input type="radio" name="b" value="3"><i class="bg">BEST VALUE</i>{im('ed-pic bi', 'f-b3')}<span class="bn">Buy 3 + Free XL Patches</span><span class="bp"><b>$59.95</b><s>$174.00</s></span></label>
     </div>
     <div class="gf-h">Free Gifts Unlocked</div>
     <div class="gfs">
