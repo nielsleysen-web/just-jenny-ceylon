@@ -29,8 +29,8 @@ SEAL = '''<svg class="seal" viewBox="0 0 340 340" aria-hidden="true"><defs><path
 <circle cx="170" cy="170" r="104" fill="#fff"/><text x="170" y="188" text-anchor="middle" font-size="84" font-weight="800" fill="var(--dk)">60</text><text x="170" y="222" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="5" fill="var(--dk)">DAY</text></svg>'''
 def wave(c1, c2): return f'<div class="wave" style="background:{c1}"><svg viewBox="0 0 1728 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C420 4 860 -6 1728 30V80H0z" fill="#B9C9C4"/><path d="M0 44C420 12 860 2 1728 40V80H0z" fill="{c2}"/></svg></div>'
 
-bullets = ['Softens and smooths rough, raised age spots', 'One box covers many spots, with no $250 clinic appointment for each one',
-           'Tiny microdarts bring the formula to the spot itself', 'Helps your skin look smoother and more even']
+bullets = ['Shrinks and removes SKs (Barnacles) within 30 days', '9 patches per box, one per spot, not a $250 appointment for each',
+           'Breaks down the keratin that form rough, raised skin texture', 'Stop looking ten years older than you feel']
 acc = ['How to Use?', 'Safe to use on face / scalp?', 'Ingredients', 'What to Expect', 'Shipping & Guarantee', 'How do I cancel my subscription?']
 PH_REV = ['Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches.',
           'A second paragraph of the same review goes here. It tells where on the body she used them, how the spots looked week by week, and what surprised her the most about using the patches at home.',
@@ -63,7 +63,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=8">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=9">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -82,15 +82,14 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <div class="inf">
     <div class="rat">{stars()}<p><strong>0.0/5</strong> based on 0,000 reviews</p></div>
     <h1>{NAME}</h1>
-    <p class="sub">Microdart patches that <strong>Smooth Rough, Raised Age Spots</strong></p>
+    <p class="sub">MicroNeedle SK Treatment that breaks down <strong>seborrheic Keratosis</strong></p>
     <ul class="bl">''' + ''.join(f'<li>{CHK}<p>{b}</p></li>' for b in bullets) + f'''</ul>
     <div class="low"><span>LOW STOCK - SELLING FAST</span></div>
     <div class="bds">
-      <label class="bd" data-b="1"><input type="radio" name="b" value="1">{im('ed-pic bi', 'f-b1')}<span class="bn">Buy 1</span><span class="bp"><b>$29.00</b><s>$58.00</s></span></label>
-      <label class="bd on" data-b="2"><input type="radio" name="b" value="2" checked><i class="bg">MOST POPULAR</i>{im('ed-pic bi', 'f-b2')}<span class="bn">Buy 1 Get 1 50% OFF</span><span class="bp"><b>$43.50</b><s>$116.00</s></span></label>
-      <label class="bd" data-b="3"><input type="radio" name="b" value="3"><i class="bg">BEST VALUE</i>{im('ed-pic bi', 'f-b3')}<span class="bn">Buy 2 Get 1 FREE</span><span class="bp"><b>$58.00</b><s>$174.00</s></span></label>
+      <label class="bd" data-b="1"><input type="radio" name="b" value="1">{im('ed-pic bi', 'f-b1')}<span class="bn">Buy 1</span><span class="bp"><b>$29.95</b><s>$58.00</s></span></label>
+      <label class="bd on" data-b="2"><input type="radio" name="b" value="2" checked><i class="bg">MOST POPULAR</i>{im('ed-pic bi', 'f-b2')}<span class="bn">Buy 1 Get 1 50% OFF</span><span class="bp"><b>$39.95</b><s>$116.00</s></span></label>
+      <label class="bd" data-b="3"><input type="radio" name="b" value="3"><i class="bg">BEST VALUE</i>{im('ed-pic bi', 'f-b3')}<span class="bn">Buy 2 Get 1 FREE</span><span class="bp"><b>$59.95</b><s>$174.00</s></span></label>
     </div>
-    <button class="otp" type="button">One Time Purchase</button>
     <div class="gf-h">Free Gifts Unlocked</div>
     <div class="gfs">
       <div class="gf" data-g="2"><span class="gt">FREE <s>$9.90</s></span>{im('ed-pic gi', 'f-gift1')}<span class="gn">Free gift one, name goes here</span><span class="gl">Locked</span></div>
