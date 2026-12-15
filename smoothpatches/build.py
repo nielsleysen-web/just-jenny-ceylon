@@ -76,7 +76,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=17">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=18">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -163,8 +163,6 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <div class="ft-g"><div class="ft-l"><span class="logo">just jenny</span></div>
     <div class="ft-a"><p>Made to smooth the <strong><em>Rough, Raised Spots That Keep Showing Up</em></strong></p><p><strong>Questions?</strong></p><p>Email us about your order, your subscription, or whether the patches are right for you: <strong>hello@justjennybeauty.com</strong></p></div>
     <div class="ft-m"><h2>Policies</h2><a href="https://www.getjustjenny.com/pages/terms-of-service">Terms of Service</a><a href="https://www.getjustjenny.com/pages/refund-policy">Refund Policy</a><a href="https://www.getjustjenny.com/pages/privacy-policy">Privacy Policy</a><a href="https://www.getjustjenny.com/pages/contact">Contact Information</a></div></div>
-  <div class="ft-d"><p>* Individual results may vary. Testimonials and reviews reflect individual experiences and are not guaranteed outcomes.</p>
-    <p>‡ Have any new or changing skin spot checked by a doctor before you treat it at home, and ask your doctor first if you have a medical condition.</p></div>
   <small>© 2026, {BRAND}</small>
   <div class="ft-p"><a href="https://www.getjustjenny.com/pages/terms-of-service">Terms of service</a><a href="https://www.getjustjenny.com/pages/refund-policy">Refund policy</a><a href="https://www.getjustjenny.com/pages/privacy-policy">Privacy policy</a><a href="https://www.getjustjenny.com/pages/contact">Contact information</a></div>
   <div class="pays">{PAY}</div>

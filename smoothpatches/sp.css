@@ -123,7 +123,7 @@ details[open] .pl{transform:rotate(45deg)}.fq details[open] .pl{transform:rotate
 .ft-a{margin-top:52px}.ft-a p+p{margin-top:16px}.ft-a p:nth-child(3){margin-top:12px}
 .ft-m{margin-top:32px;grid-column:1/-1}.ft-m h2{font:700 15px/19.500px var(--f);color:#fff;min-height:39px}.ft-m:last-child h2{min-height:0;margin-bottom:10px}.ft-m a{display:block;padding:5px 0}.ft-m h2+a{margin-top:5px}
 .ft-d{margin-top:32px;border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:16px;text-align:center;font:400 12px/18px var(--f)}.ft-d p+p{margin-top:12px}
-.ft small{display:block;text-align:center;font:400 11px/16.500px var(--f);margin-top:32px}
+.ft small{display:block;text-align:center;font:400 11px/16.500px var(--f);margin-top:40px}
 .ft-p{display:flex;flex-wrap:wrap;justify-content:center;gap:3px 17px;font:400 11px/13px var(--f);margin-top:3px;padding:0 30px}
 .ft .pays{margin-top:16px;gap:8px}.ft .pay{width:32px;height:20px}
 
