@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T08:18:08.527Z",
+ "saved": "2026-12-15T09:03:07.200Z",
  "texts": [
   {
    "section": "",
@@ -372,6 +372,43 @@
    "path": "section:nth-of-type(8)>div>details:nth-of-type(7)>div>p",
    "original": "",
    "new": "Most people start noticing a visible difference within 14 days, they see the SK's shrinking day by day, and the particles sticking to the patch when they wake up.\n\n\nIf you've used it as directed for up to 90 days and aren't seeing the results you hoped for, you're covered by our money-back guarantee - just get in touch and we'll sort a full refund."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>h1",
+   "original": "MicroNeedle Smooth Patches",
+   "new": "MicroNeedle Skin Patches"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(1)>div>p:nth-of-type(1)",
+   "original": "",
+   "new": "Apply right before going to bed on clean, dry skin over the affected area(s). Make sure it sticks on very well and doesn't fall off when sleeping. Suitable for daily use, and won't irritate the skin."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(1)>div>p:nth-of-type(2)",
+   "original": "",
+   "new": "Targeted use"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(1)>div>p:nth-of-type(3)",
+   "original": "",
+   "new": "Seborrheic keratoses: every other night on all affected areas - back, chest, neck, bra line. Consistency matters more than frequency. Bumpy, textured skin (KP): up to 2x a week to help smooth rough, bumpy areas. After hair removal: wait at least 8 hours before applying.",
+   "html": "<b>Seborrheic keratoses:</b> every other night on all affected areas - back, chest, neck, bra line. Consistency matters more than frequency. <b>Bumpy, textured skin (KP):</b> up to 2x a week to help smooth rough, bumpy areas. <b>After hair removal:</b> wait at least 8 hours before applying."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(1)>div>p:nth-of-type(4)",
+   "original": "",
+   "new": "Storage"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(1)>div>p:nth-of-type(5)",
+   "original": "",
+   "new": "Store cool and dry (15-25°C). Keep out of direct sunlight and away from eyes. External use only. Keep out of reach of children."
   }
  ],
  "images": []
