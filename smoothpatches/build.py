@@ -10,7 +10,7 @@ BRAND = 'Just Jenny'
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="#F5B301"/></svg>'
 def stars(c=''): return f'<span class="stars {c}" aria-label="5 stars">' + STAR * 5 + '</span>'
-CHK = '<svg class="ck" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.300" fill="none" stroke="currentColor" stroke-width="1.600"/><path d="M6.300 10.300l2.500 2.500 5-5.300" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+CHK = '<svg class="ck" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9.200" fill="currentColor"/><path d="M6.100 10.300l2.600 2.600 5.200-5.500" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 VER = '<svg class="ver" viewBox="0 0 16 16" aria-hidden="true"><g fill="#5B93F0"><circle cx="8" cy="8" r="5.6"/><circle cx="13.10" cy="8.00" r="2.45"/><circle cx="11.61" cy="11.61" r="2.45"/><circle cx="8.00" cy="13.10" r="2.45"/><circle cx="4.39" cy="11.61" r="2.45"/><circle cx="2.90" cy="8.00" r="2.45"/><circle cx="4.39" cy="4.39" r="2.45"/><circle cx="8.00" cy="2.90" r="2.45"/><circle cx="11.61" cy="4.39" r="2.45"/></g><path d="M5.300 8.200l1.900 1.900 3.600-3.900" fill="none" stroke="#fff" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 PLUS = '<svg class="pl" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 .5v9M.5 5h9" stroke="currentColor" stroke-width="1.100" fill="none" stroke-linecap="round"/></svg>'
 CHEV = '<svg class="pl" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.500 3.500L5 7l3.500-3.500" stroke="currentColor" stroke-width="1.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -76,7 +76,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=21">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=23">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -105,8 +105,8 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     </div>
     <div class="gf-h">Free Gifts Unlocked</div>
     <div class="gfs">
-      <div class="gf" data-g="2"><span class="gt">FREE <s>$9.90</s></span>{im('ed-pic gi', 'gift-book')}<span class="gn">Principles of Skin Health E-Guide</span><span class="gl">Locked</span></div>
-      <div class="gf" data-g="3"><span class="gt">FREE <s>$24.99</s></span>{im('ed-pic gi', 'gift-secret')}<span class="gn">Secret Gift</span><span class="gl">Locked</span></div>
+      <div class="gf" data-g="2"><span class="gt">FREE <s>$9.90</s></span>{LOCK}{im('ed-pic gi', 'gift-book')}<span class="gn">Principles of Skin Health E-Guide</span><span class="gl">Locked</span></div>
+      <div class="gf" data-g="3"><span class="gt">FREE <s>$24.99</s></span>{LOCK}{im('ed-pic gi', 'gift-secret')}<span class="gn">Secret Gift</span><span class="gl">Locked</span></div>
       <div class="gf" data-g="3"><span class="gt">FREE <s>$29.95</s></span>{LOCK}{im('ed-pic gi', 'gift-xl')}<span class="gn">XL MicroNeedle Smooth Patches</span><span class="gl">Locked</span></div>
     </div>
     <a class="atc" href="#" id="atc"><strong>ADD TO CART</strong></a>
@@ -178,7 +178,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <a class="md-a" href="#atc"><strong>Try It Risk-Free</strong></a>
   <div class="md-k"><span>{TICK}90-Day Guarantee</span><span>{TICK}Free Shipping</span></div>
 </div></div>
-<script src="/smoothpatches/sp.js?v=16"></script>
+<script src="/smoothpatches/sp.js?v=23"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
 src = '\n'.join(h)
