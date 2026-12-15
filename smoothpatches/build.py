@@ -43,7 +43,7 @@ acc = [
   "<p><b>You get a tracking number the moment your order ships</b>, and every order is covered by our 90-day money-back guarantee.</p>"
   "<p><b>90-Day Money-Back Guarantee.</b> If you used the patches as directed and you are not satisfied, ask for a refund within 90 days of delivery — no return required.</p>"
   "<p>We only ask that you give it a fair try first (most people see a difference within 2–4 weeks).</p>"
-  "<p>Contact us via <b>hello@justjennybeauty.com</b> or our <b>Contact Us Page</b>.</p><p>Order not shipped yet? Contact us and we will cancel it and refund you in full, right away.</p>")]
+  "<p>Contact us via <b>hello@justjennybeauty.com</b> or our <a href='https://www.getjustjenny.com/pages/contact'><b>Contact Us Page</b></a>.</p><p>Order not shipped yet? Contact us and we will cancel it and refund you in full, right away.</p>")]
 PH_REV = ['Customer review goes here. A real review from a verified buyer, in her own words, about what she tried before and what she noticed after a few weeks with the patches.',
           'A second paragraph of the same review goes here. It tells where on the body she used them, how the spots looked week by week, and what surprised her the most about using the patches at home.',
           'A short closing line of the review goes here, about a small everyday moment.']
@@ -76,7 +76,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=16">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=17">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -162,13 +162,11 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
 <footer class="ft"><div class="ft-in">
   <div class="ft-g"><div class="ft-l"><span class="logo">just jenny</span></div>
     <div class="ft-a"><p>Made to smooth the <strong><em>Rough, Raised Spots That Keep Showing Up</em></strong></p><p><strong>Questions?</strong></p><p>Email us about your order, your subscription, or whether the patches are right for you: <strong>hello@justjennybeauty.com</strong></p></div>
-    <div class="ft-m"><h2>Customer Account Menu</h2><a href="#">Orders</a><a href="#">Subscription management</a><a href="#">Profile</a><a href="#">Search</a></div>
-    <div class="ft-m"><h2>Policies</h2><a href="#">Contact Information</a><a href="#">Legal Notice</a><a href="#">Privacy Policy</a><a href="#">Refund Policy</a><a href="#">Shipping Policy</a><a href="#">Terms of Service</a></div></div>
-  <div class="ft-d"><p>† These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
-    <p>* Individual results may vary. Testimonials and reviews reflect individual experiences and are not guaranteed outcomes.</p>
+    <div class="ft-m"><h2>Policies</h2><a href="https://www.getjustjenny.com/pages/terms-of-service">Terms of Service</a><a href="https://www.getjustjenny.com/pages/refund-policy">Refund Policy</a><a href="https://www.getjustjenny.com/pages/privacy-policy">Privacy Policy</a><a href="https://www.getjustjenny.com/pages/contact">Contact Information</a></div></div>
+  <div class="ft-d"><p>* Individual results may vary. Testimonials and reviews reflect individual experiences and are not guaranteed outcomes.</p>
     <p>‡ Have any new or changing skin spot checked by a doctor before you treat it at home, and ask your doctor first if you have a medical condition.</p></div>
   <small>© 2026, {BRAND}</small>
-  <div class="ft-p"><a href="#">Privacy policy</a><a href="#">Refund policy</a><a href="#">Terms of service</a><a href="#">Shipping policy</a><a href="#">Contact information</a><a href="#">Legal notice</a><a href="#">Cancellation policy</a></div>
+  <div class="ft-p"><a href="https://www.getjustjenny.com/pages/terms-of-service">Terms of service</a><a href="https://www.getjustjenny.com/pages/refund-policy">Refund policy</a><a href="https://www.getjustjenny.com/pages/privacy-policy">Privacy policy</a><a href="https://www.getjustjenny.com/pages/contact">Contact information</a></div>
   <div class="pays">{PAY}</div>
 </div></footer>
 <div class="md" id="lblModal" hidden><div class="md-c" role="dialog" aria-modal="true" aria-label="Ingredients label">
