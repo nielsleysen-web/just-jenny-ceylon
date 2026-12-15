@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T08:15:10.842Z",
+ "saved": "2026-12-15T08:18:08.527Z",
  "texts": [
   {
    "section": "",
@@ -348,6 +348,30 @@
    "path": "section:nth-of-type(8)>div>details:nth-of-type(3)>div>p",
    "original": "Since SKs often appear across a larger area (back, chest, neck), most people find one stick lasts around a month with regular every-other-day use - which is why we deliver on a monthly cycle for subscribers. If you're treating a smaller area, it may last a little longer.",
    "new": "Since SKs often appear across a larger area (back, chest, neck), most people find one box lasts around 2 weeks (depending on the amount of SKs you have) Which is why we recommend to get at least 2."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(8)>div>details:nth-of-type(4)>summary>strong",
+   "original": "Does it leave marks?",
+   "new": "Does it leave scars?"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(8)>div>details:nth-of-type(4)>div>p",
+   "original": "The answer goes here.",
+   "new": ""
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(8)>div>details:nth-of-type(5)>summary>strong",
+   "original": "Can I use the patches on all my spots at once?",
+   "new": "Can this treat all my SKs at once, or just one at a time?"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(8)>div>details:nth-of-type(7)>div>p",
+   "original": "",
+   "new": "Most people start noticing a visible difference within 14 days, they see the SK's shrinking day by day, and the particles sticking to the patch when they wake up.\n\n\nIf you've used it as directed for up to 90 days and aren't seeing the results you hoped for, you're covered by our money-back guarantee - just get in touch and we'll sort a full refund."
   }
  ],
  "images": []
