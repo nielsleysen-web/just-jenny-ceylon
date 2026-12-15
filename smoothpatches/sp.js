@@ -23,6 +23,7 @@
   $('.md-x').onclick=close;md.addEventListener('click',e=>{if(e.target===md)close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
   $('.md-a').onclick=e=>{e.preventDefault();close();$('#atc').scrollIntoView({behavior:'smooth',block:'center'})};
   setTimeout(()=>pick(+($('.bd.on')||{dataset:{b:2}}).dataset.b),1200);$$('.bp').forEach(e=>e.addEventListener('input',()=>pick(+$('.bd.on').dataset.b)));
+  document.addEventListener('click',e=>{const m=e.target.closest('.rc-m');if(!m)return;const t=m.previousElementSibling,op=t.classList.toggle('open');m.textContent=op?'Read less':'Read more'});
   // sliders
   function slider(track,item,prev,next,dots){if(!track)return;const step=()=>{const e=$(item,track);return e.offsetWidth+parseFloat(getComputedStyle(track).gap||0)};
     prev.onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});next.onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});
@@ -31,6 +32,9 @@
   slider($('.ig-t'),'article',$('.ig-n .p'),$('.ig-n .n'),$$('.ig-n i'));
   // live page only: endless review row (a copy of the set before and after, position jumps back unnoticed) and repeated photo strip
   function clones(){const rt=$('.rv-t'),rs=$$('.rc',rt),ut=$('.ug-t'),us=$$('.ug-i',ut);
+    rs.forEach(card=>{const ps=$$('.rc-b>p',card);if(!ps.length)return;const box=document.createElement('div');box.className='rc-t';ps[0].before(box);ps.forEach(p=>box.appendChild(p));
+      if(box.scrollHeight<=box.clientHeight+2){box.classList.add('short');return}
+      const m=document.createElement('button');m.type='button';m.className='rc-m';m.textContent='Read more';box.after(m)});
     const cp=e=>{const c=e.cloneNode(true);c.classList.add('sp-clone');c.removeAttribute('data-jj-key');return c};
     rs.forEach(e=>rt.insertBefore(cp(e),rs[0]));rs.forEach(e=>rt.appendChild(cp(e)));
     const setW=()=>(rs[0].offsetWidth+16)*rs.length;rt.style.scrollBehavior='auto';rt.scrollLeft=setW();
