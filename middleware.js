@@ -1,7 +1,7 @@
 // sageleaf.justjenny.com → de Sage Leaf-salespagina (map /sage) op de root van dat domein.
 // Alle andere domeinen (cannella.getjustjenny.com …) blijven ongewijzigd, behalve de oude cayenne-adressen
 // op cannella.getjustjenny.com: die sturen door naar cayenne.getjustjenny.com (één funnel in het dashboard).
-export const config = { matcher: ['/', '/2', '/2/', '/SmoothPatches', '/SmoothPatches/', '/smoothpatches', '/smoothpatches/', '/editor', '/editor/', '/listicle', '/listicle/', '/listicle/editor', '/listicle/editor/', '/listicle/sales', '/listicle/sales/', '/cayenne', '/cayenne/', '/cayenne/listicle', '/cayenne/listicle/', '/general', '/general/', '/general/editor', '/general/editor/', '/broad', '/broad/', '/broad/editor', '/broad/editor/'] };
+export const config = { matcher: ['/', '/2', '/2/', '/SmoothPatches', '/SmoothPatches/', '/smoothpatches', '/smoothpatches/', '/SmoothPatches/editor', '/SmoothPatches/editor/', '/smoothpatches/editor', '/smoothpatches/editor/', '/editor', '/editor/', '/listicle', '/listicle/', '/listicle/editor', '/listicle/editor/', '/listicle/sales', '/listicle/sales/', '/cayenne', '/cayenne/', '/cayenne/listicle', '/cayenne/listicle/', '/general', '/general/', '/general/editor', '/general/editor/', '/broad', '/broad/', '/broad/editor', '/broad/editor/'] };
 
 export default function middleware(request) {
   const url = new URL(request.url);
@@ -39,6 +39,7 @@ export default function middleware(request) {
   }
   // /2 → nieuwe versie van de landingspagina (dailytwo/2), los van de A/B-split (10 dec 2026)
   // shop.getjustjenny.com/SmoothPatches → Smooth Patches-landingspagina (map /smoothpatches), 15 dec 2026
+  if (dir === '/dailytwo' && p.toLowerCase() === '/smoothpatches/editor') { url.pathname = '/smoothpatches/editor/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   if (dir === '/dailytwo' && p.toLowerCase() === '/smoothpatches') { url.pathname = '/smoothpatches/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   if (dir === '/dailytwo' && p === '/2') { url.pathname = '/dailytwo/2/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   url.pathname = p === '/listicle/sales' ? dir : (p.startsWith('/listicle') || p.startsWith('/general') || p.startsWith('/broad')) ? dir + p : p.startsWith('/editor') ? dir + '/editor' : dir;

@@ -1,12 +1,13 @@
 # Builds smoothpatches/index.html (shop.getjustjenny.com/SmoothPatches).
 # Layout measured at 1728px (desktop) and 390px (mobile). Product copy is ours; reviews,
 # expert, numbers, ingredients and photos are placeholders until the real ones are supplied.
-import os
+import os, json
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/smoothpatches/assets/'
 NAME = 'MicroNeedle Smooth Patches'
 BRAND = 'Just Jenny'
 
+def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="#F5B301"/></svg>'
 def stars(c=''): return f'<span class="stars {c}" aria-label="5 stars">' + STAR * 5 + '</span>'
 CHK = '<svg class="ck" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.300" fill="none" stroke="currentColor" stroke-width="1.600"/><path d="M6.300 10.300l2.500 2.500 5-5.300" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -46,7 +47,7 @@ faq = ["I'm in my 70s — is it too late for me?", 'Will this work for my skin t
        'Can I use the patches on all my spots at once?', 'Can I use this alongside my other skincare products?', "What if I don't see results?"]
 
 def review_card(n, ini, img, ps):
-    return (f'<article class="rc"><img src="{A}{img}.webp" alt="" loading="lazy"><div class="rc-b">{stars()}' + ''.join(f'<p>{p}</p>' for p in ps) +
+    return (f'<article class="rc">{im("rp", img)}<div class="rc-b">{stars()}' + ''.join(f'<p>{p}</p>' for p in ps) +
             f'<div class="rc-f"><span class="ini">{ini}</span><strong>{n}</strong>{VER}<span class="vb">Verified Buyer</span></div></div></article>')
 
 h = []
@@ -62,23 +63,21 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=7">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=8">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
-  <div class="cd"><span><b data-cd="h">00</b><i>HRS</i></span><em>:</em><span><b data-cd="m">00</b><i>MIN</i></span><em>:</em><span><b data-cd="s">00</b><i>SEC</i></span></div></div>
+  <div class="cd"><span><b class="countdown" data-cd="h">00</b><i>HRS</i></span><em>:</em><span><b class="countdown" data-cd="m">00</b><i>MIN</i></span><em>:</em><span><b class="countdown" data-cd="s">00</b><i>SEC</i></span></div></div>
 
 <main class="pdp"><div class="wrap pdp-g">
   <div class="gal">
-    <div class="gal-m"><img id="galMain" src="{A}f-g1.webp" alt="{NAME}">
+    <div class="gal-m"><div id="galMain" style="background-image:url({A}f-g1.webp)"></div>
       <button class="ga l" aria-label="Previous">{AL}</button><button class="ga r" aria-label="Next">{AR}</button></div>
     <div class="th"><button class="ta l" aria-label="Previous">{AL}</button><div class="th-v"><ul class="th-t">''')
 for i in range(1, 8):
-    w(f'<li{" class=on" if i == 1 else ""}><img src="{A}f-g{i}.webp" alt="" loading="lazy"></li>')
+    w(f'<li class="ed-img{" on" if i == 1 else ""}" style="background-image:url({A}f-g{i}.webp)"></li>')
 w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     <button class="lbl" type="button">View Ingredients Label</button>
-    <div class="qr d-only">{stars('s14')}<p>Customer review goes here. A real review of five lines from a verified buyer, in her own words: what she tried before, why she was sceptical, what she noticed after a few weeks with the patches, where on the body she used them and what someone close to her said about it.</p>
-      <div class="qr-f"><img src="{A}f-av.webp" alt=""><strong>Customer name, 00. State, USA.</strong>{VER}<span class="vb">Verified Buyer</span></div></div>
   </div>
   <div class="inf">
     <div class="rat">{stars()}<p><strong>0.0/5</strong> based on 0,000 reviews</p></div>
@@ -87,16 +86,16 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     <ul class="bl">''' + ''.join(f'<li>{CHK}<p>{b}</p></li>' for b in bullets) + f'''</ul>
     <div class="low"><span>LOW STOCK - SELLING FAST</span></div>
     <div class="bds">
-      <label class="bd" data-b="1"><input type="radio" name="b" value="1"><img src="{A}f-b1.webp" alt=""><span class="bn">Buy 1</span><span class="bp"><b>$29.00</b><s>$58.00</s></span></label>
-      <label class="bd on" data-b="2"><input type="radio" name="b" value="2" checked><i class="bg">MOST POPULAR</i><img src="{A}f-b2.webp" alt=""><span class="bn">Buy 1 Get 1 50% OFF</span><span class="bp"><b>$43.50</b><s>$116.00</s></span></label>
-      <label class="bd" data-b="3"><input type="radio" name="b" value="3"><i class="bg">BEST VALUE</i><img src="{A}f-b3.webp" alt=""><span class="bn">Buy 2 Get 1 FREE</span><span class="bp"><b>$58.00</b><s>$174.00</s></span></label>
+      <label class="bd" data-b="1"><input type="radio" name="b" value="1">{im('ed-pic bi', 'f-b1')}<span class="bn">Buy 1</span><span class="bp"><b>$29.00</b><s>$58.00</s></span></label>
+      <label class="bd on" data-b="2"><input type="radio" name="b" value="2" checked><i class="bg">MOST POPULAR</i>{im('ed-pic bi', 'f-b2')}<span class="bn">Buy 1 Get 1 50% OFF</span><span class="bp"><b>$43.50</b><s>$116.00</s></span></label>
+      <label class="bd" data-b="3"><input type="radio" name="b" value="3"><i class="bg">BEST VALUE</i>{im('ed-pic bi', 'f-b3')}<span class="bn">Buy 2 Get 1 FREE</span><span class="bp"><b>$58.00</b><s>$174.00</s></span></label>
     </div>
     <button class="otp" type="button">One Time Purchase</button>
     <div class="gf-h">Free Gifts Unlocked</div>
     <div class="gfs">
-      <div class="gf" data-g="2"><span class="gt">FREE <s>$9.90</s></span><img src="{A}f-gift1.webp" alt=""><span class="gn">Free gift one, name goes here</span></div>
-      <div class="gf" data-g="3"><span class="gt">FREE <s>$24.99</s></span><img src="{A}f-gift2.webp" alt=""><span class="gn">Free gift two, name goes here</span></div>
-      <div class="gf" data-g="3"><span class="gt">FREE <s>$39.99</s></span>{LOCK}<img src="{A}f-gift1.webp" alt=""><span class="gn" data-n="Free gift three goes here">Locked</span></div>
+      <div class="gf" data-g="2"><span class="gt">FREE <s>$9.90</s></span>{im('ed-pic gi', 'f-gift1')}<span class="gn">Free gift one, name goes here</span><span class="gl">Locked</span></div>
+      <div class="gf" data-g="3"><span class="gt">FREE <s>$24.99</s></span>{im('ed-pic gi', 'f-gift2')}<span class="gn">Free gift two, name goes here</span><span class="gl">Locked</span></div>
+      <div class="gf" data-g="3"><span class="gt">FREE <s>$39.99</s></span>{LOCK}{im('ed-pic gi', 'f-gift1')}<span class="gn">Free gift three, name goes here</span><span class="gl">Locked</span></div>
     </div>
     <a class="atc" href="#" id="atc"><strong>ADD TO CART</strong></a>
     <div class="stk"><span class="dot"></span><span>In stock, ready to ship</span>{BOX}<p>FREE Shipping</p></div>
@@ -104,22 +103,22 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     <div class="gua">{SHIELD}<div><strong>See results or it is free!</strong><p>If you do not see a visible difference, we refund you within 60 days of delivery to your door.</p></div></div>
     <div class="fact"><span><strong>Key ingredient</strong> goes here with <em>one short proof line</em> about why this formula suits stubborn rough spots.</span></div>
     <div class="acc">''' + ''.join(f'<details><summary><strong>{a}</strong>{PLUS}</summary><div class="acc-c"><p>The answer goes here.</p></div></details>' for a in acc) + f'''</div>
-    <div class="qr m-only">{stars('s14')}<p>Customer review goes here. A real review of five lines from a verified buyer, in her own words: what she tried before, why she was sceptical, what she noticed after a few weeks with the patches, where on the body she used them and what someone close to her said about it. One more line goes here.</p>
-      <div class="qr-f"><img src="{A}f-av.webp" alt=""><strong>Customer name, State, USA.</strong>{VER}<span class="vb">Verified Buyer</span></div></div>
   </div>
+  <div class="qr">{stars('s14')}<p>Customer review goes here. A real review of five lines from a verified buyer, in her own words: what she tried before, why she was sceptical, what she noticed after a few weeks with the patches, where on the body she used them and what someone close to her said about it.</p>
+    <div class="qr-f">{im('av', 'f-av')}<strong>Customer name, 00. State, USA.</strong>{VER}<span class="vb">Verified Buyer</span></div></div>
 </div></main>
 
 <section class="rv"><h2><em>00,000+</em> <strong>Women Use {BRAND}</strong></h2>
-  <div class="rv-t">''' + ''.join(review_card(*reviews[i % 3]) for i in [2, 0, 1, 2, 0, 1, 2, 0, 1]) + f'''</div>
+  <div class="rv-t">''' + ''.join(review_card(*r) for r in reviews) + f'''</div>
   <div class="rv-n"><button class="p" aria-label="Previous">{AL}</button><i class="on"></i><i></i><i></i><button class="n" aria-label="Next">{AR}</button></div>
 </section>
 
 <section class="ig"><h2>3 Carefully Chosen Ingredients <span>Working Together</span></h2>
-  <div class="ig-t">''' + ''.join(f'<article><div class="ig-i"><img src="{A}f-i{k+1}.webp" alt="" loading="lazy"></div><h3>{a}</h3><p class="k">{b}</p><p class="t">{c}</p></article>' for k, (a, b, c) in enumerate(ingr)) + f'''</div>
+  <div class="ig-t">''' + ''.join(f'<article>{im("ig-i", f"f-i{k+1}")}<h3>{a}</h3><p class="k">{b}</p><p class="t">{c}</p></article>' for k, (a, b, c) in enumerate(ingr)) + f'''</div>
   <div class="ig-n"><button class="p" aria-label="Previous">{AL}</button><span><i class="on"></i><i></i><i></i></span><button class="n" aria-label="Next">{AR}</button></div>
 </section>
 
-<section class="ex"><div class="ex-in"><img src="{A}f-exp.webp" alt="" loading="lazy">
+<section class="ex"><div class="ex-in">{im('xp', 'f-exp')}
   <div class="ex-c"><div class="ex-b"><span>Expert name — Title | 00 Years Of Practice</span></div>
     <h2>What Women's Skin Specialists Are Saying</h2>
     <h4>A real quote from a real, named skin specialist goes here, in six lines. What she has told patients for years, why the usual answer never felt like enough, what she noticed when patients started using the patches, and why she is comfortable recommending them. Only use this block with a specialist who really said it and agreed to be shown with her name, her title and her photo on this page. It is the part of the page that readers trust the most.</h4></div></div>
@@ -127,7 +126,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
 
 <section class="cp"><div class="cp-in">
   <h2><span class="a">Why {BRAND}</span> <span class="b">is the</span> <span class="c">perfect choice.</span></h2>
-  <div class="cp-tb"><div class="cp-hd"><span></span><span class="us"><img src="{A}f-prod.webp" alt="{NAME}"></span><span class="ot"><img src="{A}f-oth.webp" alt="Other options"></span></div>
+  <div class="cp-tb"><div class="cp-hd"><span></span><span class="us">{im('ed-pic', 'f-prod')}</span><span class="ot">{im('ed-pic', 'f-oth')}</span></div>
     <div class="cp-rs">''' + ''.join(f'<div class="cp-r"><div class="l">{r}</div><div class="u">{YES}</div><div class="o">{NO}</div></div>' for r in cmp_rows) + f'''</div><div class="cp-ft"></div></div>
 </div></section>
 
@@ -142,7 +141,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
 </div></section>
 
 <section class="ug"><h2>00,000+ Women Love {BRAND}!</h2>
-  <div class="ug-v"><div class="ug-t">''' + ''.join(f'<img src="{A}f-u{k % 4 + 1}.webp" alt="">' for k in range(48)) + f'''</div></div></section>
+  <div class="ug-v"><div class="ug-t">''' + ''.join(im('ug-i', f'f-u{k + 1}') for k in range(4)) + f'''</div></div></section>
 
 <section class="fq"><h2>Frequently Asked Questions</h2>
   <div class="fq-l">''' + ''.join(f'<details><summary><strong>{q}</strong>{CHEV}</summary><div class="acc-c"><p>The answer goes here.</p></div></details>' for q in faq) + f'''</div></section>
@@ -160,8 +159,17 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <div class="ft-p"><a href="#">Privacy policy</a><a href="#">Refund policy</a><a href="#">Terms of service</a><a href="#">Shipping policy</a><a href="#">Contact information</a><a href="#">Legal notice</a><a href="#">Cancellation policy</a></div>
   <div class="pays">{PAY}</div>
 </div></footer>
-<script src="/smoothpatches/sp.js?v=5"></script>
+<script src="/smoothpatches/sp.js?v=8"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
-open(D + 'index.html', 'w').write('\n'.join(h))
-print('ok', len('\n'.join(h)))
+src = '\n'.join(h)
+CFG = 'window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img";window.JJ_BG_SEL=".no-bg";window.JJ_CONTENT_URL="/smoothpatches/content.json";window.JJ_ASSET_BASE="/smoothpatches/";'
+LIVE = f'<script>{CFG}</script>\n<script defer src="/apply-content.js?v=sg3"></script>\n'
+ED = (f'<script>{CFG}window.JJ_NO_APPLY=true;window.JJ_REPO_PREFIX="smoothpatches/";window.JJ_LIVE_URL=location.origin+"/SmoothPatches";window.JJ_READY_SEL=".atc";window.JJ_EDITOR=true;document.documentElement.classList.add("ed");</script>\n'
+      '<script defer src="/apply-content.js?v=sg3"></script>\n<link rel="stylesheet" href="/editor/editor.css">\n<script defer src="/editor/editor.js?v=sg4"></script>\n')
+if not os.path.exists(D + 'content.json'):
+    json.dump({'saved': '', 'texts': [], 'images': []}, open(D + 'content.json', 'w'), indent=1)
+os.makedirs(D + 'editor', exist_ok=True)
+open(D + 'index.html', 'w').write(src.replace('</head>', LIVE + '</head>', 1))
+open(D + 'editor/index.html', 'w').write(src.replace(f'<title>{NAME} | {BRAND}</title>', f'<title>{NAME} – Edit &amp; publish</title>').replace('<script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>\n', '').replace('</head>', ED + '</head>', 1))
+print('ok', len(src))
