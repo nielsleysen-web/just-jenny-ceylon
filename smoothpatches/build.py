@@ -22,7 +22,7 @@ TICK = '<span class="tk"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4
 BOX = '<svg class="bx" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.200v9.600L12 21l-8-4.200V7.200z M4 7.200l8 4.200 8-4.200 M12 11.400V21 M8 5.100l8 4.200" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"/></svg>'
 LOCK = '<svg viewBox="0 0 86 86" aria-hidden="true"><rect x="24" y="38" width="38" height="30" rx="5" fill="#8C8C8C"/><path d="M31 38v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#8C8C8C" stroke-width="5"/><circle cx="43" cy="51" r="4" fill="#EDEDED"/><rect x="41.500" y="52" width="3" height="8" rx="1.500" fill="#EDEDED"/></svg>'
 SHIELD = '<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 3l6.200 4.600 7.700-.6 2.600 7.300 6.800 3.700-2.200 7.400 2.200 7.400-6.800 3.700-2.600 7.300-7.700-.6L28 47.800l-6.200-4.600-7.700.6-2.600-7.300-6.800-3.700 2.200-7.400-2.200-7.400 6.800-3.700 2.600-7.300 7.700.6z" fill="var(--dk)"/><path d="M19 25.500l6.300 6.300L37.500 19" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-PAY = ''.join(f'<span class="pay">{n}</span>' for n in ['VISA', 'MC', 'AMEX', 'DISC', 'Pay', 'GPay', 'Shop', 'PP'])
+PAY = ''.join(f'<img class="pay" src="{A}pay/{f}.svg" alt="{t}" width="38" height="24">' for f, t in [('visa', 'Visa'), ('master', 'Mastercard'), ('american_express', 'American Express'), ('discover', 'Discover'), ('apple_pay', 'Apple Pay'), ('google_pay', 'Google Pay'), ('paypal', 'PayPal')])
 SEAL = '''<svg class="seal" viewBox="0 0 340 340" aria-hidden="true"><defs><path id="sc" d="M170 170m-128 0a128 128 0 1 1 256 0a128 128 0 1 1-256 0"/></defs>
 <circle cx="170" cy="170" r="166" fill="none" stroke="#fff" stroke-width="2"/><circle cx="170" cy="170" r="150" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"/>
 <text font-size="17" font-weight="700" letter-spacing="5.200" fill="#fff"><textPath href="#sc">RISK-FREE · MONEY-BACK GUARANTEE · RISK-FREE · MONEY-BACK GUARANTEE ·</textPath></text>
@@ -63,7 +63,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=9">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=10">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
