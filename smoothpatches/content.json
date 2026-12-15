@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T11:38:56.233Z",
+ "saved": "2026-12-15T12:06:21.321Z",
  "texts": [
   {
    "section": "",
@@ -629,15 +629,9 @@
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#36",
+   "key": ".ed-img#17",
    "label": "ed-img",
-   "src": "assets/uploads/ed-img-36.webp?v=mxomp1y7",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#37",
-   "label": "ed-img",
-   "src": "assets/uploads/ed-img-37.webp?v=mxomp1y7",
+   "src": "assets/uploads/ed-img-17.webp?v=mxonobfq",
    "type": "image/webp"
   }
  ]
