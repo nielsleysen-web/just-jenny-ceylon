@@ -34,6 +34,6 @@
     rs.forEach(e=>rt.insertBefore(cp(e),rs[0]));rs.forEach(e=>rt.appendChild(cp(e)));
     const setW=()=>(rs[0].offsetWidth+16)*rs.length;rt.style.scrollBehavior='auto';rt.scrollLeft=setW();
     let t;rt.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const w=setW(),x=rt.scrollLeft;if(x<w*.5||x>w*1.5){const sn=rt.style.scrollSnapType;rt.style.scrollSnapType='none';rt.scrollLeft=x<w*.5?x+w:x-w;rt.style.scrollSnapType=sn}},120)},{passive:true});
-    for(let k=0;k<11;k++)us.forEach(e=>ut.appendChild(cp(e)))}
+    for(let k=0;k<3;k++)us.forEach(e=>ut.appendChild(cp(e)))}
   if(!ED)window.addEventListener('load',()=>{const go=()=>setTimeout(clones,1000);if(window.JJ_CONTENT&&JJ_CONTENT.ready)JJ_CONTENT.ready.then(go);else go()});
 })();

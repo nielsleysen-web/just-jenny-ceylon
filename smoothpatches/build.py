@@ -76,7 +76,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=15">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=16">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -153,7 +153,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
 </div></section>
 
 <section class="ug"><h2>00,000+ Women Love {BRAND}!</h2>
-  <div class="ug-v"><div class="ug-t">''' + ''.join(im('ug-i', f'f-u{k + 1}') for k in range(4)) + f'''</div></div></section>
+  <div class="ug-v"><div class="ug-t">''' + ''.join(im('ug-i', f'f-u{k + 1}') for k in range(8)) + f'''</div></div></section>
 
 <section class="fq"><h2>Frequently Asked Questions</h2>
   <div class="fq-l">''' + ''.join(f'<details><summary><strong>{q}</strong>{CHEV}</summary><div class="acc-c"><p>The answer goes here.</p></div></details>' for q in faq) + f'''</div></section>
@@ -182,7 +182,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <a class="md-a" href="#atc"><strong>Try It Risk-Free</strong></a>
   <div class="md-k"><span>{TICK}90-Day Guarantee</span><span>{TICK}Free Shipping</span></div>
 </div></div>
-<script src="/smoothpatches/sp.js?v=14"></script>
+<script src="/smoothpatches/sp.js?v=16"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
 src = '\n'.join(h)

@@ -110,7 +110,7 @@ details[open] .pl{transform:rotate(45deg)}.fq details[open] .pl{transform:rotate
 .tk{width:28px;height:28px;border-radius:50%;background:#fff;color:var(--dk);display:grid;place-items:center;flex:none}.tk svg{width:16px;height:16px}
 
 .ug{padding:8px 0;margin-top:-20px}.ug h2{text-align:center;font:700 22px/36.400px var(--f);margin-top:10px;white-space:nowrap}
-.ug-v{overflow:hidden;margin-top:36px;padding-bottom:10px}.ug-t{display:flex;gap:24px;width:max-content;animation:mq 60s linear infinite}.ug-i{width:44.500px;height:80px;flex:none}.ed .ug-t{animation:none}
+.ug-v{overflow:hidden;margin-top:24px;padding-bottom:10px}.ug-t{display:flex;gap:12px;padding-right:12px;width:max-content;animation:mq 70s linear infinite}.ug-i{width:120px;height:160px;flex:none;border-radius:8px}.ed .ug-t{animation:none;padding:0 15px}.ed .ug-v{overflow-x:auto}.ug-v:hover .ug-t{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 .fq{padding:36px 15px 66px}.fq h2{text-align:center;font:700 28px/36.400px var(--f);margin-top:10px;padding:0 60px}
@@ -178,7 +178,7 @@ details[open] .pl{transform:rotate(45deg)}.fq details[open] .pl{transform:rotate
 .ey{margin:0}.gr h2{font-size:48px;line-height:55.200px;max-width:520px}.gr .tx{font-size:19px;line-height:32.300px}
 .gr ul{display:grid;grid-template-columns:1fr 1fr}.gr li{padding:22px 24px;font-size:19px;line-height:28.500px;min-height:74px}.gr li+li{border-top:0}.gr li:nth-child(odd){border-right:1px solid rgba(255,255,255,.18)}.gr li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.18)}
 
-.ug{padding:12px 0}.ug h2{font-size:32px;line-height:41.600px}.ug-t{gap:40px}.ug-i{width:66.500px;height:120px}.ug-v{padding-bottom:10px}
+.ug{padding:12px 0}.ug h2{font-size:32px;line-height:41.600px}.ug-t{gap:16px;padding-right:16px}.ug-i{width:180px;height:240px}.ug-v{margin-top:30px}.ug-v{padding-bottom:10px}
 .fq{padding:36px 0 66px}.fq h2{font-size:32px;line-height:41.600px;padding:0}.fq-l{max-width:500px;margin:20px auto 0}.fq summary{min-height:46px}
 
 .ft{padding:36px 0}.ft-in{max-width:1150px;margin:0 auto}
