@@ -106,7 +106,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     <div class="gfs">
       <div class="gf" data-g="2"><span class="gt">FREE <s>$9.90</s></span>{im('ed-pic gi', 'f-gift1')}<span class="gn">Principles of Skin Health E-Guide</span><span class="gl">Locked</span></div>
       <div class="gf" data-g="3"><span class="gt">FREE <s>$24.99</s></span>{im('ed-pic gi', 'f-gift2')}<span class="gn">Secret Gift</span><span class="gl">Locked</span></div>
-      <div class="gf" data-g="3"><span class="gt">FREE <s>$39.99</s></span>{LOCK}{im('ed-pic gi', 'f-gift1')}<span class="gn">XL MicroNeedle Smooth Patches</span><span class="gl">Locked</span></div>
+      <div class="gf" data-g="3"><span class="gt">FREE <s>$29.95</s></span>{LOCK}{im('ed-pic gi', 'f-gift1')}<span class="gn">XL MicroNeedle Smooth Patches</span><span class="gl">Locked</span></div>
     </div>
     <a class="atc" href="#" id="atc"><strong>ADD TO CART</strong></a>
     <div class="stk"><span class="dot"></span><span>In stock, ready to ship</span>{BOX}<p>FREE Shipping</p></div>
