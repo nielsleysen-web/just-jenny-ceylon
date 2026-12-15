@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T09:03:07.200Z",
+ "saved": "2026-12-15T09:16:21.629Z",
  "texts": [
   {
    "section": "",
@@ -409,6 +409,18 @@
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(1)>div>p:nth-of-type(5)",
    "original": "",
    "new": "Store cool and dry (15-25°C). Keep out of direct sunlight and away from eyes. External use only. Keep out of reach of children."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(3)>p",
+   "original": "Customer review goes here. A real review of five lines from a verified buyer, in her own words: what she tried before, why she was sceptical, what she noticed after a few weeks with the patches, where on the body she used them and what someone close to her said about it.",
+   "new": "Want to be honest because I was skeptical. I wish the box contained more patches, because 9 wasn't enough for me, and they could've been a bit bigger. But I bought 3 packs and got the XL patches for free. The ones on my chest that always made me reach for a higher neckline are barely there now. My husband noticed before I told him anything."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(3)>div>strong",
+   "original": "Customer name, 00. State, USA.",
+   "new": "Grace S., 55. Colorado, USA."
   }
  ],
  "images": []
