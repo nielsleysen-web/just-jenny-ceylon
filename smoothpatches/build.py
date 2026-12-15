@@ -84,11 +84,11 @@ w(f'''<!doctype html>
 
 <main class="pdp"><div class="wrap pdp-g">
   <div class="gal">
-    <div class="gal-m"><div id="galMain" style="background-image:url({A}hero-1.webp)"></div>
+    <div class="gal-m"><div id="galMain" style="background-image:url({A}f-g1.webp)"></div>
       <button class="ga l" aria-label="Previous">{AL}</button><button class="ga r" aria-label="Next">{AR}</button></div>
     <div class="th"><button class="ta l" aria-label="Previous">{AL}</button><div class="th-v"><ul class="th-t">''')
-for i in range(1, 6):
-    w(f'<li class="ed-img{" on" if i == 1 else ""}" style="background-image:url({A}hero-{i}.webp)"></li>')
+for i in range(1, 8):
+    w(f'<li class="ed-img{" on" if i == 1 else ""}" style="background-image:url({A}f-g{i}.webp)"></li>')
 w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
     <button class="lbl" type="button">View Ingredients Label</button>
   </div>
