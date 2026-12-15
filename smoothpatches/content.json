@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T09:48:03.118Z",
+ "saved": "2026-12-15T09:51:05.533Z",
  "texts": [
   {
    "section": "",
@@ -439,6 +439,12 @@
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(3)>label:nth-of-type(3)>span:nth-of-type(1)",
    "original": "Buy 3 + Free XL Patches",
    "new": "Buy 3 + 3 Free Gifts 🎁"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(5)>div:nth-of-type(3)>span:nth-of-type(2)",
+   "original": "XL MicroNeedle Smooth Patches",
+   "new": "XL MicroNeedle Skin Patches"
   }
  ],
  "images": [
