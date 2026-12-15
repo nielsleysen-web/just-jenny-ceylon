@@ -1,28 +1,36 @@
-/* Smooth Patches page behaviour: countdown, gallery, bundles, video row */
+/* Smooth Patches page behaviour: gallery, bundles, countdown, sliders, sticky bar */
 (function(){
   const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
-  // countdown to local midnight
-  function tick(){const n=new Date(),e=new Date(n);e.setHours(24,0,0,0);let d=Math.max(0,Math.floor((e-n)/1000));
-    const h=String(Math.floor(d/3600)).padStart(2,'0'),m=String(Math.floor(d%3600/60)).padStart(2,'0'),s=String(d%60).padStart(2,'0');
-    $$('[data-cd]').forEach(c=>{$('[data-h]',c).textContent=h;$('[data-m]',c).textContent=m;$('[data-s]',c).textContent=s});
-    $$('[data-cdt]').forEach(c=>c.textContent=h+':'+m+':'+s)}
-  tick();setInterval(tick,1000);
-  // delivery window: +5 to +7 days
-  const f=d=>d.toLocaleDateString('en-US',{month:'short',day:'numeric'}),a=new Date(),b=new Date();a.setDate(a.getDate()+5);b.setDate(b.getDate()+7);
-  $$('[data-dlv]').forEach(e=>e.textContent=f(a)+' - '+f(b));
   // gallery
-  const th=$$('.gal-track button'),main=$('#galMain'),track=$('.gal-track');let cur=0,off=0;
+  const th=$$('.gal-tr button'),main=$('#galMain'),tr=$('.gal-tr');let cur=0,off=0;
   function show(i){cur=(i+th.length)%th.length;th.forEach((t,k)=>t.classList.toggle('on',k===cur));main.src=$('img',th[cur]).src;
-    const desk=matchMedia('(min-width:1025px)').matches,step=desk?106.4:55,vis=desk?3:4;
-    if(cur<off)off=cur;if(cur>off+vis)off=cur-vis;track.style.transform=desk?'translateY('+(-off*step)+'px)':'translateX('+(-off*step)+'px)'}
-  th.forEach((t,i)=>t.onclick=()=>show(i));$('.gal-ar.up').onclick=()=>show(cur-1);$('.gal-ar.dn').onclick=()=>show(cur+1);
+    const step=th[0].offsetWidth+parseFloat(getComputedStyle(tr).gap),vis=Math.max(1,Math.floor(tr.parentNode.offsetWidth/step)-1);
+    if(cur<off)off=cur;if(cur>off+vis)off=cur-vis;tr.style.transform='translateX('+(-off*step)+'px)'}
+  th.forEach((t,i)=>t.onclick=()=>show(i));$('.gal-a.l').onclick=()=>show(cur-1);$('.gal-a.r').onclick=()=>show(cur+1);
   // bundles (placeholder prices)
-  const B={1:{qty:'×1',sub:'Buy 1 · 4 patches',now:30,was:60,img:'b1'},2:{qty:'×3',sub:'Buy 2 + Get 1 FREE · 12 patches',now:60,was:120,img:'b2'},3:{qty:'×6',sub:'Buy 3 + Get 3 FREE · 24 patches',now:90,was:180,img:'b3'}},GIFTS=41;
-  function pick(v){const d=B[v];$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));
-    $('#boxQty').textContent=d.qty;$('#boxSub').textContent=d.sub;$('#boxNow').textContent='$'+d.now;$('#boxWas').textContent='$'+d.was;$('#boxImg').src='/smoothpatches/assets/'+d.img+'.webp';
-    $('#totNow').textContent='$'+d.now;$('#totWas').textContent='$'+(d.was+GIFTS);$('#totSave').textContent='You save $'+(d.was+GIFTS-d.now);
-    $('#atcNow').textContent='$'+d.now;$('#atcWas').textContent='$'+d.was}
+  const B={1:{now:39,was:59},2:{now:49,was:118}};
+  function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));const d=B[v];
+    ['atc','st'].forEach(p=>{$('#'+p+'Now').textContent='$'+d.now;$('#'+p+'Was').textContent='$'+d.was})}
   $$('.bd input').forEach(i=>i.onchange=()=>pick(i.value));
-  // video row arrows
-  const vt=$('.vids-t');$('.vn.l').onclick=()=>vt.scrollBy({left:-238,behavior:'smooth'});$('.vn.r').onclick=()=>vt.scrollBy({left:238,behavior:'smooth'});
+  // countdown: to the end of the week
+  const end=new Date();end.setDate(end.getDate()+((7-end.getDay())%7||7));end.setHours(23,59,59,0);
+  function tick(){let d=Math.max(0,Math.floor((end-new Date())/1000));const p=n=>String(n).padStart(2,'0');
+    $$('[data-cd]').forEach(e=>e.textContent=Math.floor(d/86400)+'d '+p(Math.floor(d%86400/3600))+':'+p(Math.floor(d%3600/60))+':'+p(d%60))}
+  tick();setInterval(tick,1000);
+  // horizontal sliders
+  function slider(track,prev,next,step,prog){if(!track)return;const go=d=>track.scrollBy({left:d*step(),behavior:'smooth'});
+    if(prev)prev.onclick=()=>go(-1);if(next)next.onclick=()=>go(1);
+    if(prog)track.addEventListener('scroll',()=>{const m=track.scrollWidth-track.clientWidth;prog(m?track.scrollLeft/m:0)},{passive:true})}
+  const w=sel=>()=>{const e=$(sel);return e.offsetWidth+parseFloat(getComputedStyle(e.parentNode).gap||0)};
+  slider($('.ba-t'),$('.ba-n .p'),$('.ba-n .n'),w('.ba figure'),f=>{$('.prog i').style.left=(f*88)+'%';$('.ba-n .p').style.opacity=f>0.02?1:.4});
+  slider($('.rev-t'),$('.rev-a.l'),$('.rev-a.r'),w('.rev article'));
+  slider($('.ing-t'),$('.ing-n .p'),$('.ing-n .n'),w('.ing article'),f=>{const d=$$('.ing-n i');d.forEach((x,k)=>x.classList.toggle('on',k===Math.round(f*(d.length-1))))});
+  // timeline nodes fill as you scroll past them
+  const rows=$$('.tl-r');function tl(){const m=innerHeight*.55;rows.forEach(r=>r.classList.toggle('done',r.getBoundingClientRect().top<m))}
+  // sticky bar after the buy button leaves the screen; side tab can be closed
+  const atc=$('.atc'),st=$('.stick');function sb(){st.classList.toggle('on',atc.getBoundingClientRect().bottom<0)}
+  addEventListener('scroll',()=>{tl();sb()},{passive:true});tl();sb();
+  if(innerWidth<990)$$('.ft-c').forEach(d=>d.removeAttribute('open'));
+  $('.side b').onclick=e=>{e.stopPropagation();$('.side').remove()};
+  $$('a[href="#top"]').forEach(a=>a.onclick=e=>{e.preventDefault();scrollTo({top:0,behavior:'smooth'})});
 })();
