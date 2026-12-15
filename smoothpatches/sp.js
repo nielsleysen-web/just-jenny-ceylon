@@ -17,6 +17,11 @@
   // bundles unlock gifts (gift 1 and 2 from the second bundle, gift 3 with the third)
   function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));$$('.gf').forEach((g,k)=>g.classList.toggle('lk',!ED&&v<[2,2,3][k]))}
   $$('.bd input').forEach(i=>i.onchange=()=>pick(+i.value));pick(2);
+  // ingredients label
+  const md=$('#lblModal'),close=()=>{md.hidden=true;document.documentElement.style.overflow=''};
+  $('.lbl').addEventListener('click',()=>{md.hidden=false;document.documentElement.style.overflow='hidden'});
+  $('.md-x').onclick=close;md.addEventListener('click',e=>{if(e.target===md)close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  $('.md-a').onclick=e=>{e.preventDefault();close();$('#atc').scrollIntoView({behavior:'smooth',block:'center'})};
   // sliders
   function slider(track,item,prev,next,dots){if(!track)return;const step=()=>{const e=$(item,track);return e.offsetWidth+parseFloat(getComputedStyle(track).gap||0)};
     prev.onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});next.onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});

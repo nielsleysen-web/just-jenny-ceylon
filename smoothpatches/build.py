@@ -75,7 +75,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=11">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=12">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -170,7 +170,18 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <div class="ft-p"><a href="#">Privacy policy</a><a href="#">Refund policy</a><a href="#">Terms of service</a><a href="#">Shipping policy</a><a href="#">Contact information</a><a href="#">Legal notice</a><a href="#">Cancellation policy</a></div>
   <div class="pays">{PAY}</div>
 </div></footer>
-<script src="/smoothpatches/sp.js?v=8"></script>
+<div class="md" id="lblModal" hidden><div class="md-c" role="dialog" aria-modal="true" aria-label="Ingredients label">
+  <button class="md-x" type="button" aria-label="Close"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.600" fill="none" stroke-linecap="round"/></svg></button>
+  <div class="md-b">
+    <div class="md-s"><h3>ACTIVE INGREDIENTS:</h3><p class="up">Salicylic Acid, Centella Asiatica, Tea Tree Extract, Hyaluronic Acid, Hydrocolloid</p></div>
+    <div class="md-s"><h3>DIRECTIONS:</h3><p>Clean and dry your body skin, apply gently to the body and make sure it sticks on well. Apply before going to bed.</p></div>
+    <div class="md-s"><h3>WARNINGS:</h3><p>Please keep out of reach of children. Do not swallow. Please clean your hands before use to ensure the best results from the product. Discontinue use if signs of irritation or rash occur. Store in a cool and dry place.</p></div>
+  </div>
+  <div class="md-f"><span>SHELF LIFE: 3 Years</span></div>
+  <a class="md-a" href="#atc"><strong>Try It Risk-Free</strong></a>
+  <div class="md-k"><span>{TICK}90-Day Guarantee</span><span>{TICK}Free Shipping</span></div>
+</div></div>
+<script src="/smoothpatches/sp.js?v=12"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
 src = '\n'.join(h)
