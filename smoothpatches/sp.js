@@ -28,10 +28,12 @@
     track.addEventListener('scroll',()=>{const i=Math.round(track.scrollLeft/step())%dots.length;dots.forEach((d,k)=>d.classList.toggle('on',k===i))},{passive:true})}
   slider($('.rv-t'),'.rc',$('.rv-n .p'),$('.rv-n .n'),$$('.rv-n i'));
   slider($('.ig-t'),'article',$('.ig-n .p'),$('.ig-n .n'),$$('.ig-n i'));
-  // live page only: repeat the reviews and the photo strip once the saved content is in
+  // live page only: endless review row (a copy of the set before and after, position jumps back unnoticed) and repeated photo strip
   function clones(){const rt=$('.rv-t'),rs=$$('.rc',rt),ut=$('.ug-t'),us=$$('.ug-i',ut);
     const cp=e=>{const c=e.cloneNode(true);c.classList.add('sp-clone');c.removeAttribute('data-jj-key');return c};
-    for(let k=0;k<2;k++)rs.forEach(e=>rt.appendChild(cp(e)));rt.scrollLeft=(rs[0].offsetWidth+16)*rs.length;
+    rs.forEach(e=>rt.insertBefore(cp(e),rs[0]));rs.forEach(e=>rt.appendChild(cp(e)));
+    const setW=()=>(rs[0].offsetWidth+16)*rs.length;rt.style.scrollBehavior='auto';rt.scrollLeft=setW();
+    let t;rt.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const w=setW(),x=rt.scrollLeft;if(x<w*.5||x>w*1.5){const sn=rt.style.scrollSnapType;rt.style.scrollSnapType='none';rt.scrollLeft=x<w*.5?x+w:x-w;rt.style.scrollSnapType=sn}},120)},{passive:true});
     for(let k=0;k<11;k++)us.forEach(e=>ut.appendChild(cp(e)))}
-  if(!ED)window.addEventListener('load',()=>{const go=()=>setTimeout(clones,1000);if(window.JJ_CONTENT&&JJ_CONTENT.ready)JJ_CONTENT.ready.then(go);else go()})
+  if(!ED)window.addEventListener('load',()=>{const go=()=>setTimeout(clones,1000);if(window.JJ_CONTENT&&JJ_CONTENT.ready)JJ_CONTENT.ready.then(go);else go()});
 })();

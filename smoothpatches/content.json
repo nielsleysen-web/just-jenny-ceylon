@@ -12,21 +12,15 @@
    "section": "",
    "path": "main>div>div:nth-of-type(2)>p",
    "original": "MicroNeedle SK Treatment that breaks down seborrheic Keratosis",
-   "new": "MicroNeedle SK Treatment that breaks down seborrheic Keratosis",
-   "html": "MicroNeedle SK Treatment that breaks down<b> seborrheic Keratosis</b>"
+   "new": "MicroNeedle SK Treatment that breaks down\u00a0seborrheic Keratosis",
+   "html": "MicroNeedle SK Treatment that breaks down<b>\u00a0seborrheic Keratosis</b>"
   },
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>span",
    "original": "Key ingredient goes here with one short proof line about why this formula suits stubborn rough spots.",
-   "new": "Centella Asiatica is the #1 dermatologist-recommended compound for for stubborn skin growths.",
-   "html": "<b>Centella Asiatica is the #1 dermatologist-recommended compound for for stubborn skin growths.</b><br>"
-  },
-  {
-   "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(10)>details:nth-of-type(4)>summary>strong",
-   "original": "Shipping & Guarantee",
-   "new": "Proven Results"
+   "new": "Centella Asiatica\u00a0is the #1 dermatologist-recommended compound for for stubborn skin growths.",
+   "html": "<b>Centella Asiatica\u00a0is the #1 dermatologist-recommended compound for for stubborn skin growths.</b><br>"
   }
  ],
  "images": []

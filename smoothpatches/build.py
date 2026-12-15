@@ -48,6 +48,7 @@ PH_REV = ['Customer review goes here. A real review from a verified buyer, in he
           'A second paragraph of the same review goes here. It tells where on the body she used them, how the spots looked week by week, and what surprised her the most about using the patches at home.',
           'A short closing line of the review goes here, about a small everyday moment.']
 reviews = [('Name S., 00', 'NS', 'f-r1', PH_REV), ('Name S., 00', 'NS', 'f-r2', [PH_REV[0] + ' ' + PH_REV[2]]), ('Name S., 00', 'NS', 'f-r3', [PH_REV[0] + ' ' + PH_REV[1]])]
+reviews += [(n, i, f'f-r{k + 4}', p) for k, (n, i, _, p) in enumerate(reviews)]
 ingr = [('Ingredient One', 'What it does, in one line', 'Three or four lines about this ingredient go here: what the rough spot is made of, and what this ingredient <b>does to that top layer</b>, in plain words for the customer.'),
         ('Ingredient Two', 'What it does, in one line', 'Three or four lines about this ingredient go here: what sits underneath the part you can see, and how this ingredient <b>reaches that deeper layer through the microdarts</b> in the patch.'),
         ('Ingredient Three', 'What it does, in one line, a little longer over two', 'Three or four lines about this ingredient go here: why a cream wipes off within minutes, and how the patch keeps <b>the formula on every spot for hours</b> instead of seconds.')]
@@ -75,7 +76,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=13">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=14">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -181,7 +182,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <a class="md-a" href="#atc"><strong>Try It Risk-Free</strong></a>
   <div class="md-k"><span>{TICK}90-Day Guarantee</span><span>{TICK}Free Shipping</span></div>
 </div></div>
-<script src="/smoothpatches/sp.js?v=12"></script>
+<script src="/smoothpatches/sp.js?v=14"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
 src = '\n'.join(h)
