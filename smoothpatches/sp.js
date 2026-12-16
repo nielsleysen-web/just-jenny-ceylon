@@ -24,6 +24,10 @@
   $('.md-a').onclick=e=>{e.preventDefault();close();$('#atc').scrollIntoView({behavior:'smooth',block:'center'})};
   setTimeout(()=>pick(+($('.bd.on')||{dataset:{b:2}}).dataset.b),1200);$$('.bp').forEach(e=>e.addEventListener('input',()=>pick(+$('.bd.on').dataset.b)));
   document.addEventListener('click',e=>{const m=e.target.closest('.rc-m');if(!m)return;const t=m.previousElementSibling,op=t.classList.toggle('open');m.textContent=op?'Read less':'Read more'});
+  // sticky add to cart: visible once the main button has scrolled out of view, same link as the main button
+  const sk=$('#stk'),atcB=$('#atc');
+  if(sk&&!ED){const upd=()=>{const r=atcB.getBoundingClientRect(),f=$('.ft').getBoundingClientRect();const on=r.bottom<0&&f.top>innerHeight;sk.classList.toggle('on',on);sk.setAttribute('aria-hidden',on?'false':'true')};
+    addEventListener('scroll',upd,{passive:true});upd();$('.sk-b').addEventListener('click',e=>{e.preventDefault();atcB.click()})}
   // sliders
   function slider(track,item,prev,next,dots){if(!track)return;const step=()=>{const e=$(item,track);return e.offsetWidth+parseFloat(getComputedStyle(track).gap||0)};
     prev.onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});next.onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});

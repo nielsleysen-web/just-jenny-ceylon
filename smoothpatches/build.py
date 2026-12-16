@@ -76,7 +76,7 @@ w(f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/smoothpatches/sp.css?v=29">
+<link rel="stylesheet" href="/smoothpatches/sp.css?v=31">
 </head>
 <body>
 <div class="ann"><div class="ann-t"><strong>HOLIDAY SALE</strong><p>Lowest Price Of The Year — Up To 50% Off</p></div>
@@ -167,6 +167,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <div class="ft-p"><a href="https://www.getjustjenny.com/pages/terms-of-service">Terms of service</a><a href="https://www.getjustjenny.com/pages/refund-policy">Refund policy</a><a href="https://www.getjustjenny.com/pages/privacy-policy">Privacy policy</a><a href="https://www.getjustjenny.com/pages/contact">Contact information</a></div>
   <div class="pays">{PAY}</div>
 </div></footer>
+<div class="sk" id="stk" aria-hidden="true"><div class="sk-in"><div class="sk-p"><img src="{A}offer-1.webp" alt=""><span>{NAME.replace('Smooth', 'Skin')}</span></div><a class="sk-b" href="#atc">Add To Cart</a></div></div>
 <div class="md" id="lblModal" hidden><div class="md-c" role="dialog" aria-modal="true" aria-label="Ingredients label">
   <button class="md-x" type="button" aria-label="Close"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.600" fill="none" stroke-linecap="round"/></svg></button>
   <div class="md-b">
@@ -178,7 +179,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <a class="md-a" href="#atc"><strong>Try It Risk-Free</strong></a>
   <div class="md-k"><span>{CHK}90-Day Guarantee</span><span>{CHK}Free Shipping</span></div>
 </div></div>
-<script src="/smoothpatches/sp.js?v=30"></script>
+<script src="/smoothpatches/sp.js?v=31"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
 src = '\n'.join(h)
