@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-16T06:40:34.327Z",
+ "saved": "2026-12-16T10:06:46.487Z",
  "texts": [
   {
    "section": "",
@@ -13,6 +13,19 @@
    "path": "main>div>div:nth-of-type(2)>p:nth-of-type(1)",
    "original": "🇰🇷 Based on Korean beauty innovation",
    "new": "🇰🇷 Korea's #1 Awarded Strip Supplement"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(1)>div>span",
+   "original": "Lisa  and 000K+ Others Love Just Jenny",
+   "new": "Grace  and 430K+ Others Love Just Jenny",
+   "html": "<b>Grace</b>  and 430K+ Others Love Just Jenny"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(1)>p>span:nth-of-type(2)",
+   "original": "0.0/5 (00,000 reviews)",
+   "new": "4.8/5 (9,149 reviews)"
   }
  ],
  "images": []
