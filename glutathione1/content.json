@@ -1,5 +1,13 @@
 {
- "saved": "",
- "texts": [],
+ "saved": "2026-12-16T06:34:46.887Z",
+ "texts": [
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>h1",
+   "original": "Just Jenny Glutathione Strips - Liposomal Liver & Antioxidant Support",
+   "new": "Age-Defense Glutathione Strips",
+   "html": "<b>Age-Defense</b> Glutathione<b> Strips</b><br>"
+  }
+ ],
  "images": []
 }
