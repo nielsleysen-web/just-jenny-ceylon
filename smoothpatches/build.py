@@ -72,6 +72,7 @@ w(f'''<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="pageid" content="smoothpatches">
+<script>!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');window.JJ_PID='10779037794570';document.addEventListener('DOMContentLoaded',function(){{if(window.JJ_EDITOR)return;window.JJ_PX=true;fbq('init','2040844393290901');fbq('track','PageView');fbq('track','ViewContent',{{content_ids:[JJ_PID],content_type:'product',currency:'USD'}})}});</script>
 <title>{NAME} | {BRAND}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -179,7 +180,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <a class="md-a" href="#atc"><strong>Try It Risk-Free</strong></a>
   <div class="md-k"><span>{CHK}90-Day Guarantee</span><span>{CHK}Free Shipping</span></div>
 </div></div>
-<script src="/smoothpatches/sp.js?v=31"></script>
+<script src="/smoothpatches/sp.js?v=33"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
 src = '\n'.join(h)
