@@ -27,12 +27,12 @@ h2{font:700 30px/1.15 var(--h);letter-spacing:-.4px;color:var(--ink)}
 .kb{background:#F5F5F5;border-radius:12px;text-align:center;font:400 17px/1.3 var(--f);padding:14px 12px;margin-bottom:16px}
 /* social proof under the badge */
 .sp{margin-bottom:14px;font-family:var(--f)}
-.sp-l{display:flex;align-items:center;gap:8px;font-size:14px}.sp-l>span:last-child{min-width:0}.sp-l b{font-weight:600}.sp-l>span:last-child{display:block;line-height:1.3}.sp-l .vf{display:inline-block;vertical-align:-4px;margin:0 2px}
-.sp-a{display:flex}.spa{width:30px;height:30px;border-radius:50%;border:2px solid #fff;margin-left:-10px}.spa:first-child{margin-left:0}
-.vf{width:19px;height:19px}
+.sp-l{display:flex;align-items:center;gap:8px;font-size:13px}.sp-l>span:last-child{min-width:0}.sp-l b{font-weight:600}.sp-l>span:last-child{display:block;line-height:1.3}.sp-l .vf{display:inline-block;vertical-align:-4px;margin:0 2px}
+.sp-a{display:flex}.spa{width:26px;height:26px;border-radius:50%;border:2px solid #fff;margin-left:-10px}.spa:first-child{margin-left:0}
+.vf{width:16px;height:16px}
 .sp-r{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:17px}
 .stars.big{color:#C98B86}.stars.big svg{width:22px;height:22px}
-@media(min-width:750px){.sp-l{font-size:16px}.spa{width:34px;height:34px}}
+@media(min-width:750px){.sp-l{font-size:14px}.spa{width:28px;height:28px}}
 h1{font:700 27px/1.3 var(--h);letter-spacing:-.4px}
 .sub{margin-top:12px;font-size:15px;text-decoration:underline;text-underline-offset:3px;line-height:1.7}
 .bl{list-style:none;margin-top:18px;display:grid;gap:14px}
