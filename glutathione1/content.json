@@ -1,12 +1,12 @@
 {
- "saved": "2026-12-16T23:52:51.686Z",
+ "saved": "2026-12-16T23:59:33.242Z",
  "texts": [
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>h1",
-   "original": "Just Jenny Glutathione Strips - Liposomal Liver & Antioxidant Support",
-   "new": "Age-Defense Glutathione Strips",
-   "html": "<b>Age-Defense</b> Glutathione<b> Strips</b><br>"
+   "original": "Age-Defense Glutathione Strips",
+   "new": "Age-Defense Glutathione Strips",
+   "html": "<b>Age-Defense</b> Glutathione<b> Strips</b>"
   },
   {
    "section": "",
@@ -39,6 +39,20 @@
    "original": "Made for daily use. One thin strip a day, no capsules, no water, no complicated routine.",
    "new": "Formulated & manufactured in the USA FDA-registered, GMP-certified facility, to the highest standards of quality, purity, and safety.",
    "html": "<b>Formulated &amp; manufactured in the USA </b>FDA-registered, GMP-certified facility, to the highest standards of quality, purity, and safety."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>p",
+   "original": "After 30 your DHT levels start working against you. Pumpkin Seed Oil Advanced Complex delivers the two clinically studied ingredients that naturally bring DHT back into balance, the root cause of thinning and shedding.",
+   "new": "After 45 your face skin produces less collagen. The Age-Defense Glutathione Strips delivers the two clinically studied ingredients that naturally prevents glucose from re-attaching to your collagen fibers, the root cause of the jowls and saggy skin.",
+   "html": "<b>After 45 your face skin produces less collagen. </b>The Age-Defense Glutathione Strips delivers the two clinically studied ingredients that naturally prevents glucose from re-attaching to your collagen fibers, the root cause of the jowls and saggy skin."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>p",
+   "original": "Most liver products stop at milk thistle. Ours pairs it with liposomal glutathione and L-cysteine, the building block your body needs to make its own.†",
+   "new": "Most skincare products don't even reach the deeper skin layer. Ours strips are absorbed through the oral mucosa.\nso the ingredients travel directly to the collagen fibers in your face.",
+   "html": "<b>Most skincare products don't even reach the deeper skin layer.</b> Ours strips are absorbed through the oral mucosa.<br>so the ingredients travel directly to the collagen fibers in your face."
   }
  ],
  "images": []
