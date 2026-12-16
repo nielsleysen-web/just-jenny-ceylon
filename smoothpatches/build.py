@@ -180,7 +180,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
   <a class="md-a" href="#atc"><strong>Try It Risk-Free</strong></a>
   <div class="md-k"><span>{CHK}90-Day Guarantee</span><span>{CHK}Free Shipping</span></div>
 </div></div>
-<script src="/smoothpatches/sp.js?v=33"></script>
+<script src="/smoothpatches/sp.js?v=34"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>''')
 src = '\n'.join(h)

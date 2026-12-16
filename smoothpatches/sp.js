@@ -28,10 +28,6 @@
   const sk=$('#stk'),atcB=$('#atc');
   if(sk&&!ED){const upd=()=>{const r=atcB.getBoundingClientRect(),f=$('.ft').getBoundingClientRect();const on=r.bottom<0&&f.top>innerHeight;sk.classList.toggle('on',on);sk.setAttribute('aria-hidden',on?'false':'true')};
     addEventListener('scroll',upd,{passive:true});upd();$('.sk-b').addEventListener('click',e=>{e.preventDefault();atcB.click()})}
-  // Meta pixel: InitiateCheckout on Add To Cart (main button and sticky bar), then go to the checkout
-  $('#atc').addEventListener('click',e=>{if(ED||!window.JJ_PX||!window.fbq)return;e.preventDefault();const on=$('.bd.on'),v=on?+on.dataset.b:2,val=parseFloat(($('.bp b',on)||{textContent:'0'}).textContent.replace(/[^0-9.]/g,''))||0;
-    try{fbq('track','InitiateCheckout',{content_ids:[window.JJ_PID],content_type:'product',num_items:v,value:val,currency:'USD'})}catch(x){}
-    const go=$('#atc').href;setTimeout(()=>{location.href=$('#atc').href||go},250)});
   // sliders
   function slider(track,item,prev,next,dots){if(!track)return;const step=()=>{const e=$(item,track);return e.offsetWidth+parseFloat(getComputedStyle(track).gap||0)};
     prev.onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});next.onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});
