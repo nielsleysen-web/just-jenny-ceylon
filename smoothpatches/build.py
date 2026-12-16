@@ -154,7 +154,7 @@ w(f'''</ul></div><button class="ta r" aria-label="Next">{AR}</button></div>
 </div></section>
 
 <section class="ug"><h2>00,000+ Women Love {BRAND}!</h2>
-  <div class="ug-v"><div class="ug-t">''' + ''.join(im('ug-i', f'f-u{k + 1}') for k in range(8)) + f'''</div></div></section>
+  <div class="ug-v"><div class="ug-t">''' + ''.join(im('ug-i', f'f-u{k + 1}') for k in range(6)) + f'''</div></div></section>
 
 <section class="fq"><h2>Frequently Asked Questions</h2>
   <div class="fq-l">''' + ''.join(f'<details open><summary><strong>{q}</strong>{CHEV}</summary><div class="acc-c"><p>The answer goes here.</p></div></details>' for q in faq) + f'''</div></section>
