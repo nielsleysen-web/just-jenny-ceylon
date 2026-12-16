@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 6
+V = 7
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -42,6 +42,8 @@ ingr = [('Liposomal Glutathione — The Master Antioxidant', "Your liver and you
         ('L-Cysteine — The Building Block', 'Your body makes its own glutathione, but it needs the right building blocks to do it. L-cysteine is the one that usually runs out first. Adding it helps your body keep producing glutathione on its own, instead of only relying on what you take in.†'),
         ('The Oral Strip — No Pills, No Water', 'Everything sits in one thin strip that melts on your tongue in moments. No big capsules to swallow and nothing to mix, so it is easy to keep up every day. And daily use is what counts.')]
 side = ["Supports your liver's natural detox†", "Delivers your body's master antioxidant†", 'Helps replenish your own glutathione with L-cysteine†', 'Melts on the tongue, no pills to swallow']
+VCK = '<svg class="vck" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.500" fill="currentColor"/><path d="M4.800 8.200l2.100 2.100 4.300-4.500" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+RVQ = ['Customer review goes here.', 'A longer customer review goes here. What she noticed after a few weeks with the strips, in her own words.', 'Short review.', 'Customer review goes here. What she tried before, and why she keeps ordering.']
 reviews = [('Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.', 'Name S.')] * 4
 
 h = []
@@ -72,7 +74,7 @@ w(f'''<!doctype html>
   <div class="inf">
     <p class="kb">🇰🇷 Based on Korean beauty innovation</p>
     <div class="sp"><div class="sp-l"><div class="sp-a">''' + ''.join(im("spa", f"av-{k}") for k in range(1, 4)) + f'''</div><span><b>Lisa</b> <svg class="vf" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.200 1.600 2.700-.1.9 2.600 2.200 1.600-.8 2.600.8 2.600-2.200 1.600-.9 2.600-2.700-.1L10 19l-2.200-1.600-2.700.1-.9-2.600-2.200-1.600.8-2.600-.8-2.600 2.200-1.600.9-2.600 2.700.1z" fill="#3B82F6"/><path d="M6.500 10.200l2.300 2.300 4.700-4.900" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></svg> and 000K+ Others Love Just Jenny</span></div>
-      <p class="sp-r">{stars("big")}<span>0.0/5 (00,000 reviews)</span></p></div>
+      <button type="button" class="sp-r" id="rvOpen" aria-haspopup="dialog">{stars("big")}<span>0.0/5 (00,000 reviews)</span></button></div>
     <h1>{BRAND} {NAME} - Liposomal Liver &amp; Antioxidant Support</h1>
     <p class="sub">Your liver isn't slowing down on its own. It's running low on the antioxidant it uses every single day.</p>
     <ul class="bl">''' + ''.join(f'<li>{CK}<p><b>{a}</b> {b}</p></li>' for a, b in bullets) + f'''</ul>
@@ -124,6 +126,11 @@ w(f'''<!doctype html>
     <div class="disc"><p>† These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
       <p>Individual results may vary. Consult your healthcare provider before starting any supplement, especially if you are pregnant, nursing, taking medication, or have a medical condition.</p></div></div>
 </div></footer>
+<div class="rm" id="rvModal" role="dialog" aria-modal="true" aria-label="Customer reviews"><div class="rm-bx">
+  <div class="rm-hd"><button type="button" class="rm-x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span class="rm-ed">Reviews popup (opens when you click the stars at the top)</span></div>
+  <div class="rm-sc"><p class="rm-t">{stars('big')}<span>0,000 Reviews</span></p>
+    <div class="rm-g">''' + ''.join(f'<article class="rm-c">{im("rm-i", f"rv-{k}")}<div class="rm-b"><p class="rm-n"><b>Name S.</b>{VCK}<span>Verified</span></p>{stars("rm-s")}<p class="rm-q">{RVQ[k % len(RVQ)]}</p><div class="rm-p"><img src="{A}g-1.webp" alt=""><span>{BRAND} {NAME}</span></div></div></article>' for k in range(1, 11)) + f'''</div></div>
+</div></div>
 <div class="sk" id="stk" aria-hidden="true"><div class="sk-in"><div class="sk-p"><img src="{A}g-1.webp" alt=""><span>{BRAND} {NAME} - Liposomal Liver &amp; Antioxidant Support</span></div><a class="sk-b" href="#atc">Add To cart</a></div></div>
 <script src="/glutathione1/gl.js?v={V}"></script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>

@@ -23,6 +23,11 @@
   function slider(track,item,p,n){if(!track)return;const step=()=>{const e=$(item,track);return e.offsetWidth+parseFloat(getComputedStyle(track).gap||0)};
     p.onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});n.onclick=()=>track.scrollBy({left:step(),behavior:'smooth'})}
   slider($('.hw-t'),'.hw-c',$('.hw .hn.l'),$('.hw .hn.r'));slider($('.rv-t'),'article',$('.rv .hn.l'),$('.rv .hn.r'));
+  // reviews popup (opens from the rating line under the headline)
+  const rm=$('#rvModal');
+  if(rm&&!ED){const open=()=>{rm.classList.add('on');document.body.classList.add('rm-lock');$('.rm-x',rm).focus()},close=()=>{rm.classList.remove('on');document.body.classList.remove('rm-lock')};
+    $('#rvOpen').addEventListener('click',open);$('.rm-x',rm).addEventListener('click',close);
+    rm.addEventListener('click',e=>{if(e.target===rm)close()});addEventListener('keydown',e=>{if(e.key==='Escape'&&rm.classList.contains('on'))close()})}
   // sticky add to cart
   const sk=$('#stk'),atc=$('#atc');
   if(sk&&!ED){const upd=()=>{const r=atc.getBoundingClientRect(),f=$('.ft').getBoundingClientRect(),on=r.bottom<0&&f.top>innerHeight;sk.classList.toggle('on',on);sk.setAttribute('aria-hidden',on?'false':'true')};
