@@ -1,7 +1,7 @@
 // sageleaf.justjenny.com → de Sage Leaf-salespagina (map /sage) op de root van dat domein.
 // Alle andere domeinen (cannella.getjustjenny.com …) blijven ongewijzigd, behalve de oude cayenne-adressen
 // op cannella.getjustjenny.com: die sturen door naar cayenne.getjustjenny.com (één funnel in het dashboard).
-export const config = { matcher: ['/', '/2', '/2/', '/SmoothPatches', '/SmoothPatches/', '/smoothpatches', '/smoothpatches/', '/SmoothPatches/editor', '/SmoothPatches/editor/', '/smoothpatches/editor', '/smoothpatches/editor/', '/editor', '/editor/', '/listicle', '/listicle/', '/listicle/editor', '/listicle/editor/', '/listicle/sales', '/listicle/sales/', '/cayenne', '/cayenne/', '/cayenne/listicle', '/cayenne/listicle/', '/general', '/general/', '/general/editor', '/general/editor/', '/broad', '/broad/', '/broad/editor', '/broad/editor/'] };
+export const config = { matcher: ['/', '/gluthathione-1', '/gluthathione-1/', '/gluthathione-1/editor', '/gluthathione-1/editor/', '/glutathione-1', '/glutathione-1/', '/glutathione-1/editor', '/glutathione-1/editor/', '/2', '/2/', '/SmoothPatches', '/SmoothPatches/', '/smoothpatches', '/smoothpatches/', '/SmoothPatches/editor', '/SmoothPatches/editor/', '/smoothpatches/editor', '/smoothpatches/editor/', '/editor', '/editor/', '/listicle', '/listicle/', '/listicle/editor', '/listicle/editor/', '/listicle/sales', '/listicle/sales/', '/cayenne', '/cayenne/', '/cayenne/listicle', '/cayenne/listicle/', '/general', '/general/', '/general/editor', '/general/editor/', '/broad', '/broad/', '/broad/editor', '/broad/editor/'] };
 
 export default function middleware(request) {
   const url = new URL(request.url);
@@ -41,6 +41,8 @@ export default function middleware(request) {
   // shop.getjustjenny.com/SmoothPatches → Smooth Patches-landingspagina (map /smoothpatches), 15 dec 2026
   if (dir === '/dailytwo' && p.toLowerCase() === '/smoothpatches/editor') { url.pathname = '/smoothpatches/editor/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   if (dir === '/dailytwo' && p.toLowerCase() === '/smoothpatches') { url.pathname = '/smoothpatches/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
+  // shop.getjustjenny.com/gluthathione-1 (ook /glutathione-1) → Glutathione Strips-landingspagina (map /glutathione1), 16 dec 2026
+  if (dir === '/dailytwo' && /^\/glu(t|th)athione-1(\/editor)?$/i.test(p)) { url.pathname = '/glutathione1/' + (/editor$/i.test(p) ? 'editor/' : ''); return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   if (dir === '/dailytwo' && p === '/2') { url.pathname = '/dailytwo/2/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   url.pathname = p === '/listicle/sales' ? dir : (p.startsWith('/listicle') || p.startsWith('/general') || p.startsWith('/broad')) ? dir + p : p.startsWith('/editor') ? dir + '/editor' : dir;
   return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } });
