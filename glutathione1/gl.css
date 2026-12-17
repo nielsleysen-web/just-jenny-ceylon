@@ -177,3 +177,5 @@ body.rm-lock{overflow:hidden}
 @media(min-width:1100px){.rm-g{columns:5}}
 /* in the editor the popup shows as a block at the bottom so it can be edited */
 .ed .rm{display:block;position:static;background:var(--bg);padding:30px 18px}.ed .rm-bx{max-height:none;margin:0 auto}.ed .rm-x{display:none}.ed .rm-ed{display:block;font-weight:600;color:var(--dk)}
+
+.pp .cur{font-style:normal}

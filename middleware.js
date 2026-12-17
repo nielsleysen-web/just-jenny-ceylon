@@ -42,7 +42,7 @@ export default function middleware(request) {
   if (dir === '/dailytwo' && p.toLowerCase() === '/smoothpatches/editor') { url.pathname = '/smoothpatches/editor/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   if (dir === '/dailytwo' && p.toLowerCase() === '/smoothpatches') { url.pathname = '/smoothpatches/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   // shop.getjustjenny.com/gluthathione-1 (ook /glutathione-1) → Glutathione Strips-landingspagina (map /glutathione1), 16 dec 2026
-  if (dir === '/dailytwo' && /^\/glu(t|th)athione-1(\/editor)?$/i.test(p)) { url.pathname = '/glutathione1/' + (/editor$/i.test(p) ? 'editor/' : ''); return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
+  if (dir === '/dailytwo' && /^\/glu(t|th)athione-1(\/editor)?$/i.test(p)) { url.pathname = '/glutathione1/' + (/editor$/i.test(p) ? 'editor/' : ''); const cc = (request.headers.get('x-vercel-ip-country') || 'US').toUpperCase(); return new Response(null, { headers: { 'x-middleware-rewrite': url.toString(), 'set-cookie': 'jj_cc=' + cc + '; Path=/; Max-Age=86400; SameSite=Lax' } }); }
   if (dir === '/dailytwo' && p === '/2') { url.pathname = '/dailytwo/2/'; return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
   url.pathname = p === '/listicle/sales' ? dir : (p.startsWith('/listicle') || p.startsWith('/general') || p.startsWith('/broad')) ? dir + p : p.startsWith('/editor') ? dir + '/editor' : dir;
   return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } });
