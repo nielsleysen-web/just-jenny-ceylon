@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:04:58.262Z",
+ "saved": "2026-12-17T01:30:04.106Z",
  "texts": [
   {
    "section": "",
@@ -156,6 +156,20 @@
    "original": "The Age-Defense Glutathione Strips works at the source, giving your follicles the clinically studied nutrients they stopped getting so your body can do what it already knows how to do.",
    "new": "The Age-Defense Glutathione Strips work at the source, preventing the glucose from re-attaching to your collagen fibers so they don't glue together and become stiff.",
    "html": "The Age-Defense Glutathione Strips work at the source, <b>preventing the glucose from re-attaching to your collagen fibers so they don't glue together and become stiff.<br></b>"
+  },
+  {
+   "section": "This is what your skin looks like when your preven",
+   "path": "section:nth-of-type(2)>div>div:nth-of-type(1)>ul>li:nth-of-type(1)>p",
+   "original": "Pumpkin Seed Oil — Nature's Most Powerful DHT Blocker Your follicles, scalp health, and hair density all depend on balanced DHT levels. Cold-pressed Pumpkin Seed Oil delivers phytosterols, zinc, vitamin E, and omega-6 fatty acids in forms your body absorbs immediately, not synthetic versions that pass right through you. This is the ingredient dermatologists have been quietly recommending for years.",
+   "new": "Glutathione — Nature's Most Powerful collagen fibers antioxidant Your collagen fibers are getting glycated because the glucose residues harden within the deeper layers of the skin, effectively \"gluing\" the collagen fibers together. The Glutathione binds to sugar residues before they can attach themselves to your collagen.\nThis is the ingredient dermatologists have been quietly recommending for years.",
+   "html": "<b>Glutathione — Nature's Most Powerful collagen fibers antioxidant </b>Your collagen fibers are getting glycated because the glucose residues harden within the deeper layers of the skin, effectively \"gluing\" the collagen fibers together. The Glutathione binds to sugar residues before they can attach themselves to your collagen.<br>This is the ingredient dermatologists have been quietly recommending for years."
+  },
+  {
+   "section": "This is what your skin looks like when your preven",
+   "path": "section:nth-of-type(2)>div>div:nth-of-type(1)>ul>li:nth-of-type(2)>p",
+   "original": "Milk Thistle — The Liver Protector A traditional herb for the liver, used for centuries. Its active compound, silymarin, has been studied for decades for its role in supporting healthy liver function and protecting liver cells from everyday stress.†",
+   "new": "Vitamine C — The Liver Protector helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\"",
+   "html": "<b>Vitamine C — The Liver Protector</b> helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\""
   }
  ],
  "images": []
