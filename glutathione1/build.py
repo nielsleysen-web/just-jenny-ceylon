@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 9
+V = 10
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -22,8 +22,7 @@ PAY = ''.join(f'<img class="pay" src="{A}pay/{f}.svg" alt="{t}" width="38" heigh
 bullets = [('Made for daily use.', 'One thin strip a day, no capsules, no water, no complicated routine.'),
            ('Supports your liver from within.', "Glutathione is the antioxidant your liver uses every day to process what you eat, drink and breathe.†"),
            ('Most liver products stop at milk thistle.', 'Ours pairs it with liposomal glutathione and L-cysteine, the building block your body needs to make its own.†'),
-           ("Tired, sluggish and dull skin aren't random.", 'Age, alcohol, stress and poor sleep all use up your glutathione. This helps you top it back up.†'),
-           ('Built to fit any morning.', 'Place one strip on your tongue and let it melt. That is the whole routine.')]
+           ("Tired, sluggish and dull skin aren't random.", 'Age, alcohol, stress and poor sleep all use up your glutathione. This helps you top it back up.†')]
 bundles = [  # (data-b, per pack, label, total, compare) in the local currency; symbol set per country in gl.js
  (1, '29.95', 'Buy 1', '29.95', '59.95'),
  (2, '16.65', 'Buy 2 Get 1 Free', '49.95', '119.95'),
@@ -84,7 +83,9 @@ w(f'''<!doctype html>
       <div class="bt-r"><span class="bt-d" data-d="11"></span><span class="pill"><em>Now Formulating</em></span></div></div>
     <div class="fs"><span>FINAL SUPERSAVINGS</span></div>
     <div class="bds">''' + ''.join(f'<label class="bd{" on" if b == 2 else ""}" data-b="{b}"><input type="radio" name="b" value="{b}"{" checked" if b == 2 else ""}><span class="pp"><i class="cur" data-p="{pp}">${pp}</i> Per Pack</span><span class="rd"></span><span class="bn">{lab}</span><b class="bp cur" data-p="{tot}">${tot}</b><s class="cur" data-p="{was}">${was}</s></label>' for b, pp, lab, tot, was in bundles) + f'''</div>
-    <a class="atc" href="#" id="atc">ADD TO CART</a>
+    <a class="atc" href="#" id="atc"><strong>ADD TO CART</strong><span class="ap"><s id="atcWas"></s><b id="atcNow"></b></span></a>
+    <div class="stk"><span class="dot"></span><span>In stock, ready to ship</span><svg class="bx" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.200v9.600L12 21l-8-4.200V7.200z M4 7.200l8 4.200 8-4.200 M12 11.400V21 M8 5.100l8 4.200" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"/></svg><p>FREE Shipping</p></div>
+    <div class="pays atc-p">{PAY}</div>
     <div class="qr"><button class="qa l" aria-label="Previous">{CL}</button>
       <div class="qr-v">''' + ''.join(f'<div class="qr-s{" on" if k == 0 else ""}">{im("av", f"av-{k + 1}")}<div><p>{t}</p><p class="qr-n"><span>{n}</span>{stars()}</p></div></div>' for k, (t, n) in enumerate(reviews[:3])) + f'''</div>
       <button class="qa r" aria-label="Next">{CR}</button></div>

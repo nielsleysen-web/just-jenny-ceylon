@@ -63,12 +63,6 @@
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>ul>li:nth-of-type(5)>p",
-   "original": "Built to fit any morning. Place one strip on your tongue and let it melt. That is the whole routine.",
-   "new": ""
-  },
-  {
-   "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(2)>p",
    "original": "We make our Glutathione Strips in small batches to keep every strip fresh.\nNext batch ships:",
    "new": "We handcraft our Glutathione Strips in small batches to ensure maximum potency\nNext batch ships:"

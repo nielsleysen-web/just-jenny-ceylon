@@ -17,10 +17,11 @@
   const cc=((new URLSearchParams(location.search).get('cc'))||(document.cookie.match(/(?:^|; )jj_cc=([A-Z]{2})/)||[])[1]||'US').toUpperCase();
   const sym=CUR[cc]||'$';window.JJ_CC=CUR[cc]?(cc==='UK'?'GB':cc):'US';
   const money=()=>$$('.cur[data-p]').forEach(e=>{e.textContent=sym+e.dataset.p});
-  money();if(window.JJ_CONTENT&&JJ_CONTENT.ready)JJ_CONTENT.ready.then(()=>setTimeout(money,50));
+  money();if(window.JJ_CONTENT&&JJ_CONTENT.ready)JJ_CONTENT.ready.then(()=>setTimeout(()=>{money();const o=$('.bd.on');if(o)pick(+o.dataset.b)},50));
   // bundles (checkout link is set here once the glutathione checkout exists)
   const CHECKOUT=window.GL_CHECKOUT||'';
   function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));
+    const sel=$('.bd[data-b="'+v+'"]');if(sel){$('#atcNow').textContent=$('.bp',sel).textContent;$('#atcWas').textContent=$('s',sel).textContent}
     if(!ED&&CHECKOUT){const cu=new URL(CHECKOUT);cu.searchParams.set('b',{1:1,2:3,3:5}[v]);new URLSearchParams(location.search).forEach((x,k)=>{if(k!=='b')cu.searchParams.set(k,x)});$('#atc').href=cu.toString()}}
   $$('.bd input').forEach(i=>i.onchange=()=>pick(+i.value));pick(2);
   if(!CHECKOUT)$('#atc').addEventListener('click',e=>e.preventDefault());
