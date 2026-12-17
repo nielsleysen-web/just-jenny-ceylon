@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:30:04.106Z",
+ "saved": "2026-12-17T01:31:32.313Z",
  "texts": [
   {
    "section": "",
@@ -142,7 +142,7 @@
    "section": "This is what your skin looks like when your preven",
    "path": "section:nth-of-type(2)>div>div:nth-of-type(1)>h2",
    "original": "This is what you feel like when your body finally gets the glutathione it has been missing.",
-   "new": "This is what your skin looks like when you prevent the collagen fibers from getting glycated."
+   "new": "This is what your skin looks like when your prevent the collagen fibers from getting glycated."
   },
   {
    "section": "This is what your skin looks like when your preven",
@@ -167,9 +167,9 @@
   {
    "section": "This is what your skin looks like when your preven",
    "path": "section:nth-of-type(2)>div>div:nth-of-type(1)>ul>li:nth-of-type(2)>p",
-   "original": "Milk Thistle — The Liver Protector A traditional herb for the liver, used for centuries. Its active compound, silymarin, has been studied for decades for its role in supporting healthy liver function and protecting liver cells from everyday stress.†",
-   "new": "Vitamin C — The Liver Protector helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\"",
-   "html": "<b>Vitamin C — The Liver Protector</b> helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\""
+   "original": "Vitamine C — The Liver Protector helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\"",
+   "new": "Vitamine C — supports the production of firm collagen fibers helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\"",
+   "html": "<b>Vitamine C — supports the production of firm collagen fibers</b> helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\""
   }
  ],
  "images": []
