@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 14
+V = 15
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -33,7 +33,6 @@ faq = [('What makes these strips different from other glutathione supplements?',
        ('Is this safe for long-term use?', '<p>The strips are made for daily use. If you take medication, are pregnant or nursing, or have a medical condition, check with your doctor before you start.</p>'),
        ("What if it doesn't work for me?", '<p>You are covered by our 90-day money-back guarantee. Email hello@justjennybeauty.com and we refund you. No return needed.</p>'),
        ("What's actually inside this formula and why does it work?", '<p>Liposomal L-glutathione (yeast extract), milk thistle extract powder and L-cysteine monohydrochloride. Glutathione is your body\'s master antioxidant, milk thistle is a traditional herb for the liver, and L-cysteine is what your body uses to make its own glutathione.†</p>'),
-       ('What are the key ingredients and why do they work?', '<p><b>Liposomal glutathione</b> for antioxidant support. <b>Milk thistle</b> for healthy liver function. <b>L-cysteine</b> to help your body replenish its own glutathione.†</p>'),
        ('Shipping Information', '<p>Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days.</p>')]
 steps = [('STEP 01', 'MELT'), ('STEP 02', 'ABSORB'), ('STEP 03', 'RESTORE')]
 ingr = [('Liposomal Glutathione — The Master Antioxidant', "Your liver and your skin are under constant pressure from free radicals, alcohol, processed food and stress. Glutathione is the antioxidant your body uses to deal with that every single day. With age it runs lower, and that is when you start to feel it. Ours is liposomal: wrapped in tiny fat bubbles that protect it on the way in.†"),
