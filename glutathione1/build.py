@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 17
+V = 18
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -40,7 +40,8 @@ ingr = [('Liposomal Glutathione — The Master Antioxidant', "Your liver and you
 side = ["Supports your liver's natural detox†", "Delivers your body's master antioxidant†", 'Helps replenish your own glutathione with L-cysteine†', 'Melts on the tongue, no pills to swallow']
 VCK = '<svg class="vck" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.500" fill="currentColor"/><path d="M4.800 8.200l2.100 2.100 4.300-4.500" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 RVQ = ['Customer review goes here.', 'A longer customer review goes here. What she noticed after a few weeks with the strips, in her own words.', 'Short review.', 'Customer review goes here. What she tried before, and why she keeps ordering.']
-reviews = [('Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.', 'Name S.')] * 4
+VBLUE = '<svg class="vb" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.200 1.600 2.700-.1.9 2.600 2.200 1.600-.8 2.600.8 2.600-2.200 1.600-.9 2.600-2.700-.1L10 19l-2.200-1.600-2.700.1-.9-2.600-2.200-1.600.8-2.600-.8-2.600 2.200-1.600.9-2.600 2.700.1z" fill="#3B82F6"/><path d="M6.500 10.200l2.300 2.300 4.700-4.900" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+reviews = [('Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.', 'Name S.')] * 6
 
 h = []
 w = h.append
@@ -108,7 +109,7 @@ w(f'''<!doctype html>
 
 <section class="rv"><div class="wrap"><h2>What do thousands of customers say?</h2>
   <p class="rv-x">Excellent 0.0/5 {stars()}</p><p class="rv-b">Based on <u>0,000</u> Reviews</p>
-  <div class="rv-w"><button class="hn l" aria-label="Previous">{AL}</button><div class="rv-t">''' + ''.join(f'<article>{stars()}<p>{t}</p><span class="nm">{n}</span></article>' for t, n in reviews) + f'''</div><button class="hn r" aria-label="Next">{AR}</button></div>
+  <div class="rv-w"><button class="hn l" aria-label="Previous">{AL}</button><div class="rv-t">''' + ''.join(f'<article>{im("rv-ph", f"rvp-{k + 1}")}{stars()}<p>{t}</p><span class="nm">{n}</span>{VBLUE}<em class="vtx">Verified Buyer</em></article>' for k, (t, n) in enumerate(reviews)) + f'''</div><button class="hn r" aria-label="Next">{AR}</button></div>
 </div></section>
 
 <section class="gu"><div class="wrap"><h2>we guarantee you'll <em>feel</em> it working<br>- or it's on us</h2>

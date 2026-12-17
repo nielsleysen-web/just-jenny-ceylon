@@ -196,3 +196,11 @@ body.rm-lock{overflow:hidden}
 h1,h2,.hw-o b,.rv-x{font-weight:600!important;letter-spacing:-.3px}
 .th2 h2,.hw h2,.rv h2,.gu h2{font-size:26px!important;line-height:1.25}
 @media(min-width:750px){.th2 h2,.hw h2,.rv h2,.gu h2{font-size:30px!important}}
+
+/* review cards: customer photo, verified badge, 6 cards */
+.rv-ph{width:calc(100% + 44px);margin:-22px -22px 16px;aspect-ratio:1}
+.rv-t .nm{display:inline-block!important;vertical-align:middle}
+.vb{display:inline-block;width:16px;height:16px;vertical-align:middle;margin:12px 0 0 6px}
+.vtx{display:inline-block;vertical-align:middle;margin:12px 0 0 4px;font:500 12px/1 var(--f);font-style:normal;color:#3B82F6}
+.ed .rv-t{flex-wrap:wrap;overflow:visible}.ed .rv-t article{flex:0 0 calc(50% - 8px)}
+@media(min-width:750px){.ed .rv-t article{flex:0 0 calc(33.333% - 11px)}}
