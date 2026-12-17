@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:38:12.374Z",
+ "saved": "2026-12-17T01:40:28.900Z",
  "texts": [
   {
    "section": "",
@@ -186,7 +186,7 @@
   },
   {
    "section": "What do thousands of customers say?",
-   "path": "section:nth-of-type(3)>div>p:nth-of-type(1)>span",
+   "path": "section:nth-of-type(3)>div>p:nth-of-type(1)",
    "original": "Excellent 0.0/5",
    "new": "Excellent 4.8/5"
   },
