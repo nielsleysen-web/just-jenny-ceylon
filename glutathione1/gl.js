@@ -16,7 +16,7 @@
   const dates=()=>$$('.bt-d').forEach(e=>{const d=new Date();d.setDate(d.getDate()+(+e.dataset.d));e.textContent=d.toLocaleDateString('en-US',{month:'long'})+' '+ord(d.getDate())});
   dates();if(window.JJ_CONTENT&&JJ_CONTENT.ready)JJ_CONTENT.ready.then(()=>setTimeout(dates,50));
   // currency per country: ?cc=GB to test, otherwise the jj_cc cookie the server sets from the visitor's country
-  const CUR={US:'$',GB:'£',UK:'£',AU:'A$',NZ:'NZ$'};
+  const CUR={US:'$',GB:'£',UK:'£',AU:'A$',NZ:'NZ$',CA:'C$'};
   const cc=((new URLSearchParams(location.search).get('cc'))||(document.cookie.match(/(?:^|; )jj_cc=([A-Z]{2})/)||[])[1]||'US').toUpperCase();
   const sym=CUR[cc]||'$';window.JJ_CC=CUR[cc]?(cc==='UK'?'GB':cc):'US';
   const money=()=>$$('.cur[data-p]').forEach(e=>{e.textContent=sym+e.dataset.p});
@@ -25,7 +25,7 @@
   const CHECKOUT=window.GL_CHECKOUT||'';
   function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));
     const sel=$('.bd[data-b="'+v+'"]');if(sel){$('#atcNow').textContent=$('.bp',sel).textContent;$('#atcWas').textContent=$('s',sel).textContent}
-    if(!ED&&CHECKOUT){const cu=new URL(CHECKOUT);cu.searchParams.set('b',{1:1,2:3,3:5}[v]);new URLSearchParams(location.search).forEach((x,k)=>{if(k!=='b')cu.searchParams.set(k,x)});$('#atc').href=cu.toString()}}
+    if(!ED&&CHECKOUT){const cu=new URL(CHECKOUT);cu.searchParams.set('b',{1:1,2:3,3:5}[v]);new URLSearchParams(location.search).forEach((x,k)=>{if(k!=='b')cu.searchParams.set(k,x)});const cm={GB:'gbp',AU:'aud',NZ:'nzd',CA:'cad'}[window.JJ_CC];if(cm)cu.searchParams.set('cur',cm);cu.searchParams.delete('cc');$('#atc').href=cu.toString()}}
   $$('.bd input').forEach(i=>i.onchange=()=>pick(+i.value));pick(2);
   if(!CHECKOUT)$('#atc').addEventListener('click',e=>e.preventDefault());
   // quote rotator under the button
