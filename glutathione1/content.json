@@ -116,7 +116,7 @@
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(8)>div>p",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(7)>div>p",
    "original": "",
    "new": "Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days."
   },
@@ -492,43 +492,43 @@
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(3)>div>p",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(2)>div>p",
    "original": "Glutathione builds up with daily use. Give it at least 4 to 8 weeks of one strip a day. Results vary from person to person.",
    "new": "The majority our customers report seeing their skin look even and their jaw lifting within the first 3 weeks. We recommend to use the Age-Defense Glutathione Strips every single day for the first 2 weeks."
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(4)>div>p:nth-of-type(1)",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(3)>div>p:nth-of-type(1)",
    "original": "",
    "new": "Yes. Glutathione and vitamin C are 100% natural ingredients with no synthetic hormones, no harsh chemicals, and no dependency risk."
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(4)>div>p:nth-of-type(2)",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(3)>div>p:nth-of-type(2)",
    "original": "",
    "new": "These are ingredients your body was designed to work with. Women take them daily as part of their long-term skincare routine the same way nature intended, safely and sustainably."
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(4)>div>p:nth-of-type(3)",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(3)>div>p:nth-of-type(3)",
    "original": "",
    "new": "Manufactured in an FDA-registered, GMP-certified facility in the USA to the highest standards of purity and safety."
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(5)>div>p:nth-of-type(1)",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(4)>div>p:nth-of-type(1)",
    "original": "",
    "new": "We offer a 90-day money-back guarantee, no questions asked.\n\nWhile the vast majority of our customers notice significant difference in their jowls, and their skin looking more firm within 2 weeks, we understand every person's biology is different.\n\nIf you don't see a noticeable difference after 90 days of consistent use, simply contact our team for a full refund."
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(6)>div>p",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(5)>div>p",
    "original": "It's madVitamin C supports the production of firm collagen fibers.\n\n\nThis helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\"\n\n\nIf you don’t take this step, your jawline will continue to sag, and your jowls will never regain their firmness.\n\n\nNext, glutathione binds to sugar residues before they can attach themselves to your collagen.\n\n\nIt also reactivates your skin cells' natural cleansing system.\n\n\nAs a result, it prevents glucose from re-attaching to your collagen fibers, ensuring they don’t become \"glued\" together.",
    "new": "It's made with Vitamin C, which supports the production of firm collagen fibers.\n\n\nAnd helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\"\n\n\nAnd it also contains glutathione, which binds to sugar residues before they can attach themselves to your collagen.\n\n\nAnd also reactivates your skin cells' natural cleansing system.\n\n\nAs a result, it prevents glucose from re-attaching to your collagen fibers, ensuring they don’t become \"glued\" together."
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(7)>div>p",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(6)>div>p",
    "original": "",
    "new": "Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days."
   }
