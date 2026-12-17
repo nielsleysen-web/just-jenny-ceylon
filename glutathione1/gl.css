@@ -228,3 +228,4 @@ h1,h2,.hw-o b,.rv-x{font-weight:600!important;letter-spacing:-.3px}
 .rm-n2{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.rm-n2 .vck{width:15px;height:15px}.rm-n2 span{font:400 12.5px/1 var(--f)}
 
 .rm-c .rm-i{width:100%;aspect-ratio:4/5}.rm-c .rm-i.ph-hide{display:none}
+.rm-n2 b{font:700 16px/1.2 var(--f)}.rm-n2{margin-bottom:8px}

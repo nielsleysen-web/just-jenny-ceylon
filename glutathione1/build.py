@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 35
+V = 36
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -129,7 +129,7 @@ w(f'''<!doctype html>
 <div class="rm" id="rvModal" role="dialog" aria-modal="true" aria-label="Customer reviews"><div class="rm-bx">
   <div class="rm-hd"><button type="button" class="rm-x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
   <div class="rm-sc">
-    <div class="rm-g">''' + ''.join(f'<article class="rm-c rm-tx">{im("rm-i", "rvt-ph")}<div class="rm-b"><p class="rm-n2">{n.split()[0]} {n.split()[-1][0]}.{VCK}<span>Verified review</span></p><p>{html.escape(t)}</p><div class="rm-p"><img class="rm-pi" src="{A}g-1.webp" alt=""><span>Used: Just Jenny Glutathione Strips</span></div></div></article>' for n, t in TRIAL) + f'''</div></div>
+    <div class="rm-g">''' + ''.join(f'<article class="rm-c rm-tx">{im("rm-i", "rvt-ph")}<div class="rm-b"><div class="rm-n2"><b>{n.split()[0]} {n.split()[-1][0]}.</b>{VCK}<span>Verified review</span></div><p>{html.escape(t)}</p><div class="rm-p"><img class="rm-pi" src="{A}g-1.webp" alt=""><span>Used: Just Jenny Glutathione Strips</span></div></div></article>' for n, t in TRIAL) + f'''</div></div>
 </div></div>
 <div class="sk" id="stk" aria-hidden="true"><div class="sk-in"><div class="sk-p"><img src="{A}g-1.webp" alt=""><span>{BRAND} {NAME} - Liposomal Liver &amp; Antioxidant Support</span></div><a class="sk-b" href="#atc">Add To cart</a></div></div>
 <script src="/glutathione1/gl.js?v={V}"></script>
