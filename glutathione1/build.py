@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 18
+V = 19
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -108,7 +108,7 @@ w(f'''<!doctype html>
 </div></section>
 
 <section class="rv"><div class="wrap"><h2>What do thousands of customers say?</h2>
-  <p class="rv-x">Excellent 0.0/5 {stars()}</p><p class="rv-b">Based on <u>0,000</u> Reviews</p>
+  <p class="rv-x"><span>Excellent 0.0/5</span>{stars()}</p><p class="rv-b">Based on <u>0,000</u> Reviews</p>
   <div class="rv-w"><button class="hn l" aria-label="Previous">{AL}</button><div class="rv-t">''' + ''.join(f'<article>{im("rv-ph", f"rvp-{k + 1}")}{stars()}<p>{t}</p><span class="nm">{n}</span>{VBLUE}<em class="vtx">Verified Buyer</em></article>' for k, (t, n) in enumerate(reviews)) + f'''</div><button class="hn r" aria-label="Next">{AR}</button></div>
 </div></section>
 
