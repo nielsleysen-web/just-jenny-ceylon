@@ -1,12 +1,13 @@
 # Builds glutathione1/index.html (shop.getjustjenny.com/gluthathione-1) and the editor version.
 # Layout follows the GLOV Astaxanthin Glow product page; colours from the Glutathione strips box (burgundy + gold).
 # Product copy is ours; reviews, numbers, step images and lifestyle photos are placeholders.
-import os, json
+import os, json, html
+from trial_reviews import TRIAL
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 27
+V = 28
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -127,8 +128,8 @@ w(f'''<!doctype html>
 </div></footer>
 <div class="rm" id="rvModal" role="dialog" aria-modal="true" aria-label="Customer reviews"><div class="rm-bx">
   <div class="rm-hd"><button type="button" class="rm-x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <div class="rm-sc"><p class="rm-t">{stars('big')}<span>0,000 Reviews</span></p>
-    <div class="rm-g"></div></div>
+  <div class="rm-sc"><p class="rm-t"><b>What women in our trial group said</b><span>{len(TRIAL)} reviews · everyone received a free box to try</span></p>
+    <div class="rm-g">''' + ''.join(f'<article class="rm-c rm-tx"><div class="rm-b"><p>{html.escape(t)}</p><span class="nm">{n.split()[0]} {n.split()[-1][0]}.</span><em class="rm-ft">Free trial</em></div></article>' for n, t in TRIAL) + f'''</div></div>
 </div></div>
 <div class="sk" id="stk" aria-hidden="true"><div class="sk-in"><div class="sk-p"><img src="{A}g-1.webp" alt=""><span>{BRAND} {NAME} - Liposomal Liver &amp; Antioxidant Support</span></div><a class="sk-b" href="#atc">Add To cart</a></div></div>
 <script src="/glutathione1/gl.js?v={V}"></script>
