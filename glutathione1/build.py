@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 11
+V = 12
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -86,6 +86,7 @@ w(f'''<!doctype html>
     <a class="atc" href="#" id="atc"><strong>ADD TO CART</strong><span class="ap"><s id="atcWas"></s><b id="atcNow"></b></span></a>
     <div class="stk"><span class="dot"></span><span>In stock, ready to ship</span><svg class="bx" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.200v9.600L12 21l-8-4.200V7.200z M4 7.200l8 4.200 8-4.200 M12 11.400V21 M8 5.100l8 4.200" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"/></svg><p>FREE Shipping</p></div>
     <div class="pays atc-p">{PAY}</div>
+    <div class="gua"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 3l6.200 4.600 7.700-.6 2.600 7.300 6.800 3.700-2.200 7.400 2.200 7.400-6.800 3.700-2.600 7.300-7.700-.6L28 47.800l-6.200-4.600-7.700.6-2.600-7.300-6.800-3.700 2.200-7.400-2.200-7.400 6.800-3.700 2.600-7.300 7.700.6z" fill="var(--dk)"/><path d="M19 25.500l6.300 6.300L37.500 19" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>See results or it is free!</strong><p>If you do not see a visible difference, we refund you within 90 days of delivery to your door.</p></div></div>
     <div class="qr"><button class="qa l" aria-label="Previous">{CL}</button>
       <div class="qr-v"><div class="qr-tr">''' + ''.join(f'<div class="qr-s{" on" if k == 0 else ""}">{im("av", f"av-{k + 1}")}<div><p>{t}</p><p class="qr-n"><span>{n}</span>{stars()}</p></div></div>' for k, (t, n) in enumerate(reviews[:3])) + f'''</div></div>
       <button class="qa r" aria-label="Next">{CR}</button></div>
