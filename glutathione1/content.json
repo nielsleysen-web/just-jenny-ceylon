@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T00:52:36.393Z",
+ "saved": "2026-12-17T00:54:30.745Z",
  "texts": [
   {
    "section": "",
@@ -120,6 +120,18 @@
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(1)>div>p",
    "original": "Most glutathione comes as capsules or powder. Ours is a thin strip that melts on your tongue, with the glutathione in liposomal form: wrapped in tiny fat bubbles that protect it. It also contains milk thistle and L-cysteine.",
    "new": ""
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(4)>div>p",
+   "original": "The strips are made for daily use. If you take medication, are pregnant or nursing, or have a medical condition, check with your doctor before you start.",
+   "new": ""
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(5)>div>p",
+   "original": "",
+   "new": "We offer a 90-day money-back guarantee, no questions asked.\n\nWhile the vast majority of our customers notice significant reduction in shedding and visible regrowth, we understand every person's biology is different.\n\nIf you don't see a noticeable difference after 60 days of consistent use, simply contact our team for a full refund."
   }
  ],
  "images": []
