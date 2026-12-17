@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T05:13:42.871Z",
+ "saved": "2026-12-17T05:16:47.989Z",
  "texts": [
   {
    "section": "",
@@ -507,6 +507,30 @@
    "path": "#rvModal>div>div:nth-of-type(2)>div>article:nth-of-type(40)>div:nth-of-type(2)>div:nth-of-type(2)>span",
    "original": "Used: Just Jenny Glutathione Strips",
    "new": "Bought: Just Jenny Glutathione Strips"
+  },
+  {
+   "section": "we guarantee you'll see it working\n- or it's on us",
+   "path": "section:nth-of-type(4)>div>p:nth-of-type(1)",
+   "original": "If you don't feel more like yourself within the first few weeks... If your mornings aren't getting lighter and that heavy, sluggish feeling isn't starting to lift... If you don't notice your skin looking brighter and your energy finally holding up through the afternoon...",
+   "new": "If you don't see your jowls tightening and your face looking more awake within the first few weeks... If the corners of your mouth are not lifted... If you don't notice your skin looking brighter and more firm..."
+  },
+  {
+   "section": "we guarantee you'll see it working\n- or it's on us",
+   "path": "section:nth-of-type(4)>div>p:nth-of-type(3)",
+   "original": "Because once you feel what happens when your body gets back the antioxidant it has been running low on, you will never go back to guessing why you feel tired, heavy and older than you should.",
+   "new": "Because once you see what happens to your face after using the Age-Defense Glutathione Strips, you will never go back to guessing why your face started looking tired, and like it's 'melting'."
+  },
+  {
+   "section": "Support",
+   "path": "footer>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "† These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.",
+   "new": ""
+  },
+  {
+   "section": "Support",
+   "path": "footer>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(2)",
+   "original": "Individual results may vary. Consult your healthcare provider before starting any supplement, especially if you are pregnant, nursing, taking medication, or have a medical condition.",
+   "new": ""
   }
  ],
  "images": [
