@@ -1,5 +1,5 @@
 # Reviews from the trial group, as sent by Niels on 17 Dec 2026 (their own words, unedited).
-# Shown in the reviews popup with first name + last initial and a "Free trial" label (FTC: free product must be disclosed).
+# Shown in the reviews popup with first name + last initial.
 TRIAL = [
 ("Susan Miller","I've tried retinol, gua sha, those expensive tightening creams... you name it. Still had the same jowls staring back at me every morning. Figured I'd try something from the inside for once."),
 ("Linda Thompson","54 here. Nobody told me menopause was going to do this to my face. I swear it happened overnight. I just want my old face back."),
