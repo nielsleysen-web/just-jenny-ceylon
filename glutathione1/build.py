@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 16
+V = 17
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -36,9 +36,7 @@ faq = [('What makes these strips different from other glutathione supplements?',
        ('Shipping Information', '<p>Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days.</p>')]
 steps = [('STEP 01', 'MELT'), ('STEP 02', 'ABSORB'), ('STEP 03', 'RESTORE')]
 ingr = [('Liposomal Glutathione — The Master Antioxidant', "Your liver and your skin are under constant pressure from free radicals, alcohol, processed food and stress. Glutathione is the antioxidant your body uses to deal with that every single day. With age it runs lower, and that is when you start to feel it. Ours is liposomal: wrapped in tiny fat bubbles that protect it on the way in.†"),
-        ('Milk Thistle — The Liver Protector', 'A traditional herb for the liver, used for centuries. Its active compound, silymarin, has been studied for decades for its role in supporting healthy liver function and protecting liver cells from everyday stress.†'),
-        ('L-Cysteine — The Building Block', 'Your body makes its own glutathione, but it needs the right building blocks to do it. L-cysteine is the one that usually runs out first. Adding it helps your body keep producing glutathione on its own, instead of only relying on what you take in.†'),
-        ('The Oral Strip — No Pills, No Water', 'Everything sits in one thin strip that melts on your tongue in moments. No big capsules to swallow and nothing to mix, so it is easy to keep up every day. And daily use is what counts.')]
+        ('Milk Thistle — The Liver Protector', 'A traditional herb for the liver, used for centuries. Its active compound, silymarin, has been studied for decades for its role in supporting healthy liver function and protecting liver cells from everyday stress.†')]
 side = ["Supports your liver's natural detox†", "Delivers your body's master antioxidant†", 'Helps replenish your own glutathione with L-cysteine†', 'Melts on the tongue, no pills to swallow']
 VCK = '<svg class="vck" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.500" fill="currentColor"/><path d="M4.800 8.200l2.100 2.100 4.300-4.500" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 RVQ = ['Customer review goes here.', 'A longer customer review goes here. What she noticed after a few weeks with the strips, in her own words.', 'Short review.', 'Customer review goes here. What she tried before, and why she keeps ordering.']
