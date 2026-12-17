@@ -238,3 +238,7 @@ h1,h2,.hw-o b,.rv-x{font-weight:600!important;letter-spacing:-.3px}
 
 /* Korea badge on one line on mobile */
 @media(max-width:749px){.kb{font-size:clamp(12px,3.9vw,16px);white-space:nowrap;padding:12px 8px;letter-spacing:-.2px}}
+
+/* checks always at the top, next to the first line */
+.bl li,.th2-c li,.sns,.wk-c li{align-items:flex-start!important}
+.bl li .ck{margin-top:2px}.th2-c li .ck{margin-top:4px}

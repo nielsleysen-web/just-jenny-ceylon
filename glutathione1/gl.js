@@ -48,6 +48,8 @@
     $('.rm-x',rm).addEventListener('click',close);rm.addEventListener('click',e=>{if(e.target===rm)close()});addEventListener('keydown',e=>{if(e.key==='Escape'&&rm.classList.contains('on'))close()});
     if(!ED)$('#rvOpen').addEventListener('click',open);
     else{const btn=document.createElement('button');btn.type='button';btn.className='rm-edb';btn.textContent='★ Reviews-popup bewerken';btn.onclick=()=>rm.classList.contains('on')?close():open();document.body.appendChild(btn)}}
+  // sticky bar thumbnail = first hero photo
+  setTimeout(()=>{const t=$('.th li'),m=t&&/url\(["']?([^"')]+)/.exec(t.style.backgroundImage),si=$('.sk-p img');if(m&&si)si.src=m[1]},1500);
   // sticky add to cart
   const sk=$('#stk'),atc=$('#atc');
   if(sk&&!ED){const upd=()=>{const r=atc.getBoundingClientRect(),f=$('.ft').getBoundingClientRect(),on=r.bottom<0&&f.top>innerHeight;sk.classList.toggle('on',on);sk.setAttribute('aria-hidden',on?'false':'true')};
