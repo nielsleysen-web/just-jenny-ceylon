@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 22
+V = 23
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -67,7 +67,7 @@ w(f'''<!doctype html>
   <div class="gal"><div class="gal-in">
     <div class="gal-m"><div id="galMain" style="background-image:url({A}g-1.webp)"></div>
       <button class="ga l" aria-label="Previous">{CL}</button><button class="ga r" aria-label="Next">{CR}</button></div>
-    <ul class="th">''' + ''.join(f'<li class="ed-img{" on" if i == 1 else ""}" style="background-image:url({A}g-{i}.webp)"></li>' for i in range(1, 6)) + f'''</ul></div></div>
+    <ul class="th">''' + ''.join(f'<li class="ed-img{" on" if i == 1 else ""}" style="background-image:url({A}g-{i}.webp)"></li>' for i in range(1, 11)) + f'''</ul></div></div>
   <div class="inf">
     <p class="kb">🇰🇷 Based on Korean beauty innovation</p>
     <div class="sp"><div class="sp-l"><div class="sp-a">''' + ''.join(im("spa", f"av-{k}") for k in range(1, 4)) + f'''</div><span><b>Lisa</b> <svg class="vf" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.200 1.600 2.700-.1.9 2.600 2.200 1.600-.8 2.600.8 2.600-2.200 1.600-.9 2.600-2.700-.1L10 19l-2.200-1.600-2.700.1-.9-2.600-2.200-1.600.8-2.600-.8-2.600 2.200-1.600.9-2.600 2.700.1z" fill="#3B82F6"/><path d="M6.500 10.200l2.300 2.300 4.700-4.900" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></svg> and 000K+ Others Love Just Jenny</span></div>

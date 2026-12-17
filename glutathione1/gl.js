@@ -2,9 +2,12 @@
 (function(){
   const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],ED=!!window.JJ_EDITOR;
   // gallery
-  const th=$$('.th li'),main=$('#galMain');let cur=0;
+  // hide hero slots that still hold a placeholder (only on the live page)
+  if(!ED){const hide=()=>$$('.th li').forEach((t,k)=>{if(k>0&&/\/assets\/g-\d+\.webp/.test(t.style.backgroundImage))t.classList.add('ph-hide')});
+    if(window.JJ_CONTENT&&JJ_CONTENT.ready)JJ_CONTENT.ready.then(()=>setTimeout(hide,60));else hide()}
+  let th=$$('.th li'),main=$('#galMain');let cur=0;
   const sync=()=>{const b=th[cur].style.backgroundImage;if(main.style.backgroundImage!==b)main.style.backgroundImage=b};
-  function show(i){cur=(i+th.length)%th.length;th.forEach((t,k)=>t.classList.toggle('on',k===cur));sync()}
+  function show(i){const vis=th.filter(t=>!t.classList.contains('ph-hide'));if(vis.length&&th[(i+th.length)%th.length].classList.contains('ph-hide')){const d=i>cur?1:-1;let k=i;for(let n=0;n<th.length;n++){k=(k+d+th.length)%th.length;if(!th[k].classList.contains('ph-hide'))break}i=k}cur=(i+th.length)%th.length;th.forEach((t,k)=>t.classList.toggle('on',k===cur));sync()}
   th.forEach((t,i)=>t.addEventListener('click',()=>show(i)));setInterval(sync,500);
   $('.ga.l').onclick=()=>show(cur-1);$('.ga.r').onclick=()=>show(cur+1);
   // batch dates relative to today ("December 17th")

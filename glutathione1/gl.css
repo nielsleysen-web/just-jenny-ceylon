@@ -143,7 +143,7 @@ summary::-webkit-details-marker{display:none}
 @media(min-width:750px){
   .wrap{padding:0 30px}
   .pdp{padding:24px 0 40px}
-  .pdp-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;max-width:1000px}
+  .pdp-g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:start;max-width:1180px}
   .gal{position:sticky;top:20px}
   h1{font-size:25px}
   .hw-w{max-width:1100px}.hw-c{flex:0 0 calc(33.333% - 11px)}
@@ -207,3 +207,6 @@ h1,h2,.hw-o b,.rv-x{font-weight:600!important;letter-spacing:-.3px}
 .rm-c .rv-ph{width:100%;margin:0;aspect-ratio:1}
 .rm-c .rm-b .stars{justify-content:flex-start;color:#F5B301}.rm-c .rm-b p{margin-top:8px;font-size:14px;line-height:1.55}
 .rm-c .nm{display:inline-block;margin-top:10px;font:600 13px/1 var(--f);color:#6B6466}
+
+/* hero: up to 10 photos; empty placeholder slots are hidden on the live page */
+.th li.ph-hide{display:none}
