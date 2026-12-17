@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:45:45.706Z",
+ "saved": "2026-12-17T02:29:47.637Z",
  "texts": [
   {
    "section": "",
@@ -269,5 +269,24 @@
    "new": "Hannah Z."
   }
  ],
- "images": []
+ "images": [
+  {
+   "key": ".ed-img#1",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-1.webp?v=mxqxyjyw",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#2",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-2.webp?v=mxqxyjyw",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#3",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-3.webp?v=mxqxyjyw",
+   "type": "image/webp"
+  }
+ ]
 }
