@@ -38,7 +38,7 @@
   slider($('.hw-t'),'.hw-c',$('.hw .hn.l'),$('.hw .hn.r'));slider($('.rv-t'),'article',$('.rv .hn.l'),$('.rv .hn.r'));
   // reviews popup (opens from the rating line under the headline)
   const rm=$('#rvModal');
-  if(rm&&!ED){const fill=()=>{const g=$('.rm-g',rm);if(g.children.length)return;const n=($('.rv-b')||{}).textContent||'';$('.rm-t span',rm).textContent=n.replace(/^\s*Based on\s*/i,'').trim()||$('.rm-t span',rm).textContent;
+  if(rm&&!ED){const fill=()=>{const g=$('.rm-g',rm);if(g.children.length)return;const n=($('.rv-b')||{}).textContent||'';const rt=$('.rm-t>span:last-child',rm);rt.textContent=n.replace(/^\s*Based on\s*/i,'').trim()||rt.textContent;
       $$('.rv-t article').forEach(a=>{const c=a.cloneNode(true);c.querySelectorAll('[data-jj-key]').forEach(e=>e.removeAttribute('data-jj-key'));const card=document.createElement('article');card.className='rm-c';const ph=c.querySelector('.rv-ph');if(ph)card.appendChild(ph);const bx=document.createElement('div');bx.className='rm-b';while(c.firstChild)bx.appendChild(c.firstChild);card.appendChild(bx);g.appendChild(card)})};
     const open=()=>{fill();rm.classList.add('on');document.body.classList.add('rm-lock');$('.rm-x',rm).focus()},close=()=>{rm.classList.remove('on');document.body.classList.remove('rm-lock')};
     $('#rvOpen').addEventListener('click',open);$('.rm-x',rm).addEventListener('click',close);
