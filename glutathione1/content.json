@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T05:37:54.383Z",
+ "saved": "2026-12-17T05:38:56.422Z",
  "texts": [
   {
    "section": "",
@@ -493,8 +493,8 @@
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(3)>div>p",
-   "original": "",
-   "new": "Glutathione builds up with daily use. Give it at least 4 to 8 weeks of one strip a day. Results vary from person to person."
+   "original": "Glutathione builds up with daily use. Give it at least 4 to 8 weeks of one strip a day. Results vary from person to person.",
+   "new": "The majority our customers report seeing their skin look even and their jaw lifting within the first 3 weeks. We recommend to use the Age-Defense Glutathione Strips every single day for the first 2 weeks."
   },
   {
    "section": "",
@@ -519,6 +519,18 @@
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(5)>div>p:nth-of-type(1)",
    "original": "",
    "new": "We offer a 90-day money-back guarantee, no questions asked.\n\nWhile the vast majority of our customers notice significant difference in their jowls, and their skin looking more firm within 2 weeks, we understand every person's biology is different.\n\nIf you don't see a noticeable difference after 90 days of consistent use, simply contact our team for a full refund."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(6)>div>p",
+   "original": "",
+   "new": "Liposomal L-glutathione (yeast extract), milk thistle extract powder and L-cysteine monohydrochloride. Glutathione is your body's master antioxidant, milk thistle is a traditional herb for the liver, and L-cysteine is what your body uses to make its own glutathione.†"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(7)>div>p",
+   "original": "",
+   "new": "Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days."
   }
  ],
  "images": [
