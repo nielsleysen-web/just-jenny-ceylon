@@ -293,6 +293,18 @@
    "label": "ed-img",
    "src": "assets/uploads/ed-img-4.webp?v=gl475911",
    "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#5",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-5.webp?v=gl475957",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#6",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-6.webp?v=gl475957",
+   "type": "image/webp"
   }
  ]
 }
