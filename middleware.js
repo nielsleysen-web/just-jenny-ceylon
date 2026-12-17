@@ -16,6 +16,13 @@ export default function middleware(request) {
     }
     return; // andere domeinen (o.a. Vercel-previews): gewoon de map tonen
   }
+  // try.justjennybeauty.com (agency-domein, 17 dec 2026): /SmoothPatches en /gluthathione-1 (+ /editor), zelfde pagina's als op shop.getjustjenny.com
+  if (host.startsWith('try.justjennybeauty.')) {
+    const q = url.pathname.replace(/\/$/, '');
+    if (/^\/smoothpatches(\/editor)?$/i.test(q)) { url.pathname = '/smoothpatches/' + (/editor$/i.test(q) ? 'editor/' : ''); return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
+    if (/^\/glu(t|th)athione-1(\/editor)?$/i.test(q)) { url.pathname = '/glutathione1/' + (/editor$/i.test(q) ? 'editor/' : ''); const cc = (request.headers.get('x-vercel-ip-country') || 'US').toUpperCase(); return new Response(null, { headers: { 'x-middleware-rewrite': url.toString(), 'set-cookie': 'jj_cc=' + cc + '; Path=/; Max-Age=86400; SameSite=Lax' } }); }
+    return;
+  }
   // cayenne.getjustjenny.com → /cayenne (zelfde patroon voor elk nieuw product: <product>.getjustjenny.com)
   const dir = host.startsWith('sageleaf.') ? '/sage' : host.startsWith('cayenne.') ? '/cayenne' : host.startsWith('shop.') ? '/dailytwo' : null; // shop.getjustjenny.com → Hemorrhoids Capsules (dailytwo)
   if (!dir) return; // niets doen
