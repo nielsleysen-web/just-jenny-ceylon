@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-16T23:59:33.242Z",
+ "saved": "2026-12-17T00:10:41.288Z",
  "texts": [
   {
    "section": "",
@@ -50,9 +50,22 @@
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>p",
-   "original": "Most liver products stop at milk thistle. Ours pairs it with liposomal glutathione and L-cysteine, the building block your body needs to make its own.†",
-   "new": "Most skincare products don't even reach the deeper skin layer. Ours strips are absorbed through the oral mucosa.\nso the ingredients travel directly to the collagen fibers in your face.",
-   "html": "<b>Most skincare products don't even reach the deeper skin layer.</b> Ours strips are absorbed through the oral mucosa.<br>so the ingredients travel directly to the collagen fibers in your face."
+   "original": "Most skincare products don't even reach the deeper skin layer. Ours strips are absorbed through the oral mucosa.\nso the ingredients travel directly to the collagen fibers in your face.",
+   "new": "You'll notice the skin firming, then the jowls start disappearing. First the ingredients prevent the glucose from re-attaching to your collagen fibers, and then it  supports the production of the firm collagen.",
+   "html": "<b>You'll notice the skin firming, then the jowls start disappearing. First</b> the ingredients prevent the glucose from re-attaching to your collagen fibers, and then it  supports the production of the firm collagen."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>ul>li:nth-of-type(4)>p",
+   "original": "Tired, sluggish and dull skin aren't random. Age, alcohol, stress and poor sleep all use up your glutathione. This helps you top it back up.†",
+   "new": "No need to get botox or filler injections. Most women see makeup stops settling into every line. then their face looks visibly softer and smoother.",
+   "html": "<b>No need to get botox or filler injections. </b>Most women see makeup stops settling into every line. then their face looks visibly softer and smoother.<br>"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>ul>li:nth-of-type(5)>p",
+   "original": "Built to fit any morning. Place one strip on your tongue and let it melt. That is the whole routine.",
+   "new": ""
   }
  ],
  "images": []
