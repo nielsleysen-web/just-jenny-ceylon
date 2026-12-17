@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:03:32.165Z",
+ "saved": "2026-12-17T01:04:58.262Z",
  "texts": [
   {
    "section": "",
@@ -153,9 +153,9 @@
   {
    "section": "This is what your skin looks like when your preven",
    "path": "section:nth-of-type(2)>div>div:nth-of-type(1)>p:nth-of-type(2)",
-   "original": "Our Glutathione Strips work at the source, giving your body the antioxidant it has been running low on for years, so your liver can do the job it already knows how to do.†",
-   "new": "Pumpkin Seed Oil Advanced Complex works at the source, giving your follicles the clinically studied nutrients they stopped getting so your body can do what it already knows how to do.",
-   "html": "Pumpkin Seed Oil Advanced Complex works at the source, giving your follicles the clinically studied <b>nutrients they stopped getting so your body can do what it already knows how to do.</b>"
+   "original": "The Age-Defense Glutathione Strips works at the source, giving your follicles the clinically studied nutrients they stopped getting so your body can do what it already knows how to do.",
+   "new": "The Age-Defense Glutathione Strips work at the source, preventing the glucose from re-attaching to your collagen fibers so they don't glue together and become stiff.",
+   "html": "The Age-Defense Glutathione Strips work at the source, <b>preventing the glucose from re-attaching to your collagen fibers so they don't glue together and become stiff.<br></b>"
   }
  ],
  "images": []
