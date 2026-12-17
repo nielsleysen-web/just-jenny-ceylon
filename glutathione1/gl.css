@@ -1,5 +1,5 @@
 /* Glutathione Strips, GLOV-style layout. Mobile first, desktop from 750px. Colours from the box: burgundy + gold. */
-:root{--dk:#6B1A26;--dk2:#4C0F1A;--dk3:#2E070E;--gd:#E3BF7C;--gd2:#F6E3BC;--ink:#1F1416;--tx:#3D2B2E;--bg:#F6F1EC;--sel:#FBEADF;--ln:#D9CFCB;--f:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;--h:"Bricolage Grotesque",Poppins,sans-serif}
+:root{--dk:#6B1A26;--dk2:#4C0F1A;--dk3:#2E070E;--gd:#E3BF7C;--gd2:#F6E3BC;--ink:#1F1416;--tx:#3D2B2E;--bg:#F6F1EC;--sel:#FBEADF;--ln:#D9CFCB;--f:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;--h:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{font:400 15px/1.55 var(--h);color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -191,3 +191,8 @@ body.rm-lock{overflow:hidden}
 @media(min-width:750px){.gua{gap:20px;padding-left:24px}.gua strong{font-size:16px}.gua p{font-size:15px}}
 
 .fq-q{font-weight:inherit}
+
+/* simpler type: Poppins everywhere, headings a bit lighter and tighter */
+h1,h2,.hw-o b,.rv-x{font-weight:600!important;letter-spacing:-.3px}
+.th2 h2,.hw h2,.rv h2,.gu h2{font-size:26px!important;line-height:1.25}
+@media(min-width:750px){.th2 h2,.hw h2,.rv h2,.gu h2{font-size:30px!important}}
