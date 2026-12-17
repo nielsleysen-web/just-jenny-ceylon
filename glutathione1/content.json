@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:45:20.831Z",
+ "saved": "2026-12-17T01:45:45.706Z",
  "texts": [
   {
    "section": "",
@@ -249,6 +249,24 @@
    "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(6)>p",
    "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
    "new": "I love my mom, but I wasn't ready to see her face looking back at me in the mirror. Especially around my mouth and jaw. I'd even started pulling my cheeks back with my fingers to see how I used to look. I wanted to try something without having to get anything injected into my face."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "Name S.",
+   "new": "Claire F."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(5)>span:nth-of-type(2)",
+   "original": "Name S.",
+   "new": "Riley T."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(6)>span:nth-of-type(2)",
+   "original": "Name S.",
+   "new": "Hannah Z."
   }
  ],
  "images": []
