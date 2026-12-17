@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:33:12.663Z",
+ "saved": "2026-12-17T01:38:12.374Z",
  "texts": [
   {
    "section": "",
@@ -195,6 +195,42 @@
    "path": "section:nth-of-type(3)>div>p:nth-of-type(2)",
    "original": "Based on 0,000 Reviews",
    "new": "Based on 9,149 Reviews"
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(2)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "I've tried retinol, firming creams, gua sha, even one of those expensive face devices. Nothing really helped with my jowls. I wanted to try something that worked from the inside for a change. I don't expect to look 25 again. I just want to look a little more like myself."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(2)>span:nth-of-type(2)",
+   "original": "Name S.",
+   "new": "Amanda F"
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(3)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "I'm 52 and I swear my face just dropped when menopause hit. My cheeks started sagging and suddenly I had jowls. I'd pretty much accepted that this was just how I was going to look now. I like that these strips are something simple I can add to my daily routine."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(3)>span:nth-of-type(2)",
+   "original": "Name S.",
+   "new": "Suzy R."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(4)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "I've spent hundreds on creams that were supposed to tighten my skin. My skin felt softer, sure, but my cheeks were still sagging. That's why I wanted to try something from the inside instead. Honestly, I'm tired of buying another jar of cream every month."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(4)>span:nth-of-type(2)",
+   "original": "Name S.",
+   "new": "Leila G."
   }
  ],
  "images": []
