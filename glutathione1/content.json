@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:40:28.900Z",
+ "saved": "2026-12-17T01:45:20.831Z",
  "texts": [
   {
    "section": "",
@@ -231,6 +231,24 @@
    "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(4)>span:nth-of-type(2)",
    "original": "Name S.",
    "new": "Leila G."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(1)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "I really didn't think much of these at first. I've tried so many things for my jowls that I've lost count. But taking a little strip every day seemed easy enough. I'm glad I gave something different a chance instead of buying yet another face cream."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(5)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "I stopped liking pictures of myself after menopause. Every time someone took a photo, all I could see were my saggy cheeks. I don't want to look like a completely different person. I just miss the face I had a few years ago. That's what made me want to try these."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>div>div>article:nth-of-type(6)>p",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "I love my mom, but I wasn't ready to see her face looking back at me in the mirror. Especially around my mouth and jaw. I'd even started pulling my cheeks back with my fingers to see how I used to look. I wanted to try something without having to get anything injected into my face."
   }
  ],
  "images": []
