@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 37
+V = 38
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -105,7 +105,7 @@ w(f'''<!doctype html>
     <ul>''' + ''.join(f'<li>{CK}<p><b>{a}</b> {b}</p></li>' for a, b in ingr) + f'''</ul>
     <p class="ul"><b>What You'll Notice:</b> what your customers report after a few weeks goes here, in their own words, once you have real reviews.</p>
     <p class="ul">Where and how the strips are made goes here (only facts you can show).</p></div>
-  <div class="th2-p"><div class="th2-im">{im('', 'side')}<span class="tag">Liposomal Formula</span><ul>''' + ''.join(f'<li>+ {s}</li>' for s in side) + f'''</ul></div></div>
+  <div class="th2-p"><div class="th2-im">{im('', 'side')}<span class="tag">Liposomal Formula</span></div></div>
 </div></section>
 
 <section class="rv"><div class="wrap"><h2>What do thousands of customers say?</h2>
