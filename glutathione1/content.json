@@ -115,12 +115,6 @@
    "new": "Christine W."
   },
   {
-   "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(7)>div>p",
-   "original": "",
-   "new": "Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days."
-  },
-  {
    "section": "This is what your skin looks like when your preven",
    "path": "section:nth-of-type(2)>div>div:nth-of-type(1)>h2",
    "original": "This is what you feel like when your body finally gets the glutathione it has been missing.",
