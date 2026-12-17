@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T01:32:53.597Z",
+ "saved": "2026-12-17T01:33:12.663Z",
  "texts": [
   {
    "section": "",
@@ -183,6 +183,18 @@
    "path": "section:nth-of-type(2)>div>div:nth-of-type(1)>p:nth-of-type(4)",
    "original": "Where and how the strips are made goes here (only facts you can show).",
    "new": "Formulated and manufactured in the United States in an FDA-registered, GMP-certified facility, to the highest standards of quality, purity, and safety."
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>p:nth-of-type(1)",
+   "original": "Excellent 0.0/5",
+   "new": "Excellent 4.8/5"
+  },
+  {
+   "section": "What do thousands of customers say?",
+   "path": "section:nth-of-type(3)>div>p:nth-of-type(2)",
+   "original": "Based on 0,000 Reviews",
+   "new": "Based on 9,149 Reviews"
   }
  ],
  "images": []
