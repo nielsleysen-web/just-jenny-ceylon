@@ -25,9 +25,9 @@ bullets = [('Made for daily use.', 'One thin strip a day, no capsules, no water,
            ("Tired, sluggish and dull skin aren't random.", 'Age, alcohol, stress and poor sleep all use up your glutathione. This helps you top it back up.†'),
            ('Built to fit any morning.', 'Place one strip on your tongue and let it melt. That is the whole routine.')]
 bundles = [  # (data-b, per pack, label, total, compare)
- (1, '$23.34', 'Buy 1', '$23.34', '$31.13'),
- (2, '$15.56', 'Buy 2 Get 1 Free', '$46.68', '$62.26'),
- (3, '$14.00', 'Buy 3 Get 2 Free', '$70.00', '$93.39')]
+ (1, '$35.95', 'Buy 1', '$35.95', '$47.95'),
+ (2, '$22.65', 'Buy 2 Get 1 Free', '$67.95', '$143.95'),
+ (3, '$17.19', 'Buy 3 Get 2 Free', '$85.95', '$240.95')]
 faq = [('What makes these strips different from other glutathione supplements?', '<p>Most glutathione comes as capsules or powder. Ours is a thin strip that melts on your tongue, with the glutathione in liposomal form: wrapped in tiny fat bubbles that protect it. It also contains milk thistle and L-cysteine.</p>'),
        ('How do I use it?', '<p>Take 1 strip per day, preferably in the morning. Place it on your tongue and let it dissolve completely. Do not exceed the recommended daily amount. One box holds 30 strips: a full month.</p>'),
        ('How fast will I see results?', '<p>Glutathione builds up with daily use. Give it at least 4 to 8 weeks of one strip a day. Results vary from person to person.</p>'),
