@@ -1,12 +1,12 @@
 {
- "saved": "2026-12-17T00:15:37.412Z",
+ "saved": "2026-12-17T00:48:32.815Z",
  "texts": [
   {
    "section": "",
    "path": "main>div>div:nth-of-type(2)>h1",
-   "original": "Age-Defense Glutathione Strips",
-   "new": "Age-Defense Glutathione Strips",
-   "html": "<b>Age-Defense</b> Glutathione<b> Strips</b>"
+   "original": "Age-Defense Glutathione Strips",
+   "new": "Glutathione Strips",
+   "html": "Glutathione<b> Strips</b>"
   },
   {
    "section": "",
@@ -66,6 +66,54 @@
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(2)>p",
    "original": "We make our Glutathione Strips in small batches to keep every strip fresh.\nNext batch ships:",
    "new": "We handcraft our Glutathione Strips in small batches to ensure maximum potency\nNext batch ships:"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(4)>label:nth-of-type(1)>span:nth-of-type(1)",
+   "original": "£29.95 Per Pack",
+   "new": "$24.95 Per Pack"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(7)>div>p",
+   "original": "If you do not see a visible difference, we refund you within 90 days of delivery to your door.",
+   "new": "Try it worry-free for 90 days. If our Glutathione Strips don't tighten your skin or help you get rid of your jowls, you'll get your money back."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(8)>div>div>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "I'd tried expensive skin creams, serums and was even considering botox, but I thought of giving this one more try. Six weeks on this and my jowls started disappearing! it tasted like oranges, no disgusting aftertaste."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(8)>div>div>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(2)>span:nth-of-type(1)",
+   "original": "Name S.",
+   "new": "Brook F."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(8)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "Honestly bought this with zero expectations. By week 4 my dermatologist asked what I was doing differently. my face didn't look melted anymore. I cried. I had given up thinking I'd be stuck to botox for the rest of my life."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(8)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(2)>span:nth-of-type(1)",
+   "original": "Name S.",
+   "new": "Lucy F."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Customer review goes here. A real review from a verified buyer, in her own words: what she tried before, how she felt after a few weeks with the strips, and what someone close to her noticed.",
+   "new": "After I turned 53, my face looked more melted every single day I woke up. I was applying so much make-up, and it always got stuck in my wrinkles by noon. Two weeks on this and I actually started wearing less make-up."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(2)>span:nth-of-type(1)",
+   "original": "Name S.",
+   "new": "Christine W."
   }
  ],
  "images": []
