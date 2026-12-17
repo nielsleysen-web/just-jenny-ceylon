@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 40
+V = 41
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -31,7 +31,7 @@ bundles = [  # (data-b, per pack, label, total, compare) in the local currency; 
 faq = [('How does it work?', '<p>You place the strip against the inside of your cheek, where the ingredients are absorbed through the oral mucosa.</p><p>From there, the ingredients travel through your bloodstream directly to the collagen fibers in your face—reaching areas that a topical cream could never access.</p><p>The strip contains two key ingredients: vitamin C and glutathione.<br>Vitamin C supports the production of firm collagen fibers.</p><p>This helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly "melting."</p><p>If you don’t take this step, your jawline will continue to sag, and your jowls will never regain their firmness.</p><p>Next, glutathione binds to sugar residues before they can attach themselves to your collagen.</p><p>It also reactivates your skin cells\' natural cleansing system.</p><p>As a result, it prevents glucose from re-attaching to your collagen fibers, ensuring they don’t become "glued" together.</p><p>This helps slow down the process that leads to sagging cheeks, loose jowls, or the appearance of a "melting" face.</p>'),
        ('How do I use it?', '<p>Take 1 strip per day, preferably in the morning. Place it on your tongue and let it dissolve completely. Do not exceed the recommended daily amount. One box holds 30 strips: a full month.</p>'),
        ('How fast will I see results?', '<p>Glutathione builds up with daily use. Give it at least 4 to 8 weeks of one strip a day. Results vary from person to person.</p>'),
-       ('Is this safe for long-term use?', '<p>The strips are made for daily use. If you take medication, are pregnant or nursing, or have a medical condition, check with your doctor before you start.</p>'),
+       ('Is this safe for long-term use?', '<p>Yes. Glutathione and vitamin C are 100% natural ingredients with no synthetic hormones, no harsh chemicals, and no dependency risk.</p><p>These are ingredients your body was designed to work with. Women take them daily as part of their long-term skincare routine the same way nature intended, safely and sustainably.</p><p>Manufactured in an FDA-registered, GMP-certified facility in the USA to the highest standards of purity and safety.</p>'),
        ("What if it doesn't work for me?", '<p>You are covered by our 90-day money-back guarantee. Email hello@justjennybeauty.com and we refund you. No return needed.</p>'),
        ("What's actually inside this formula and why does it work?", '<p>Liposomal L-glutathione (yeast extract), milk thistle extract powder and L-cysteine monohydrochloride. Glutathione is your body\'s master antioxidant, milk thistle is a traditional herb for the liver, and L-cysteine is what your body uses to make its own glutathione.†</p>'),
        ('Shipping Information', '<p>Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days.</p>')]

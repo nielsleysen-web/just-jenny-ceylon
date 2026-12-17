@@ -116,12 +116,6 @@
   },
   {
    "section": "",
-   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(4)>div>p",
-   "original": "The strips are made for daily use. If you take medication, are pregnant or nursing, or have a medical condition, check with your doctor before you start.",
-   "new": ""
-  },
-  {
-   "section": "",
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(5)>div>p",
    "original": "We offer a 90-day money-back guarantee, no questions asked.\n\nWhile the vast majority of our customers notice significant reduction in shedding and visible regrowth, we understand every person's biology is different.\n\nIf you don't see a noticeable difference after 60 days of consistent use, simply contact our team for a full refund.",
    "new": ""
