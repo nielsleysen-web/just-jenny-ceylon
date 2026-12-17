@@ -218,7 +218,12 @@
   async function optimize(im) {
     if (!/^image\/(png|jpe?g|webp|avif|bmp)$/i.test(im.type)) return { blob: im.blob, type: im.type, ext: extOf(im.type, im.name) };
     const max = MAXW[im.key.split('#')[0]] || 1200;
-    const bmp = await createImageBitmap(im.blob);
+    let bmp;
+    try { bmp = await createImageBitmap(im.blob); }
+    catch (e) { // browser can't read this file (e.g. iPhone HEIC renamed to .png, or a half-downloaded file): upload it as it is instead of stopping the whole publish
+      console.warn('Kon foto niet omzetten, origineel wordt geüpload:', im.name, e);
+      return { blob: im.blob, type: im.type, ext: extOf(im.type, im.name) };
+    }
     const w = Math.min(max, bmp.width), h = Math.round(bmp.height * w / bmp.width);
     const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
     cv.getContext('2d').drawImage(bmp, 0, 0, w, h);

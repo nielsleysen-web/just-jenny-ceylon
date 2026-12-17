@@ -139,7 +139,7 @@ src = '\n'.join(h)
 CFG = 'window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img";window.JJ_BG_SEL=".no-bg";window.JJ_CONTENT_URL="/glutathione1/content.json";window.JJ_ASSET_BASE="/glutathione1/";'
 LIVE = f'<script>{CFG}</script>\n<script defer src="/apply-content.js?v=sg3"></script>\n'
 ED = (f'<script>{CFG}window.JJ_NO_APPLY=true;window.JJ_REPO_PREFIX="glutathione1/";window.JJ_LIVE_URL=location.origin+"/gluthathione-1";window.JJ_READY_SEL=".atc";window.JJ_EDITOR=true;document.documentElement.classList.add("ed");</script>\n'
-      '<script defer src="/apply-content.js?v=sg3"></script>\n<link rel="stylesheet" href="/editor/editor.css">\n<script defer src="/editor/editor.js?v=sg4"></script>\n')
+      '<script defer src="/apply-content.js?v=sg3"></script>\n<link rel="stylesheet" href="/editor/editor.css">\n<script defer src="/editor/editor.js?v=sg5"></script>\n')
 if not os.path.exists(D + 'content.json'):
     json.dump({'saved': '', 'texts': [], 'images': []}, open(D + 'content.json', 'w'), indent=1)
 os.makedirs(D + 'editor', exist_ok=True)
