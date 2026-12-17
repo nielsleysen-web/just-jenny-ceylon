@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 41
+V = 42
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -32,7 +32,7 @@ faq = [('How does it work?', '<p>You place the strip against the inside of your 
        ('How do I use it?', '<p>Take 1 strip per day, preferably in the morning. Place it on your tongue and let it dissolve completely. Do not exceed the recommended daily amount. One box holds 30 strips: a full month.</p>'),
        ('How fast will I see results?', '<p>Glutathione builds up with daily use. Give it at least 4 to 8 weeks of one strip a day. Results vary from person to person.</p>'),
        ('Is this safe for long-term use?', '<p>Yes. Glutathione and vitamin C are 100% natural ingredients with no synthetic hormones, no harsh chemicals, and no dependency risk.</p><p>These are ingredients your body was designed to work with. Women take them daily as part of their long-term skincare routine the same way nature intended, safely and sustainably.</p><p>Manufactured in an FDA-registered, GMP-certified facility in the USA to the highest standards of purity and safety.</p>'),
-       ("What if it doesn't work for me?", '<p>You are covered by our 90-day money-back guarantee. Email hello@justjennybeauty.com and we refund you. No return needed.</p>'),
+       ("What if it doesn't work for me?", '<p>We offer a 90-day money-back guarantee, no questions asked.</p><p>Results vary, because every person\'s biology is different.</p><p>If you don\'t see a noticeable difference after 90 days of consistent use, simply contact our team for a full refund.</p>'),
        ("What's actually inside this formula and why does it work?", '<p>Liposomal L-glutathione (yeast extract), milk thistle extract powder and L-cysteine monohydrochloride. Glutathione is your body\'s master antioxidant, milk thistle is a traditional herb for the liver, and L-cysteine is what your body uses to make its own glutathione.†</p>'),
        ('Shipping Information', '<p>Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days.</p>')]
 steps = [('STEP 01', 'The Strip Melts Against Your Cheek'), ('STEP 02', 'Vitamin C Builds New Collagen'), ('STEP 03', 'Glutathione Shields Your Collagen')]
