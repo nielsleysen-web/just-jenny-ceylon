@@ -26,8 +26,12 @@
   $$('.bd input').forEach(i=>i.onchange=()=>pick(+i.value));pick(2);
   if(!CHECKOUT)$('#atc').addEventListener('click',e=>e.preventDefault());
   // quote rotator under the button
-  const qs=$$('.qr-s');let q=0;const qg=i=>{q=(i+qs.length)%qs.length;qs.forEach((s,k)=>s.classList.toggle('on',k===q))};
-  $('.qa.l').onclick=()=>qg(q-1);$('.qa.r').onclick=()=>qg(q+1);
+  // quote slider under the button: 3 reviews, slides one by one, moves on by itself every 5 s (pauses on hover)
+  const qs=$$('.qr-s'),qt=$('.qr-tr');let q=0;const qg=i=>{q=(i+qs.length)%qs.length;qt.style.transform='translateX('+(-100*q)+'%)'};
+  $('.qa.l').onclick=()=>{qg(q-1);qr0()};$('.qa.r').onclick=()=>{qg(q+1);qr0()};
+  let qti=null,qh=false;const qr0=()=>{if(ED)return;clearInterval(qti);qti=setInterval(()=>{if(!qh)qg(q+1)},5000)};qr0();
+  $('.qr').addEventListener('mouseenter',()=>qh=true);$('.qr').addEventListener('mouseleave',()=>qh=false);
+  let qx=null;qt.addEventListener('touchstart',e=>qx=e.touches[0].clientX,{passive:true});qt.addEventListener('touchend',e=>{if(qx==null)return;const d=e.changedTouches[0].clientX-qx;if(Math.abs(d)>40){qg(q+(d<0?1:-1));qr0()}qx=null});
   // sliders with arrows
   function slider(track,item,p,n){if(!track)return;const step=()=>{const e=$(item,track);return e.offsetWidth+parseFloat(getComputedStyle(track).gap||0)};
     p.onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});n.onclick=()=>track.scrollBy({left:step(),behavior:'smooth'})}

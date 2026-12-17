@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 10
+V = 11
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -87,7 +87,7 @@ w(f'''<!doctype html>
     <div class="stk"><span class="dot"></span><span>In stock, ready to ship</span><svg class="bx" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.200v9.600L12 21l-8-4.200V7.200z M4 7.200l8 4.200 8-4.200 M12 11.400V21 M8 5.100l8 4.200" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"/></svg><p>FREE Shipping</p></div>
     <div class="pays atc-p">{PAY}</div>
     <div class="qr"><button class="qa l" aria-label="Previous">{CL}</button>
-      <div class="qr-v">''' + ''.join(f'<div class="qr-s{" on" if k == 0 else ""}">{im("av", f"av-{k + 1}")}<div><p>{t}</p><p class="qr-n"><span>{n}</span>{stars()}</p></div></div>' for k, (t, n) in enumerate(reviews[:3])) + f'''</div>
+      <div class="qr-v"><div class="qr-tr">''' + ''.join(f'<div class="qr-s{" on" if k == 0 else ""}">{im("av", f"av-{k + 1}")}<div><p>{t}</p><p class="qr-n"><span>{n}</span>{stars()}</p></div></div>' for k, (t, n) in enumerate(reviews[:3])) + f'''</div></div>
       <button class="qa r" aria-label="Next">{CR}</button></div>
     <div class="faq">''' + ''.join(f'<details><summary>{q}{TRI}</summary><div class="acc-c">{a}</div></details>' for q, a in faq) + f'''</div>
   </div>
