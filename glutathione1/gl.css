@@ -181,7 +181,7 @@ body.rm-lock{overflow:hidden}
 @media(min-width:750px){.rm{padding:40px}.rm-hd{padding:16px 24px}.rm-sc{padding:28px 24px 30px}.rm-g{columns:4;column-gap:18px}.rm-c{margin-bottom:18px}.rm-b{padding:18px 20px 20px}.rm-n{font-size:16px}.rm-q{font-size:15px}}
 @media(min-width:1100px){.rm-g{columns:5}}
 /* in the editor the popup shows as a block at the bottom so it can be edited */
-.ed .rm{display:block;position:static;background:var(--bg);padding:30px 18px}.ed .rm-bx{max-height:none;margin:0 auto}.ed .rm-x{display:none}.ed .rm-ed{display:block;font-weight:600;color:var(--dk)}
+.ed .rm{display:none!important}
 
 .pp .cur{font-style:normal}
 
@@ -202,3 +202,8 @@ h1,h2,.hw-o b,.rv-x{font-weight:600!important;letter-spacing:-.3px}
 .rv-t .nm{display:inline-block!important;vertical-align:middle}
 .vb{display:inline-block;width:16px;height:16px;vertical-align:middle;margin:12px 0 0 6px}
 .vtx{display:inline-block;vertical-align:middle;margin:12px 0 0 4px;font:500 12px/1 var(--f);font-style:normal;color:#3B82F6}
+
+/* popup cards are copies of the 6 review cards on the page */
+.rm-c .rv-ph{width:100%;margin:0;aspect-ratio:1}
+.rm-c .rm-b .stars{justify-content:flex-start;color:#F5B301}.rm-c .rm-b p{margin-top:8px;font-size:14px;line-height:1.55}
+.rm-c .nm{display:inline-block;margin-top:10px;font:600 13px/1 var(--f);color:#6B6466}

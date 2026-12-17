@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 20
+V = 21
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -126,9 +126,9 @@ w(f'''<!doctype html>
       <p>Individual results may vary. Consult your healthcare provider before starting any supplement, especially if you are pregnant, nursing, taking medication, or have a medical condition.</p></div></div>
 </div></footer>
 <div class="rm" id="rvModal" role="dialog" aria-modal="true" aria-label="Customer reviews"><div class="rm-bx">
-  <div class="rm-hd"><button type="button" class="rm-x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span class="rm-ed">Reviews popup (opens when you click the stars at the top)</span></div>
+  <div class="rm-hd"><button type="button" class="rm-x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
   <div class="rm-sc"><p class="rm-t">{stars('big')}<span>0,000 Reviews</span></p>
-    <div class="rm-g">''' + ''.join(f'<article class="rm-c">{im("rm-i", f"rv-{k}")}<div class="rm-b"><p class="rm-n"><b>Name S.</b>{VCK}<span>Verified</span></p>{stars("rm-s")}<p class="rm-q">{RVQ[k % len(RVQ)]}</p><div class="rm-p"><img src="{A}g-1.webp" alt=""><span>{BRAND} {NAME}</span></div></div></article>' for k in range(1, 11)) + f'''</div></div>
+    <div class="rm-g"></div></div>
 </div></div>
 <div class="sk" id="stk" aria-hidden="true"><div class="sk-in"><div class="sk-p"><img src="{A}g-1.webp" alt=""><span>{BRAND} {NAME} - Liposomal Liver &amp; Antioxidant Support</span></div><a class="sk-b" href="#atc">Add To cart</a></div></div>
 <script src="/glutathione1/gl.js?v={V}"></script>
