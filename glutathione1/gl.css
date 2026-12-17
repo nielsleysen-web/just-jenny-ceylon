@@ -202,5 +202,3 @@ h1,h2,.hw-o b,.rv-x{font-weight:600!important;letter-spacing:-.3px}
 .rv-t .nm{display:inline-block!important;vertical-align:middle}
 .vb{display:inline-block;width:16px;height:16px;vertical-align:middle;margin:12px 0 0 6px}
 .vtx{display:inline-block;vertical-align:middle;margin:12px 0 0 4px;font:500 12px/1 var(--f);font-style:normal;color:#3B82F6}
-.ed .rv-t{flex-wrap:wrap;overflow:visible}.ed .rv-t article{flex:0 0 calc(50% - 8px)}
-@media(min-width:750px){.ed .rv-t article{flex:0 0 calc(33.333% - 11px)}}
