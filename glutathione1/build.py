@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 36
+V = 37
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -35,7 +35,7 @@ faq = [('What makes these strips different from other glutathione supplements?',
        ("What if it doesn't work for me?", '<p>You are covered by our 90-day money-back guarantee. Email hello@justjennybeauty.com and we refund you. No return needed.</p>'),
        ("What's actually inside this formula and why does it work?", '<p>Liposomal L-glutathione (yeast extract), milk thistle extract powder and L-cysteine monohydrochloride. Glutathione is your body\'s master antioxidant, milk thistle is a traditional herb for the liver, and L-cysteine is what your body uses to make its own glutathione.†</p>'),
        ('Shipping Information', '<p>Every order ships within 1 to 2 business days. You get a tracking number the moment your order ships. Most customers have their order in 5 to 12 business days.</p>')]
-steps = [('STEP 01', 'MELT'), ('STEP 02', 'ABSORB'), ('STEP 03', 'RESTORE')]
+steps = [('STEP 01', 'The Strip Melts Against Your Cheek'), ('STEP 02', 'Vitamin C Builds New Collagen'), ('STEP 03', 'Glutathione Shields Your Collagen')]
 ingr = [('Liposomal Glutathione — The Master Antioxidant', "Your liver and your skin are under constant pressure from free radicals, alcohol, processed food and stress. Glutathione is the antioxidant your body uses to deal with that every single day. With age it runs lower, and that is when you start to feel it. Ours is liposomal: wrapped in tiny fat bubbles that protect it on the way in.†"),
         ('Milk Thistle — The Liver Protector', 'A traditional herb for the liver, used for centuries. Its active compound, silymarin, has been studied for decades for its role in supporting healthy liver function and protecting liver cells from everyday stress.†')]
 side = ["Supports your liver's natural detox†", "Delivers your body's master antioxidant†", 'Helps replenish your own glutathione with L-cysteine†', 'Melts on the tongue, no pills to swallow']
@@ -95,7 +95,7 @@ w(f'''<!doctype html>
 
 <section class="hw"><h2>How Does It Work?</h2>
   <div class="hw-w"><button class="hn l" aria-label="Previous">{AL}</button>
-    <div class="hw-t">''' + ''.join(f'<div class="hw-c">{im("hw-i", f"step-{k + 1}")}<span class="hw-o"><small>{a}</small><b>{b}</b></span></div>' for k, (a, b) in enumerate(steps)) + f'''</div>
+    <div class="hw-t">''' + ''.join(f'<div class="hw-c"><div class="hw-h"><small>{a}</small><b>{b}</b></div>{im("hw-i", f"step-{k + 1}")}</div>' for k, (a, b) in enumerate(steps)) + f'''</div>
     <button class="hn r" aria-label="Next">{AR}</button></div></section>
 
 <section class="th2"><div class="wrap th2-g">
