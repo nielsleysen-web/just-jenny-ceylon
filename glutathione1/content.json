@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-17T05:18:28.855Z",
+ "saved": "2026-12-17T05:36:45.781Z",
  "texts": [
   {
    "section": "",
@@ -113,6 +113,18 @@
    "path": "main>div>div:nth-of-type(2)>div:nth-of-type(8)>div>div>div:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(2)>span:nth-of-type(1)",
    "original": "Name S.",
    "new": "Christine W."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(4)>div>p",
+   "original": "The strips are made for daily use. If you take medication, are pregnant or nursing, or have a medical condition, check with your doctor before you start.",
+   "new": ""
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(5)>div>p",
+   "original": "We offer a 90-day money-back guarantee, no questions asked.\n\nWhile the vast majority of our customers notice significant reduction in shedding and visible regrowth, we understand every person's biology is different.\n\nIf you don't see a noticeable difference after 60 days of consistent use, simply contact our team for a full refund.",
+   "new": ""
   },
   {
    "section": "",
@@ -489,6 +501,24 @@
    "path": "#rvModal>div>div:nth-of-type(2)>div>article:nth-of-type(40)>div:nth-of-type(2)>div:nth-of-type(2)>span",
    "original": "Used: Just Jenny Glutathione Strips",
    "new": "Bought: Just Jenny Glutathione Strips"
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(2)>div>p",
+   "original": "",
+   "new": "Take 1 strip per day, preferably in the morning. Place it on your tongue and let it dissolve completely. Do not exceed the recommended daily amount. One box holds 30 strips: a full month."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(3)>div>p",
+   "original": "",
+   "new": "Most of our clients see their jowls firming and their skin looking more smooth within 1-2 weeks. For the best results we recommend to using it daily for the first 2 weeks."
+  },
+  {
+   "section": "",
+   "path": "main>div>div:nth-of-type(2)>div:nth-of-type(9)>details:nth-of-type(6)>div>p",
+   "original": "",
+   "new": "It's made with vitamin C, which supports the production of firm collagen fibers.\n\n\nAnd helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly \"melting.\"\n\n\nAnd glutathione, which binds to sugar residues before they can attach themselves to your collagen.\n\n\nIt also reactivates your skin cells' natural cleansing system.\n\n\nAs a result, it prevents glucose from re-attaching to your collagen fibers, ensuring they don’t become \"glued\" together."
   }
  ],
  "images": [
