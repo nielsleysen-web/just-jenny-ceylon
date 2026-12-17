@@ -9,7 +9,9 @@
   $('.ga.l').onclick=()=>show(cur-1);$('.ga.r').onclick=()=>show(cur+1);
   // batch dates relative to today ("December 17th")
   const ord=n=>n+(n%10==1&&n!=11?'st':n%10==2&&n!=12?'nd':n%10==3&&n!=13?'rd':'th');
-  $$('.bt-d').forEach(e=>{const d=new Date();d.setDate(d.getDate()+(+e.dataset.d));e.textContent=d.toLocaleDateString('en-US',{month:'long'})+' '+ord(d.getDate())});
+  // batch dates: 2 weeks ago, today, 11 days from now (set again after saved texts load, so they always stay current)
+  const dates=()=>$$('.bt-d').forEach(e=>{const d=new Date();d.setDate(d.getDate()+(+e.dataset.d));e.textContent=d.toLocaleDateString('en-US',{month:'long'})+' '+ord(d.getDate())});
+  dates();if(window.JJ_CONTENT&&JJ_CONTENT.ready)JJ_CONTENT.ready.then(()=>setTimeout(dates,50));
   // bundles (checkout link is set here once the glutathione checkout exists)
   const CHECKOUT=window.GL_CHECKOUT||'';
   function pick(v){$$('.bd').forEach(l=>l.classList.toggle('on',l.dataset.b==v));

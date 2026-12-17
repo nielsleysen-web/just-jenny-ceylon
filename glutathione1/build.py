@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 7
+V = 8
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -79,8 +79,8 @@ w(f'''<!doctype html>
     <p class="sub">Your liver isn't slowing down on its own. It's running low on the antioxidant it uses every single day.</p>
     <ul class="bl">''' + ''.join(f'<li>{CK}<p><b>{a}</b> {b}</p></li>' for a, b in bullets) + f'''</ul>
     <div class="bt"><p>We make our Glutathione Strips in small batches to keep every strip fresh.<br>Next batch ships:</p>
-      <div class="bt-r done"><span class="bt-d" data-d="-13"></span><span class="pill"><i style="width:100%"></i><em>(900 units) SOLD OUT</em></span></div>
-      <div class="bt-r now"><span class="bt-d" data-d="1"></span><span class="pill"><i style="width:65%"></i><em>(587 of 900) Reserved</em></span></div>
+      <div class="bt-r done"><span class="bt-d" data-d="-14"></span><span class="pill"><i style="width:100%"></i><em>(900 units) SOLD OUT</em></span></div>
+      <div class="bt-r now"><span class="bt-d" data-d="0"></span><span class="pill"><i style="width:65%"></i><em>(587 of 900) Reserved</em></span></div>
       <div class="bt-r"><span class="bt-d" data-d="11"></span><span class="pill"><em>Now Formulating</em></span></div></div>
     <div class="fs"><span>FINAL SUPERSAVINGS</span></div>
     <div class="bds">''' + ''.join(f'<label class="bd{" on" if b == 2 else ""}" data-b="{b}"><input type="radio" name="b" value="{b}"{" checked" if b == 2 else ""}><span class="pp">{pp} Per Pack</span><span class="rd"></span><span class="bn">{lab}</span><b class="bp">{tot}</b><s>{was}</s></label>' for b, pp, lab, tot, was in bundles) + f'''</div>
