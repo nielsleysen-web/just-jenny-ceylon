@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 46
+V = 47
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -112,10 +112,10 @@ w(f'''<!doctype html>
   <div class="rv-w"><button class="hn l" aria-label="Previous">{AL}</button><div class="rv-t">''' + ''.join(f'<article>{im("rv-ph", f"rvp-{k + 1}")}{stars()}<p>{t}</p><span class="nm">{n}</span>{VBLUE}<em class="vtx">Verified Buyer</em></article>' for k, (t, n) in enumerate(reviews)) + f'''</div><button class="hn r" aria-label="Next">{AR}</button></div>
 </div></section>
 
-<section class="gu"><div class="wrap"><h2>we guarantee you'll <em>feel</em> it working<br>- or it's on us</h2>
-  <p>If you don't feel more like yourself within the first few weeks... If your mornings aren't getting lighter and that heavy, sluggish feeling isn't starting to lift... If you don't notice your skin looking brighter and your energy finally holding up through the afternoon...</p>
+<section class="gu"><div class="wrap"><h2>We guarantee you'll <em>see</em> the difference – or it's on us</h2>
+  <p>If your jawline doesn't look more defined… if your cheeks still seem to sit lower than they used to… if you still catch yourself pulling your skin back in the mirror to see the face you remember…</p>
   <p><b>We'll refund every penny.</b></p>
-  <p>Because once you feel what happens when your body gets back the antioxidant it has been running low on, you will never go back to guessing why you feel tired, heavy and older than you should.</p></div></section>
+  <p>Because once you start seeing your own face looking back at you again, you'll stop hiding from photos and video calls, and start feeling like yourself.</p></div></section>
 
 <footer class="ft"><div class="wrap">
   <div class="ft-g"><div><span class="logo">just jenny</span></div><div><h3>Support</h3><a href="https://www.getjustjenny.com/pages/contact">Contact Us</a><a href="https://www.getjustjenny.com/pages/refund-policy">Refund Policy</a><a href="https://www.getjustjenny.com/pages/privacy-policy">Privacy Policy</a><a href="https://www.getjustjenny.com/pages/terms-of-service">Terms of Service</a></div>
