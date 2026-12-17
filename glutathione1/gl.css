@@ -224,3 +224,4 @@ h1,h2,.hw-o b,.rv-x{font-weight:600!important;letter-spacing:-.3px}
 
 .rm-n2{font:700 16px/1.2 var(--f)!important;margin:0 0 8px!important;color:var(--ink)}
 .rm-tx .rm-p span{font-size:12.5px}
+.rm-n2{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.rm-n2 .vck{width:15px;height:15px}.rm-n2 span{font:400 12.5px/1 var(--f)}
