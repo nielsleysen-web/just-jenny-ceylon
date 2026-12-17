@@ -7,7 +7,7 @@
     hide();let hn=0;const hi=setInterval(()=>{hide();if(++hn>16)clearInterval(hi)},300)}
   let th=$$('.th li'),main=$('#galMain');let cur=0;
   const sync=()=>{const b=th[cur].style.backgroundImage;if(main.style.backgroundImage!==b)main.style.backgroundImage=b};
-  function show(i){const vis=th.filter(t=>!t.classList.contains('ph-hide'));if(vis.length&&th[(i+th.length)%th.length].classList.contains('ph-hide')){const d=i>cur?1:-1;let k=i;for(let n=0;n<th.length;n++){k=(k+d+th.length)%th.length;if(!th[k].classList.contains('ph-hide'))break}i=k}cur=(i+th.length)%th.length;th.forEach((t,k)=>t.classList.toggle('on',k===cur));sync()}
+  function show(i){const vis=th.filter(t=>!t.classList.contains('ph-hide'));if(vis.length&&th[(i+th.length)%th.length].classList.contains('ph-hide')){const d=i>cur?1:-1;let k=i;for(let n=0;n<th.length;n++){k=(k+d+th.length)%th.length;if(!th[k].classList.contains('ph-hide'))break}i=k}cur=(i+th.length)%th.length;th.forEach((t,k)=>t.classList.toggle('on',k===cur));sync();const ul=$('.th'),t0=th[cur];if(ul&&t0)ul.scrollTo({left:t0.offsetLeft-ul.offsetLeft-(ul.clientWidth-t0.offsetWidth)/2,behavior:'smooth'})}
   th.forEach((t,i)=>t.addEventListener('click',()=>show(i)));setInterval(sync,500);
   $('.ga.l').onclick=()=>show(cur-1);$('.ga.r').onclick=()=>show(cur+1);
   // batch dates relative to today ("December 17th")
