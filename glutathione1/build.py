@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/glutathione1/assets/'
 NAME = 'Glutathione Strips'
 BRAND = 'Just Jenny'
-V = 39
+V = 40
 
 def im(cls, name): return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp)"></div>'
 STAR = '<svg viewBox="0 0 16 16"><path d="M8 1l2.100 4.500 4.900.6-3.600 3.400.9 4.900L8 12l-4.300 2.400.9-4.900L1 6.100l4.900-.6z" fill="currentColor"/></svg>'
@@ -28,7 +28,7 @@ bundles = [  # (data-b, per pack, label, total, compare) in the local currency; 
  (1, '29.95', 'Buy 1', '29.95', '59.95'),
  (2, '16.65', 'Buy 2 Get 1 Free', '49.95', '119.95'),
  (3, '15.99', 'Buy 3 Get 2 Free', '79.95', '159.95')]
-faq = [('What makes these strips different from other glutathione supplements?', '<p>Most glutathione comes as capsules or powder. Ours is a thin strip that melts on your tongue, with the glutathione in liposomal form: wrapped in tiny fat bubbles that protect it. It also contains milk thistle and L-cysteine.</p>'),
+faq = [('How does it work?', '<p>You place the strip against the inside of your cheek, where the ingredients are absorbed through the oral mucosa.</p><p>From there, the ingredients travel through your bloodstream directly to the collagen fibers in your face—reaching areas that a topical cream could never access.</p><p>The strip contains two key ingredients: vitamin C and glutathione.<br>Vitamin C supports the production of firm collagen fibers.</p><p>This helps reduce sagging along the jawline, restores firmness to your jowls, and stops your face from looking as though it is constantly "melting."</p><p>If you don’t take this step, your jawline will continue to sag, and your jowls will never regain their firmness.</p><p>Next, glutathione binds to sugar residues before they can attach themselves to your collagen.</p><p>It also reactivates your skin cells\' natural cleansing system.</p><p>As a result, it prevents glucose from re-attaching to your collagen fibers, ensuring they don’t become "glued" together.</p><p>This helps slow down the process that leads to sagging cheeks, loose jowls, or the appearance of a "melting" face.</p>'),
        ('How do I use it?', '<p>Take 1 strip per day, preferably in the morning. Place it on your tongue and let it dissolve completely. Do not exceed the recommended daily amount. One box holds 30 strips: a full month.</p>'),
        ('How fast will I see results?', '<p>Glutathione builds up with daily use. Give it at least 4 to 8 weeks of one strip a day. Results vary from person to person.</p>'),
        ('Is this safe for long-term use?', '<p>The strips are made for daily use. If you take medication, are pregnant or nursing, or have a medical condition, check with your doctor before you start.</p>'),
