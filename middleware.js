@@ -1,7 +1,7 @@
 // sageleaf.justjenny.com → de Sage Leaf-salespagina (map /sage) op de root van dat domein.
 // Alle andere domeinen (cannella.getjustjenny.com …) blijven ongewijzigd, behalve de oude cayenne-adressen
 // op cannella.getjustjenny.com: die sturen door naar cayenne.getjustjenny.com (één funnel in het dashboard).
-export const config = { matcher: ['/', '/gluthathione-1', '/gluthathione-1/', '/gluthathione-1/editor', '/gluthathione-1/editor/', '/glutathione-1', '/glutathione-1/', '/glutathione-1/editor', '/glutathione-1/editor/', '/2', '/2/', '/SmoothPatches', '/SmoothPatches/', '/smoothpatches', '/smoothpatches/', '/SmoothPatches/editor', '/SmoothPatches/editor/', '/smoothpatches/editor', '/smoothpatches/editor/', '/editor', '/editor/', '/listicle', '/listicle/', '/listicle/editor', '/listicle/editor/', '/listicle/sales', '/listicle/sales/', '/cayenne', '/cayenne/', '/cayenne/listicle', '/cayenne/listicle/', '/general', '/general/', '/general/editor', '/general/editor/', '/broad', '/broad/', '/broad/editor', '/broad/editor/'] };
+export const config = { matcher: ['/', '/gluthathione-1', '/gluthathione-1/', '/gluthathione-1/editor', '/gluthathione-1/editor/', '/glutathione-1', '/glutathione-1/', '/glutathione-1/editor', '/glutathione-1/editor/', '/2', '/2/', '/SmoothPatches', '/SmoothPatches/', '/smoothpatches', '/smoothpatches/', '/SmoothPatches/editor', '/SmoothPatches/editor/', '/smoothpatches/editor', '/smoothpatches/editor/', '/editor', '/editor/', '/listicle', '/listicle/', '/listicle/editor', '/listicle/editor/', '/listicle/sales', '/listicle/sales/', '/cayenne', '/cayenne/', '/cayenne/listicle', '/cayenne/listicle/', '/general', '/general/', '/general/editor', '/general/editor/', '/broad', '/broad/', '/broad/editor', '/broad/editor/', '/neurodrops-bloggen', '/neurodrops-bloggen/', '/neurodrops-bloggen/editor', '/neurodrops-bloggen/editor/'] };
 
 export default function middleware(request) {
   const url = new URL(request.url);
@@ -20,6 +20,7 @@ export default function middleware(request) {
   if (host.startsWith('try.justjennybeauty.')) {
     const q = url.pathname.replace(/\/$/, '');
     if (/^\/smoothpatches(\/editor)?$/i.test(q)) { url.pathname = '/smoothpatches/' + (/editor$/i.test(q) ? 'editor/' : ''); return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
+    if (/^\/neurodrops-bloggen(\/editor)?$/i.test(q)) { url.pathname = '/neurotone1/' + (/editor$/i.test(q) ? 'editor/' : ''); return new Response(null, { headers: { 'x-middleware-rewrite': url.toString() } }); }
     if (/^\/glu(t|th)athione-1(\/editor)?$/i.test(q)) { url.pathname = '/glutathione1/' + (/editor$/i.test(q) ? 'editor/' : ''); const cc = (request.headers.get('x-vercel-ip-country') || 'US').toUpperCase(); return new Response(null, { headers: { 'x-middleware-rewrite': url.toString(), 'set-cookie': 'jj_cc=' + cc + '; Path=/; Max-Age=86400; SameSite=Lax' } }); }
     return;
   }
