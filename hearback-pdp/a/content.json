@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T06:38:26.684Z",
+ "saved": "2026-12-18T06:59:07.218Z",
  "texts": [
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -277,6 +277,12 @@
    "key": ".ed-img#11",
    "label": "ed-img",
    "src": "assets/uploads/ed-img-11.webp?v=mxsm1fq5",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#1",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-1.webp?v=mxsn0rjp",
    "type": "image/webp"
   }
  ]
