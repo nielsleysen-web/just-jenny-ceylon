@@ -1,0 +1,77 @@
+/* DESIGN 3 · IMMERSIVE — grote foto's tot de rand, veel witruimte, dunne lijnen, geen kaders */
+.sec,.sec:nth-of-type(even){background:#fff;padding:84px 0;border-top:1px solid var(--line)}
+h1{font-size:50px;line-height:1.08;letter-spacing:-1.4px}
+h2{font-size:40px;line-height:1.1;letter-spacing:-1px}
+.ic{background:none!important;width:auto!important;height:auto!important}
+/* hero: foto vult de rechterhelft tot de rand van het scherm */
+.hero{padding:0;border-top:0;position:relative;overflow:hidden}
+.hero .g2{grid-template-columns:1fr 1fr;min-height:640px}
+.hero-t{padding:56px 0 64px}
+.hero-img{position:absolute;right:0;top:50%;transform:translateY(-50%);width:48vw;border-radius:0;aspect-ratio:886/831;box-shadow:none}
+.ib li{border-bottom:1px solid var(--line);padding:13px 0}
+.ib li:last-child{border-bottom:0}
+.hero .ctaw,.aid .ctaw,.how .ctaw{text-align:left}
+.guar{padding-left:0}
+.btn{border-radius:4px;padding:19px 44px;letter-spacing:1px}
+/* ENT: lijst zonder kaders, grote foto met quote ernaast */
+.nos{grid-template-columns:1fr 1fr;gap:0 24px}
+.nos li{flex-direction:row;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:11px 0;background:none!important;font-size:14px;color:var(--ink)}
+.doc-img{border-radius:0;aspect-ratio:4/5}
+.doc figcaption{margin:20px 0 0;box-shadow:none;border-left:3px solid var(--acc);border-radius:0;padding:4px 0 4px 18px;font-size:18px;font-style:italic}
+.doc figcaption b{font-style:normal;font-size:14px}
+/* first aid: foto tot de linkerrand */
+.aid .g2{grid-template-columns:1.05fr 1fr}
+.aid-img{border-radius:0;margin-left:calc((100vw - 1100px)/-2 - 24px);aspect-ratio:auto;height:100%;min-height:520px}
+.ir li{border-top:0;border-bottom:1px solid var(--line);padding:14px 0}
+/* how: tijdlijn */
+.steps{position:relative}
+.steps::before{content:"";position:absolute;left:18px;top:20px;bottom:30px;width:2px;background:var(--accs)}
+.steps li{position:relative;padding:14px 0}
+.steps .n{background:#fff;border:2px solid var(--acc);color:var(--acc)}
+.how-img{border-radius:0;aspect-ratio:4/5;margin-right:calc((100vw - 1100px)/-2 - 24px)}
+/* effective: grote brede foto, features in 4 kolommen eronder */
+.eff-g{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"im im im im" "f1 f2 f3 f4" "ct ct ct ct";gap:34px 30px}
+.eff-img{aspect-ratio:21/9;border-radius:0}
+.ft{text-align:left;border-top:2px solid var(--ink);padding-top:16px}
+.ci{width:auto;height:auto;background:none;margin-bottom:8px;justify-content:flex-start}
+/* ingrediënten: ronde foto's */
+.ing-g{gap:22px}
+.ingc{text-align:center}
+.ing-img{border-radius:50%;aspect-ratio:1/1}
+.all{border-top:1px solid var(--line)}
+/* reviews: minimal, foto bovenaan, geen kaders */
+.rv{border:0;background:none!important;text-align:left;border-radius:0}
+.rv-img{border-radius:0;aspect-ratio:1/1}
+.rv-b{padding:18px 0 0}
+/* aanbod: lichtblauwe band over de volle breedte */
+.max{background:var(--accs)!important}
+.offer{border:0;background:transparent;padding:10px 0}
+.of-t{text-align:left}.chk{display:block}
+.max .ctaw{text-align:left}
+/* garantie & faq: lijnen */
+.q{border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;background:none!important;padding:0}
+.q summary{font-size:18px;padding:22px 0}
+/* bundels: strak, zonder schaduw */
+.bd{border-radius:4px;box-shadow:none!important;border:1px solid var(--line)}
+.bd.best{border:2px solid #c9a227}
+.bd.b5{border:2px solid #6b3f22}
+.atc{border-radius:4px}
+@media (max-width:1150px){.aid-img{margin-left:-24px}.how-img{margin-right:-24px}}
+@media (max-width:860px){
+  .sec,.sec:nth-of-type(even){padding:54px 0}
+  h1{font-size:34px;line-height:1.12;letter-spacing:-.8px}
+  h2{font-size:30px}
+  .hero .g2{display:flex;flex-direction:column;min-height:0}
+  .hero-img{position:static;transform:none;width:auto;align-self:stretch;aspect-ratio:886/831;margin:10px -20px 0}
+  .d-c .hero{padding:0 0 0!important}
+  .hero-t{padding:28px 0 8px}
+  .aid-img,.how-img{margin:0 -20px;min-height:0;aspect-ratio:774/557;height:auto}
+  .how-img{aspect-ratio:1/1}
+  .doc-img{margin:0 -20px}
+  .eff-g{grid-template-columns:1fr;grid-template-areas:none}
+  .eff-img{margin:0 -20px;aspect-ratio:1/1}
+  .ing-g{grid-template-columns:1fr 1fr 1fr;gap:14px}
+  .ingc h3{font-size:13px}.ingc p{font-size:11.5px}
+  .btn{width:100%}
+  .rv-img{aspect-ratio:4/3}
+}

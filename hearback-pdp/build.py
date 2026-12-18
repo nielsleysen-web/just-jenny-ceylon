@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 2
+V = 6
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -173,19 +173,18 @@ html = f'''
 </div></footer>
 '''
 
-FONTS = {
- 'a': 'family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700',
- 'b': 'family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700',
- 'c': 'family=Plus+Jakarta+Sans:wght@400;500;600;700;800',
-}
-NAMES = {'a': 'A · Clean klinisch', 'b': 'B · Warm premium', 'c': 'C · Bold modern'}
+F = 'family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@600;700;800'
+FONTS = {'a': F, 'b': F, 'c': F}
+NAMES = {'a': '1 · Editorial', 'b': '2 · Kaarten', 'c': '3 · Immersive'}
+EXTRA = {'a': '', 'b': '<link rel="stylesheet" href="/hearback-pdp/d2.css?v={V}">', 'c': '<link rel="stylesheet" href="/hearback-pdp/d3.css?v={V}">'}
 for t in 'abc':
     page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NeuroTone™ | Design {NAMES[t]}</title><meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?{FONTS[t]}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/hearback-pdp/pdp.css?v={V}">
-</head><body class="t-{t}">{html}</body></html>'''
+{EXTRA[t].format(V=V)}
+</head><body class="t-a d-{t}">{html}</body></html>'''
     os.makedirs(D + t, exist_ok=True)
     open(D + t + '/index.html', 'w').write(page)
 print('ok')
