@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T09:26:31.354Z",
+ "saved": "2026-12-18T09:30:53.467Z",
  "texts": [
   {
    "section": "Ear Care Drops stops the constant ringing without ",
@@ -204,6 +204,12 @@
    "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>p",
    "original": "Without expensive hearing aids or monotonous background noise!",
    "new": "Without expensive hearing aids or monotonous white noise devices!"
+  },
+  {
+   "section": "You're not alone. Real reviews from people like yo",
+   "path": "section:nth-of-type(7)>div>h2",
+   "original": "You're not alone. Authentic reviews from people like you.",
+   "new": "You're not alone. Real reviews from people like you."
   }
  ],
  "images": [
