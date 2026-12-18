@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 27
+V = 28
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -50,10 +50,10 @@ def noicon(t):
 faq = ['Does it really work for tinnitus?','How quickly do I notice results?','Is it safe?','Are there any side effects?',"Does it work even if I've had tinnitus for several years?",'Can I use it in conjunction with my current treatment?','Can it come back if I stop using it?',"What if it doesn't work for me?"]
 ings = [('ing1','Astragalus','Cellular repair in the ears'),('ing2','Glycerine','Sound transmission'),('ing3','Norwegian Angelica','Relaxation of the eardrum'),('ing4','Safflower','Blood circulation in the ears'),('ing5','Chamomile','Anti-inflammatory'),('ing6','Vitamin E','Antioxidant protection')]
 # (key, label, title, total, was, save, per, badge, img)
-bundles = [('5','DISCOUNT','5x NeuroTone™','€59.95','€300.00','€240.05','€11.99','b5'),
-           ('3','BEST SELLER','3x NeuroTone™','€49.95','€180.00','€130.05','€16.65','b3'),
-           ('2','DISCOUNT','2x NeuroTone™','€39.95','€120.00','€80.05','€19.97','b2'),
-           ('1','DISCOUNT','1x NeuroTone™','€29.95','€60.00','€30.05','€29.95','b1')]
+bundles = [('5','DISCOUNT','5x Ear Care Drops™','€59.95','€300.00','€240.05','€11.99','b5'),
+           ('3','BEST SELLER','3x Ear Care Drops™','€49.95','€180.00','€130.05','€16.65','b3'),
+           ('2','DISCOUNT','2x Ear Care Drops™','€39.95','€120.00','€80.05','€19.97','b2'),
+           ('1','DISCOUNT','1x Ear Care Drops™','€29.95','€60.00','€30.05','€29.95','b1')]
 STARS = '<span class="tp">' + ''.join('<i>★</i>' for _ in range(5)) + '</span>'
 
 def review(n):
@@ -73,18 +73,18 @@ html = f'''
 <section class="sec hero"><div class="in g2">
   <div class="hero-t">
     <div class="rate">{STARS}<span>[rating] out of 5 | [number] reviews</span></div>
-    <h1>NeuroTone™ stops constant noise in your ears without background music to mask it and restores hair cells in less than 4 days</h1>
+    <h1>Ear Care Drops™ stops constant noise in your ears without background music to mask it and restores hair cells in less than 4 days</h1>
     <p class="sub">Without expensive hearing aids or monotonous background noise!</p>
     <ul class="ib">{''.join(f'<li><span class="ic">{I[i]}</span>{t}</li>' for i,t in bullets)}</ul>
     <div class="ctaw">{CTA}<p class="guar">100% risk-free money back guarantee</p></div>
   </div>
-  {img('hero','hero-img','NeuroTone Drops')}
+  {img('hero','hero-img','Ear Care Drops')}
 </div></section>
 
 <section class="sec ent"><div class="in g2">
   <div>
     <h2>Recommended by ENT specialists. Tested by laboratory experts.</h2>
-    <p>NeuroTone Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.</p>
+    <p>Ear Care Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.</p>
     <p>Even today we continue to optimize the product in collaboration with dermatologists and laboratories.</p>
     <ul class="nos">{''.join(f'<li><span class="ic sm">{noicon(t)}</span>{t}</li>' for t in nos)}</ul>
   </div>
@@ -117,12 +117,12 @@ html = f'''
     </ol>
     <div class="ctaw">{CTA}</div>
   </div>
-  {img('bottle','how-img','NeuroTone Drops in hand')}
+  {img('bottle','how-img','Ear Care Drops in hand')}
 </div></section>
 
 <section class="sec eff"><div class="in">
   <h2 class="c">Effective against tinnitus in all stages</h2>
-  <p class="c lead">NeuroTone Drops™ contains a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore hair cells – but also protect the ear from high-pitched sounds.</p>
+  <p class="c lead">Ear Care Drops™ contains a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore hair cells – but also protect the ear from high-pitched sounds.</p>
   <div class="eff-g">
     <div class="ft f1"><span class="ic ci">{I['flask']}</span><h3>It acts at the cellular level</h3><p>The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and effectively repairs them.</p></div>
     <div class="ft f2"><span class="ic ci">{I['award']}</span><h3>No steroids or chemicals</h3><p>It contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects.</p></div>
@@ -151,12 +151,12 @@ html = f'''
   <h2 class="c">Maximum support against tinnitus</h2>
   <p class="c lead">The solution is here!</p>
   <div class="offer">
-    {img('offer','of-img','NeuroTone Drops')}
+    {img('offer','of-img','Ear Care Drops')}
     <div class="of-t">
       <h3>Special offer ongoing!</h3>
-      <p>Try NeuroTone Drops™ now completely <u>risk-free</u> – at a truly affordable price!</p>
+      <p>Try Ear Care Drops™ now completely <u>risk-free</u> – at a truly affordable price!</p>
       <p class="buy"><u>Buy now and receive:</u></p>
-      <ul class="chk"><li><span class="ck">{I['check']}</span><span><b>50% Off</b> – NeuroTone™</span></li><li><span class="ck">{I['check']}</span><b>90-day money back guarantee</b></li><li><span class="ck">{I['check']}</span><b>Free international shipping</b></li></ul>
+      <ul class="chk"><li><span class="ck">{I['check']}</span><span><b>50% Off</b> – Ear Care Drops™</span></li><li><span class="ck">{I['check']}</span><b>90-day money back guarantee</b></li><li><span class="ck">{I['check']}</span><b>Free international shipping</b></li></ul>
       <div class="ctaw">{CTA}</div>
       <p class="end">The stock clearance sale ends today at 11:59 PM.</p>
     </div>
@@ -188,7 +188,7 @@ NAMES = {'a': '1 · Editorial', 'b': '2 · Kaarten', 'c': '3 · Immersive'}
 EXTRA = {'a': '', 'b': '<link rel="stylesheet" href="/hearback-pdp/d2.css?v={V}">', 'c': '<link rel="stylesheet" href="/hearback-pdp/d3.css?v={V}">'}
 for t in 'abc':
     page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NeuroTone™ | Design {NAMES[t]}</title><meta name="robots" content="noindex">
+<title>Ear Care Drops™ | Design {NAMES[t]}</title><meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?{FONTS[t]}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/hearback-pdp/pdp.css?v={V}">
@@ -198,9 +198,9 @@ for t in 'abc':
     if t != 'a':
         open(D + t + '/index.html', 'w').write(page); continue
     # live versie (/Hearback) + editor (/Hearback/editor)
-    page = page.replace('<title>NeuroTone™ | Design 1 · Editorial</title>', '<title>Ear Care Drops™</title>')
+    page = page.replace('<title>Ear Care Drops™ | Design 1 · Editorial</title>', '<title>Ear Care Drops™</title>')
     PX = ("<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');"
-          "document.addEventListener('DOMContentLoaded',function(){if(window.JJ_EDITOR)return;window.JJ_PX=true;fbq('init',location.hostname.slice(-19)==='justjennybeauty.com'?'595625809809184':'2040844393290901');fbq('track','PageView');fbq('track','ViewContent',{content_type:'product',content_name:'HearBack Drops'})});</script>\n")
+          "document.addEventListener('DOMContentLoaded',function(){if(window.JJ_EDITOR)return;window.JJ_PX=true;fbq('init',location.hostname.slice(-19)==='justjennybeauty.com'?'595625809809184':'2040844393290901');fbq('track','PageView');fbq('track','ViewContent',{content_type:'product',content_name:'Ear Care Drops'})});</script>\n")
     CFG = 'window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img";window.JJ_BG_SEL=".no-bg";window.JJ_CONTENT_URL="/hearback-pdp/a/content.json";window.JJ_ASSET_BASE="/hearback-pdp/a/";'
     LIVE = f'<script>{CFG}</script>\n<script defer src="/apply-content.js?v=sg3"></script>\n' + PX
     ED = (f'<script>{CFG}window.JJ_NO_APPLY=true;window.JJ_REPO_PREFIX="hearback-pdp/a/";window.JJ_LIVE_URL=location.origin+"/Hearback";window.JJ_READY_SEL=".bun";window.JJ_EDITOR=true;document.documentElement.classList.add("ed");</script>\n'
