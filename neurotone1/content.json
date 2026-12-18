@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T03:07:11.045Z",
+ "saved": "2026-12-18T03:11:29.492Z",
  "texts": [
   {
    "section": "",
@@ -148,8 +148,8 @@
   {
    "section": "",
    "path": "div>main>h2:nth-of-type(2)",
-   "original": "Errore 1: Sottovalutare quanto sia in realtà grave il problema",
-   "new": "Mistake #11: Underestimating how serious the problem actually is"
+   "original": "Mistake #11: Underestimating how serious the problem actually is",
+   "new": "Mistake #1: Underestimating how serious the problem actually is"
   },
   {
    "section": "",
@@ -210,6 +210,30 @@
    "path": "div>main>p:nth-of-type(29)",
    "original": "In questa fase, i mascheratori acustici o gli apparecchi acustici solitamente non aiutano più.",
    "new": "At this stage, background noise or hearing aids usually no longer help."
+  },
+  {
+   "section": "",
+   "path": "div>main>h2:nth-of-type(4)",
+   "original": "Esiste una soluzione?",
+   "new": "Is there a solution?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(30)",
+   "original": "Per quanto riguarda il trattamento, NeuroTone Gocce™ è considerato una delle soluzioni più efficaci sul mercato.",
+   "new": "When it comes to treatment, The HearBack Drops™ are considered one of the most effective solutions on the market."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(31)",
+   "original": "Si tratta di gocce auricolari che contengono Astragalo e glicerina.",
+   "new": "These are ear drops that contain astragalus and glycerin."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(32)",
+   "original": "Aiutano il timpano ad attenuare le onde sonore intense, dando così alle cellule ciliate lo spazio per recuperare.",
+   "new": "They help the eardrum dampen intense sound waves, thereby giving the hair cells room to recover."
   }
  ],
  "images": []
