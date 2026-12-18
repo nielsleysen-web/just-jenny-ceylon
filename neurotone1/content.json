@@ -1,1 +1,114 @@
-{}
+{
+ "saved": "2026-12-18T02:58:23.124Z",
+ "texts": [
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(1)",
+   "original": "Home > Salute > Acufene",
+   "new": "Home > Health > Tinnitus"
+  },
+  {
+   "section": "",
+   "path": "div>main>h1",
+   "original": "L'acufene non dipende solo dall'invecchiamento o da danni all'udito. Un nuovo studio condotto su 95.000 australiani dimostra la stessa cosa. Dipende da...",
+   "new": "Tinnitus is not solely due to aging or hearing damage. A new study involving 95,000 Australians shows this to be the case. It depends on..."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(2)",
+   "original": "11 luglio 2026 – Nome Cognome, professione",
+   "new": "Dec 11, 2026 – Dr. Jeremy Mcmahon, Otolaryngologist"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(1)",
+   "original": "Uno dei disturbi più frustranti che tu possa vivere...",
+   "new": "One of the most frustrating conditions you could ever experience..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(2)",
+   "original": "Sei a letto e cerchi di rilassarti...",
+   "new": "You’re in bed, trying to relax..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(3)",
+   "original": "Ma quel fischio acuto non si ferma, nemmeno per un secondo.",
+   "new": "But that high-pitched ringing won’t stop."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(4)",
+   "original": "Ti impedisce di dormire, la concentrazione svanisce e ogni giorno pesa di più.",
+   "new": "It keeps you from sleeping and makes it impossible to focus."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(5)",
+   "original": "Provi a ignorarlo, ma è sempre lì.",
+   "new": "You try to ignore it, but it’s always there."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(6)",
+   "original": "Persino di notte, quando pensi di poterti finalmente riposare.",
+   "new": "Even at night, when you think you might finally get some rest."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(7)",
+   "original": "E lo stress peggiora solo le cose.",
+   "new": "And stress make it worse."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(8)",
+   "original": "Ti fa impazzire.",
+   "new": "It drives you crazy."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(9)",
+   "original": "E le persone intorno a te spesso non capiscono...",
+   "new": "And the people around you often just don’t understand..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(10)",
+   "original": "\"Hai provato ad addormentarti con un po' di musica di sottofondo?\"",
+   "new": "\"Have you tried falling asleep with some background music?\""
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(11)",
+   "original": "\"Forse dovresti prendere un apparecchio acustico?\"",
+   "new": "\"Maybe you should get a hearing aid?\""
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(12)",
+   "original": "Le settimane passano, e senti di riuscire a malapena a seguire anche una sola conversazione...",
+   "new": "Weeks go by, and you find you can barely follow even a single conversation..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(13)",
+   "original": "Provi tantissime soluzioni... ma niente sembra funzionare.",
+   "new": "You try countless solutions... but nothing seems to work."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(14)",
+   "original": "Ma cosa succederebbe se potessi curare tutto questo a casa – con una semplice routine serale?",
+   "new": "But what if you could address all of this at home, with a simple evening routine?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(15)",
+   "original": "Perché uno studio condotto su 95.000 australiani ha dimostrato che...",
+   "new": "Because a study involving 95,000 Australians has shown that..."
+  }
+ ],
+ "images": []
+}
