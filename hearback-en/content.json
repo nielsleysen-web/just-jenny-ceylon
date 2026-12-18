@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T03:52:06.070Z",
+ "saved": "2026-12-18T03:53:43.993Z",
  "texts": [
   {
    "section": "",
@@ -168,6 +168,42 @@
    "path": "div:nth-of-type(1)>main>section>div:nth-of-type(12)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
    "original": "0",
    "new": "4"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(5)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Ines Villa"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(5)>div:nth-of-type(2)>p",
+   "original": "Comment text 4",
+   "new": "Hi Doctor. Fantastic! My tinnitus has improved a lot. I can barely hear the ringing anymore."
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(6)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Giovanna Serena"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(6)>div:nth-of-type(2)>p",
+   "original": "Comment text 5",
+   "new": "My husband has been using these drops for about 4 days and is really thrilled with the results. His whistling is already much quieter"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(7)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Elisa Mancini"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(7)>div:nth-of-type(2)>p",
+   "original": "Comment text 6",
+   "new": "Did you buy one? How long does it take to receive it?"
   }
  ],
  "images": []
