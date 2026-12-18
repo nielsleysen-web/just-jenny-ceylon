@@ -2,13 +2,13 @@
  "saved": "2026-12-18T05:58:54.130Z",
  "texts": [
   {
-   "section": "HearBack Drops™ stops the constant ringing without",
+   "section": "Ear Care Drops™ stops the constant ringing without",
    "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>h1",
    "original": "NeuroTone™ stops the constant ringing without masking background music and restores hair cells in less than 4 days",
    "new": "Ear Care Drops™ stops the constant ringing without masking background music and restores hair cells in less than 4 days"
   },
   {
-   "section": "HearBack Drops™ stops the constant ringing without",
+   "section": "Ear Care Drops™ stops the constant ringing without",
    "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)",
    "original": "4.8 out of 5 | [number] reviews",
    "new": "4.8 out of 5 | 4.282 reviews"
@@ -18,7 +18,7 @@
    "path": "section:nth-of-type(2)>div>div>p:nth-of-type(1)",
    "original": "NeuroTone Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
    "new": "Ear Care Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
-   "html": "HearBack Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world."
+   "html": "Ear Care Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world."
   },
   {
    "section": "Recommended by ENT specialists. Tested by laborato",
@@ -178,7 +178,7 @@
    "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span:nth-of-type(2)",
    "original": "50% Off – NeuroTone™",
    "new": "50% Off – Ear Care Drops™",
-   "html": "<b>50% Off</b> – HearBack Drops™"
+   "html": "<b>50% Off</b> – Ear Care Drops™"
   },
   {
    "section": "Frequently Asked Questions",
