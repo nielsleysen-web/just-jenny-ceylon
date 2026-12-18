@@ -20,7 +20,7 @@ CFG = ('window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img";window.JJ_BG_SEL=".
 HEAD = f'''<style>
 /* alleen in de bewerker */
 .ec-edit .ec-zone{{display:flex!important;align-items:center;justify-content:center;min-height:84px;border:2px dashed #8C949A;background:#F7F8F9 center/cover no-repeat;color:#5E676D;font-size:13px;font-weight:600;cursor:pointer}}
-.ec-edit .ec-zone:not(.has-img):before{{content:"＋ Sleep hier een foto (of klik)"}}
+.ec-edit .ec-zone:not(.has-img):before{{content:"Nieuwe foto"}}
 .ec-edit .ec-zone.has-img{{border-style:solid}}
 .ec-edit .ec-txt{{display:block!important;min-height:22px;border:1px dashed #C3C8CC;border-radius:8px;padding:8px}}
 .ec-edit .ec-txt.ec-ph{{color:#9AA1A7;font-style:italic}}
