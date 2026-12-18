@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T02:58:23.124Z",
+ "saved": "2026-12-18T03:06:43.404Z",
  "texts": [
   {
    "section": "",
@@ -108,6 +108,108 @@
    "path": "div>main>p:nth-of-type(15)",
    "original": "Perché uno studio condotto su 95.000 australiani ha dimostrato che...",
    "new": "Because a study involving 95,000 Australians has shown that..."
+  },
+  {
+   "section": "",
+   "path": "div>main>h2:nth-of-type(1)",
+   "original": "La vera ragione per cui sviluppiamo l'acufene è che...",
+   "new": "The real reason why we develop tinnitus is that..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(16)",
+   "original": "Quando invecchiamo, ci esponiamo a diversi livelli di rumore o ascoltiamo spesso musica in cuffia, le cellule ciliate sensibili nel nostro orecchio interno si danneggiano.",
+   "new": "As we age, are exposed to varying levels of noise, or frequently listen to music through headphones, the sensitive hair cells in our inner ear become damaged."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(17)",
+   "original": "Queste cellule sono fondamentali perché trasformano le onde sonore in segnali che il cervello può comprendere.",
+   "new": "These cells are essential because they transform sound waves into signals that the brain can understand."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(18)",
+   "original": "Ma quando le cellule ciliate sono danneggiate, non riescono più a trasformare correttamente tutte le onde sonore.",
+   "new": "But when the hair cells are damaged, they can no longer correctly process all sound waves."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(19)",
+   "original": "Invece, inviano segnali errati al cervello – percepiti come fischi acuti e persistenti.",
+   "new": "Instead, they send incorrect signals to the brain, perceived as high-pitched, persistent whistling sounds."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(20)",
+   "original": "Il risultato? Un fischio costante nelle orecchie.",
+   "new": "The result? A constant ringing in the ears."
+  },
+  {
+   "section": "",
+   "path": "div>main>h2:nth-of-type(2)",
+   "original": "Errore 1: Sottovalutare quanto sia in realtà grave il problema",
+   "new": "Mistake #11: Underestimating how serious the problem actually is"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(21)",
+   "original": "Molte persone all'inizio non considerano l'acufene come qualcosa di pericoloso e scelgono quindi di non fare nulla al riguardo.",
+   "new": "Many people initially do not recognize the high pitched sound as tinnitus, and therefore ignore it."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(22)",
+   "original": "Spesso inizia con un suono debole e costante nelle orecchie che si cerca di ignorare.",
+   "new": "It often begins with a faint, constant sound in the ears that they try to ignore."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(23)",
+   "original": "Ma se non si affronta il problema, il fischio può gradualmente diventare più forte e più invadente – fino a rendere difficile persino sostenere una normale conversazione.",
+   "new": "But if the problem is not addressed, the whistling can gradually become louder and more intrusive, to the point where even holding a normal conversation becomes difficult."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(24)",
+   "original": "Nel peggiore dei casi, l'unica soluzione può diventare un intervento chirurgico in cui viene reciso il nervo acustico, che blocca completamente il suono proveniente dall'orecchio.",
+   "new": "In the worst-case scenario, the only solution may be a surgical procedure in which the auditory nerve is severed, completely blocking sound from the ear."
+  },
+  {
+   "section": "",
+   "path": "div>main>h2:nth-of-type(3)",
+   "original": "Errore 2: Trattamenti inefficaci in una fase più avanzata",
+   "new": "Mistake #2: Ineffective treatments at an advanced stage"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(25)",
+   "original": "I medici prescrivono spesso la \"lista standard\" di soluzioni contro l'acufene – ma la verità è che 9 su 10 alleviano solo i sintomi iniziali.",
+   "new": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only alleviate the initial symptoms."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(26)",
+   "original": "I trattamenti davvero efficaci vengono prescritti raramente. Perché se tutti guarissero davvero, dove starebbe allora il profitto?",
+   "new": "Truly effective treatments are rarely prescribed. Because if everyone were to truly recover, where would the profit be then?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(27)",
+   "original": "Se senti costantemente un fischio acuto nelle orecchie, fatichi ad addormentarti a causa del suono o perdi la concentrazione...",
+   "new": "If you constantly hear a high-pitched ringing in your ears, struggle to fall asleep because of the sound, or find it hard to concentrate..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(28)",
+   "original": "Allora significa che le cellule ciliate sono già gravemente danneggiate – e che non c'è più tempo da perdere.",
+   "new": "That means the hair cells are already severely damaged, and there is no more time to lose."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(29)",
+   "original": "In questa fase, i mascheratori acustici o gli apparecchi acustici solitamente non aiutano più.",
+   "new": "At this stage, background noise or hearing aids usually no longer help."
   }
  ],
  "images": []
