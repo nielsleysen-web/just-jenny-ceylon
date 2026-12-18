@@ -5,7 +5,7 @@
    "section": "HearBack Drops™ stops the constant ringing without",
    "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>h1",
    "original": "NeuroTone™ stops the constant ringing without masking background music and restores hair cells in less than 4 days",
-   "new": "HearBack Drops™ stops the constant ringing without masking background music and restores hair cells in less than 4 days"
+   "new": "Ear Care Drops™ stops the constant ringing without masking background music and restores hair cells in less than 4 days"
   },
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -17,7 +17,7 @@
    "section": "Recommended by ENT specialists. Tested by laborato",
    "path": "section:nth-of-type(2)>div>div>p:nth-of-type(1)",
    "original": "NeuroTone Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
-   "new": "HearBack Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
+   "new": "Ear Care Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
    "html": "HearBack Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world."
   },
   {
@@ -90,7 +90,7 @@
    "section": "Effective against tinnitus in all stages",
    "path": "section:nth-of-type(5)>div>p",
    "original": "NeuroTone Drops™ contains a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore hair cells – but also protect the ear from high-pitched sounds.",
-   "new": "HearBack Drops™ contain a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore the hair cells – but also protect the ear from high-pitched sounds."
+   "new": "Ear Care Drops™ contain a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore the hair cells – but also protect the ear from high-pitched sounds."
   },
   {
    "section": "Effective against tinnitus in all stages",
@@ -171,13 +171,13 @@
    "section": "Maximum support against tinnitus",
    "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>p:nth-of-type(1)",
    "original": "Try NeuroTone Drops™ now completely risk-free – at a truly affordable price!",
-   "new": "Try HearBack Drops™ now completely risk-free – at a affordable price!"
+   "new": "Try Ear Care Drops™ now completely risk-free – at a affordable price!"
   },
   {
    "section": "Maximum support against tinnitus",
    "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span:nth-of-type(2)",
    "original": "50% Off – NeuroTone™",
-   "new": "50% Off – HearBack Drops™",
+   "new": "50% Off – Ear Care Drops™",
    "html": "<b>50% Off</b> – HearBack Drops™"
   },
   {
