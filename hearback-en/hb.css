@@ -110,3 +110,6 @@ html.ed .stk{display:none}
 .cm-v.on svg{transform:rotate(180deg)}
 .cm.rp{display:none}.cm.rp.open{display:flex}
 html.ed .cm.rp{display:flex}
+.logo-img{height:40px;width:auto;background-size:contain;background-repeat:no-repeat;background-position:left center;border-radius:4px}
+.av{background-size:cover;background-position:center}
+@media (max-width:900px){.logo-img{height:34px}}

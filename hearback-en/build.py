@@ -3,7 +3,7 @@
 import os, json, html
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-en/assets/'
-V = 2
+V = 3
 PDP = 'https://shop.getjustjenny.com/Hearback'
 T = json.load(open(D + 'source_texts.json'))
 def t(path): return html.escape(T[path], quote=False)
@@ -45,7 +45,7 @@ COMMENTS = ('<section class="cms"><h3 class="cms-h">Comments</h3><div class="cms
 article = f'''
 <div class="crumb">{t('div>main>div:nth-of-type(1)')}</div>
 <h1>{t('div>main>h1')}</h1>
-<div class="by"><div class="av" aria-hidden="true"></div><div><div class="by-n">[Author name, title]</div><div class="by-d">Dec 11, 2026 · 4 min read</div></div></div>
+<div class="by"><div class="av ed-img" style="background-image:url({A}author.webp)"></div><div><div class="by-n">[Author name, title]</div><div class="by-d">Dec 11, 2026 · 4 min read</div></div></div>
 {im('hero', '1176/688', 'art-img')}
 <p class="lead">{html.escape(p(1), quote=False)}</p>
 {P(2,3,4,5,6,7,8,9,10,11,12,13,14,15)}
@@ -125,7 +125,7 @@ src = f'''<!DOCTYPE html>
 <link rel="stylesheet" href="/hearback-en/hb.css?v={V}">
 <script>!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');document.addEventListener('DOMContentLoaded',function(){{if(window.JJ_EDITOR)return;window.JJ_PX=true;fbq('init',location.hostname.slice(-19)==='justjennybeauty.com'?'595625809809184':'2040844393290901');fbq('track','PageView');fbq('track','ViewContent',{{content_type:'product',content_name:'HearBack Drops',currency:'USD'}})}});</script>
 </head><body>
-<header class="mast"><div class="mast-in"><div class="logo">Health <span>&amp;</span> Wellness</div><div class="sec">Hearing</div></div><div class="prog"><i id="prog"></i></div></header>
+<header class="mast"><div class="mast-in"><div class="logo"><div class="ed-img logo-img" style="background-image:url({A}logo.webp);aspect-ratio:309/120"></div></div><div class="sec">Hearing</div></div><div class="prog"><i id="prog"></i></div></header>
 <div class="wrap"><main class="art">{article}</main>{side}</div>
 {sticky}
 <script>function jjRep(e){{e.classList.toggle('on');var n=e.closest('.cm').nextElementSibling;if(n)n.classList.toggle('open')}}(function(){{var b=document.getElementById('prog'),s=document.getElementById('stk'),pc=document.querySelector('.pcard');function f(){{var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';if(s&&pc){{var r=pc.getBoundingClientRect();s.classList.toggle('on',r.top<window.innerHeight*0.2)}}}}addEventListener('scroll',f,{{passive:true}});f()}})();</script>
