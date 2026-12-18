@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T09:12:30.613Z",
+ "saved": "2026-12-18T09:13:47.949Z",
  "texts": [
   {
    "section": "",
@@ -283,6 +283,24 @@
    "path": "div>main>h1",
    "original": "Tinnitus is not solely due to aging or hearing damage. A new study involving 95,000 Australians shows that the real reason is this...",
    "new": "Tinnitus isn't caused by aging or hearing damage alone. A new study involving over 95,000 Australians reveals that this is caused by..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(7)",
+   "original": "And stress make it worse.",
+   "new": "And stress makes it worse."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(12)",
+   "original": "Weeks go by, and you find you can barely follow even a single conversation...",
+   "new": "Weeks go by, and you can barely follow a single conversation..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(13)",
+   "original": "You try countless solutions... but nothing seems to work.",
+   "new": "You try countless solutions... but nothing works."
   }
  ],
  "images": [
