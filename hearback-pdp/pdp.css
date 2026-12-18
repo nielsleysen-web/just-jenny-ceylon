@@ -173,3 +173,8 @@ details[open] summary svg{transform:rotate(180deg)}
 .hm-ben .ck{background:transparent;border:1.5px solid #9db8e6;width:20px;height:20px}
 .hm-ben .ck svg{width:12px;height:12px}
 @media (max-width:860px){.hm-ben{padding:18px 18px 16px;padding-right:38%}.hm-t{font-size:21px}.hm-ben li{font-size:13.5px}}
+/* badge over de 'First aid'-foto (tekst uit de originele afbeelding) */
+.aid-pic{position:relative}
+.aid-bdg{position:absolute;left:5%;right:5%;bottom:5%;background:#fff;border-radius:999px;box-shadow:0 8px 22px -8px rgba(0,0,0,.35);padding:12px 20px 12px 14px;display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.35;color:var(--ink)}
+.aid-bdg .ck{background:#1f9a5b;width:28px;height:28px}
+@media (max-width:860px){.aid-bdg{font-size:12.5px;padding:10px 16px 10px 10px;border-radius:22px}}

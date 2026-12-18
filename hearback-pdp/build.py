@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 15
+V = 16
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -91,7 +91,7 @@ html = f'''
 </div></section>
 
 <section class="sec aid"><div class="in g2 rev">
-  {img('eardrop','aid-img','Drops being applied')}
+  <div class="aid-pic">{img('eardrop','aid-img','Drops being applied')}<div class="aid-bdg"><span class="ck">{I['check']}</span><span>Clinically approved by otolaryngologists and laboratory experts to restore the hair cells in your ear canal.</span></div></div>
   <div>
     <h2>First aid for tinnitus</h2>
     <p class="sub2">Formulated to quickly treat tinnitus and relieve symptoms – such as difficulty sleeping and concentration problems.</p>
