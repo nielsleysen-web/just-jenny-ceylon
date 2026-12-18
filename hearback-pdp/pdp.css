@@ -182,3 +182,9 @@ details[open] summary svg{transform:rotate(180deg)}
 .aid .g2{grid-template-columns:1.15fr 1fr;gap:48px}
 .aid-img{aspect-ratio:1/1;background-position:62% center}
 @media (max-width:860px){.aid .g2{grid-template-columns:1fr}}
+.aid-av{position:relative;flex:none;width:56px;height:56px}
+.aid-avi{width:56px;height:56px;border-radius:50%;background-size:cover;background-position:center}
+.aid-bdg .aid-av .ck{position:absolute;right:-4px;top:-4px;width:20px;height:20px;border:2px solid #fff}
+.aid-bdg .aid-av .ck svg{width:11px;height:11px}
+.aid-bdg{padding:8px 20px 8px 8px}
+@media (max-width:860px){.aid-av,.aid-avi{width:46px;height:46px}.aid-bdg{padding:7px 14px 7px 7px}}
