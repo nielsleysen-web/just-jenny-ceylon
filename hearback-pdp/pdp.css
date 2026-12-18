@@ -5,7 +5,7 @@ html,body{margin:0}
 .t-c{--bg:#fff;--alt:#f3f5ff;--ink:#0f1430;--muted:#545b78;--acc:#3b5bfd;--accs:#e9edff;--cta:#3b5bfd;--ctah:#2c47dc;--line:#e3e6f3;--r:22px;--hf:'Plus Jakarta Sans',sans-serif;--bf:'Plus Jakarta Sans',sans-serif;--hw:800;--top:#0f1430}
 body{background:var(--bg);color:var(--ink);font-family:var(--bf);-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.55}
 h1,h2,h3,h4{font-family:var(--hf);font-weight:var(--hw);color:var(--ink);margin:0}
-h1{font-size:40px;line-height:1.18;letter-spacing:-.6px}
+h1{font-size:32px;line-height:1.22;letter-spacing:-.5px}
 h2{font-size:34px;line-height:1.2;letter-spacing:-.4px;margin-bottom:14px}
 h3{font-size:18px;line-height:1.3}
 p{margin:0 0 14px}
@@ -128,7 +128,7 @@ details[open] summary svg{transform:rotate(180deg)}
 /* center CTAs in left text columns to match original */
 .hero .ctaw,.aid .ctaw,.how .ctaw{text-align:center}
 @media (max-width:860px){
-  h1{font-size:30px;line-height:1.2}
+  h1{font-size:25px;line-height:1.25}
   h2{font-size:27px}
   .sec{padding:44px 0}.hero{padding:26px 0 44px}
   .in{padding:0 20px}
