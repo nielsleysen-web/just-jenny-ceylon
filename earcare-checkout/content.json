@@ -1,6 +1,13 @@
 {
- "saved": "2026-12-18T08:39:48.568Z",
- "texts": [],
+ "saved": "2026-12-18T08:40:15.192Z",
+ "texts": [
+  {
+   "section": "",
+   "path": "#ec-terms",
+   "original": "By clicking “Complete Order”, you agree to our terms of service including arbitration agreement and class action waiver. You agree to charges at the listed price and frequency until canceled. Change or cancel anytime by logging into your portal or by emailing hello@justjennybeauty.com",
+   "new": "By clicking “Complete Order”, you agree to our terms of service including arbitration agreement and class action waiver. You agree to charges at the listed price and frequency until canceled. Cancel anytime by emailing hello@justjennybeauty.com"
+  }
+ ],
  "images": [
   {
    "key": ".ed-img#2",
