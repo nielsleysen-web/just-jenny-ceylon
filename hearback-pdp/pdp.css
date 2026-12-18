@@ -161,3 +161,15 @@ details[open] summary svg{transform:rotate(180deg)}
   .gift{grid-column:1/-1;text-align:center;font-size:14px;margin-top:10px}
   .atc{padding:15px}
 }
+/* hero-media: gebruiksfoto + productfoto + benefits los van de afbeelding */
+.hm{display:flex;flex-direction:column;gap:0}
+.hm-pic{position:relative}
+.hm-use{aspect-ratio:944/744;border-radius:var(--r) var(--r) 0 0}
+.hm-prod{position:absolute;right:14px;bottom:-34px;width:34%;aspect-ratio:529/579;background-size:contain;background-repeat:no-repeat;background-color:transparent;border-radius:0;filter:drop-shadow(0 14px 18px rgba(10,30,60,.25))}
+.hm-ben{background:#1e3866;color:#fff;border-radius:0 0 var(--r) var(--r);padding:22px 24px 20px;padding-right:40%}
+.hm-t{font-family:var(--hf);font-weight:700;font-size:24px;margin-bottom:10px}
+.hm-ben ul{list-style:none;padding:0;margin:0}
+.hm-ben li{display:flex;align-items:center;gap:10px;font-size:14.5px;padding:4px 0}
+.hm-ben .ck{background:transparent;border:1.5px solid #9db8e6;width:20px;height:20px}
+.hm-ben .ck svg{width:12px;height:12px}
+@media (max-width:860px){.hm-ben{padding:18px 18px 16px;padding-right:38%}.hm-t{font-size:21px}.hm-ben li{font-size:13.5px}}
