@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T03:53:43.993Z",
+ "saved": "2026-12-18T04:02:48.832Z",
  "texts": [
   {
    "section": "",
@@ -204,7 +204,140 @@
    "path": "div:nth-of-type(1)>main>section>div:nth-of-type(7)>div:nth-of-type(2)>p",
    "original": "Comment text 6",
    "new": "Did you buy one? How long does it take to receive it?"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(6)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "4"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(8)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Grace Mcwreight"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(8)>div:nth-of-type(2)>p",
+   "original": "Comment text 7",
+   "new": "arrived to us after 7 working days."
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(9)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Amanda Brooks"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(9)>div:nth-of-type(2)>p",
+   "original": "Comment text 8",
+   "new": "Thanks for the advice. I was just about to order. My mother has been struggling with this problem for a while but she didn't want to talk about it... Now I'm motivated to help her!"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(10)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Shelly Jones"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(10)>div:nth-of-type(2)>p",
+   "original": "Comment text 9",
+   "new": "I thought the feeling in my ears would be horrible, but it wasn't! The loud ringing has reduced after a week"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(11)>div:nth-of-type(2)>p",
+   "original": "Comment text 10",
+   "new": "My doctor recommended these drops to my husband. :)"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(12)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Kate Robertson"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(12)>div:nth-of-type(2)>p",
+   "original": "Comment text 11",
+   "new": "This is actually quite old news; these drops have been on the market for a while. My father already treated his tinnitus with them a year ago, with excellent results."
   }
  ],
- "images": []
+ "images": [
+  {
+   "key": ".ed-img#8",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-8.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#10",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-10.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#9",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-9.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#11",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-11.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#12",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-12.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#13",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-13.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#14",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-14.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#15",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-15.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#16",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-16.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#17",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-17.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#18",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-18.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#2",
+   "label": "av",
+   "src": "assets/uploads/ed-img-2.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  }
+ ]
 }
