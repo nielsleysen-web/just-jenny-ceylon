@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T03:27:44.853Z",
+ "saved": "2026-12-18T03:29:12.533Z",
  "texts": [
   {
    "section": "",
@@ -447,6 +447,60 @@
    "original": "N.B.: Questo prodotto NON è disponibile su Amazon né nella tua farmacia locale.",
    "new": "PS: This product is NOT available on Amazon or at your local pharmacy.",
    "html": "PS: This product is <b>NOT</b> available on Amazon or at your local pharmacy."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(10)>a",
+   "original": "Riscatta lo sconto e verifica lo stock",
+   "new": "Redeem discount and check stock availability"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>div:nth-of-type(1)",
+   "original": "Consigliato",
+   "new": "Recommended"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>div:nth-of-type(3)>b",
+   "original": "0,0 ★ | 0 recensioni",
+   "new": "4.8/5★ | 4,148 recensioni"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>div:nth-of-type(4)",
+   "original": "NeuroTone Gocce™",
+   "new": "HearBack Drops™"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>ul>li:nth-of-type(1)>span",
+   "original": "Sostiene il timpano",
+   "new": "Supports the eardrum"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>ul>li:nth-of-type(2)>span",
+   "original": "Ripristina le cellule ciliate danneggiate",
+   "new": "Restores damaged hair cells"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>ul>li:nth-of-type(3)>span",
+   "original": "Elimina il fischio acuto dopo 3 giorni",
+   "new": "Eliminates the high-pitched whistling after 3 days"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>ul>li:nth-of-type(4)>span",
+   "original": "100% naturale e sicuro",
+   "new": "100% natural and safe"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>a",
+   "original": "Verifica disponibilità",
+   "new": "Check availability"
   }
  ],
  "images": []
