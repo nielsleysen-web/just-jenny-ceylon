@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T05:13:52.871Z",
+ "saved": "2026-12-18T05:25:42.150Z",
  "texts": [
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -12,6 +12,19 @@
    "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)",
    "original": "4.8 out of 5 | [number] reviews",
    "new": "4.8 out of 5 | 4.282 reviews"
+  },
+  {
+   "section": "Recommended by ENT specialists. Tested by laborato",
+   "path": "section:nth-of-type(2)>div>div>p:nth-of-type(1)",
+   "original": "NeuroTone Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
+   "new": "HearBack Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
+   "html": "HearBack Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world."
+  },
+  {
+   "section": "Recommended by ENT specialists. Tested by laborato",
+   "path": "section:nth-of-type(2)>div>figure>figcaption>b",
+   "original": "– [Name, title]",
+   "new": "– Dr. Jeremy Mcmahon, Otolaryngologist"
   }
  ],
  "images": []
