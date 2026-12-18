@@ -46,3 +46,18 @@ p{font-size:15.5px;line-height:1.55;margin:0 0 15px}
   .offer p{font-size:16px}
   .ft{padding:0 18px}
 }
+/* sterren + commenti (placeholders) */
+.sb-st{color:#f5b800;font-size:17px;letter-spacing:1px;line-height:1}
+.sb-r{font-size:10.5px;margin:4px 0 10px}
+.by span{color:#888}
+.cms{margin:6px 0 22px;font-family:Helvetica,Arial,sans-serif}
+.cms-h{font-family:'Open Sans',Arial,sans-serif;font-weight:700;font-size:15px;margin:0 0 12px}
+.cms-in{border:1px solid #ddd;padding:16px 14px;color:#999;font-size:13px;margin-bottom:18px}
+.cm{display:flex;gap:10px;margin:0 0 16px}
+.cm.rp{margin-left:46px;padding-left:8px;border-left:1px dotted #ddd}
+.cm-av{width:36px;min-width:36px;margin:0;border-radius:0;background-size:cover}
+.cm-b{flex:1;min-width:0}
+.cm .cm-t{font-size:13.5px;line-height:1.4;margin:0 0 2px;color:#1c1e21}
+.cm-n{color:#365899;font-weight:700}
+.cm-m{font-size:12px;color:#90949c}
+@media (max-width:860px){.cm .cm-t{font-size:15px}.cm-av{width:40px;min-width:40px}.cm.rp{margin-left:30px}}

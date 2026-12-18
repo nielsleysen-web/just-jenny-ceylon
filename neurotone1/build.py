@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/neurotone1/assets/'
-V = 2
+V = 3
 CO = 'https://checkout.getjustjenny.com/'
 NAME = 'NeuroTone Gocce™'
 
@@ -17,10 +17,18 @@ NTU = f'<a class="ntu" href="{CO}">NeuroTone Gocce™</a>'
 BTN = f'<div class="cta"><a class="btn" href="{CO}">Riscatta lo sconto e verifica lo stock</a></div>'
 CHECK = '<svg viewBox="0 0 16 16" width="13" height="13"><circle cx="8" cy="8" r="8" fill="#4caf50"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
+TREE = [0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1]  # 0 = commento, 1 = risposta (stessa struttura del PDF)
+def cm(i, reply):
+    return (f'<div class="cm{" rp" if reply else ""}">{im("av-ph", "1/1", "cm-av")}<div class="cm-b">'
+            f'<p class="cm-t"><b class="cm-n">Nome Cognome</b><span>Testo del commento {i}</span></p>'
+            f'<div class="cm-m">Mi piace · Rispondi · <span>👍 0</span> · <span>0 min</span></div></div></div>')
+COMMENTS = ('<section class="cms"><div class="cms-h">Commenti</div><div class="cms-in">Aggiungi un commento...</div>'
+            + ''.join(cm(i + 1, r) for i, r in enumerate(TREE)) + '</section>')
+
 article = f'''
 <div class="crumb"><a href="#">Home</a> &gt; <a href="#">Salute</a> &gt; Acufene</div>
 <h1>L'acufene non dipende solo dall'invecchiamento o da danni all'udito. Un nuovo studio condotto su 95.000 australiani dimostra la stessa cosa. Dipende da...</h1>
-<div class="by">11 luglio 2026</div>
+<div class="by">11 luglio 2026 – <span>Nome Cognome, professione</span></div>
 {im('hero', '1176/688')}
 {P("Uno dei disturbi più frustranti che tu possa vivere...",
    "Sei a letto e cerchi di rilassarti...",
@@ -95,15 +103,18 @@ article = f'''
 {BTN}
 <div class="offer">
   <h3>OFFERTA LIMITATA</h3>
-  <p>La domanda è cresciuta fortemente e le scorte sono andate esaurite a tempo record.</p>
+  <p>Da quando <b>NeuroTone Gocce</b>™ è stato consigliato da <span>[fonte della raccomandazione]</span>, è diventato una vera tendenza sia in Italia che in Svizzera, diffondendosi rapidamente sui social media. La domanda è cresciuta fortemente e le scorte sono andate esaurite a tempo record.</p>
   <p>Scorte limitate! Acquista il tuo ora con il <b>50% DI SCONTO + SPEDIZIONE GRATUITA</b> prima che sia troppo tardi.</p>
   <p>N.B.: Questo prodotto NON è disponibile su Amazon né nella tua farmacia locale.</p>
 </div>
+{COMMENTS}
 {BTN}
 '''
 
 side = f'''<aside class="side"><div class="sb">
   <div class="sb-t">Consigliato</div>
+  <div class="sb-st">★★★★★</div>
+  <div class="sb-r"><b>0,0 ★ | 0 recensioni</b></div>
   <div class="sb-n">NeuroTone Gocce™</div>
   <ul>
     <li>{CHECK}<span>Sostiene il timpano</span></li>
