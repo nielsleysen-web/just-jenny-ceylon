@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T04:02:48.832Z",
+ "saved": "2026-12-18T04:05:05.453Z",
  "texts": [
   {
    "section": "",
@@ -264,6 +264,12 @@
    "path": "div:nth-of-type(1)>main>section>div:nth-of-type(12)>div:nth-of-type(2)>p",
    "original": "Comment text 11",
    "new": "This is actually quite old news; these drops have been on the market for a while. My father already treated his tinnitus with them a year ago, with excellent results."
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(11)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Angela Clemmet"
   }
  ],
  "images": [
