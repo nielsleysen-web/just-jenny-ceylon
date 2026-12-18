@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 6
+V = 7
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -186,5 +186,20 @@ for t in 'abc':
 {EXTRA[t].format(V=V)}
 </head><body class="t-a d-{t}">{html}</body></html>'''
     os.makedirs(D + t, exist_ok=True)
-    open(D + t + '/index.html', 'w').write(page)
+    if t != 'a':
+        open(D + t + '/index.html', 'w').write(page); continue
+    # live versie (/Hearback) + editor (/Hearback/editor)
+    page = page.replace('<title>NeuroTone™ | Design 1 · Editorial</title>', '<title>NeuroTone™</title>')
+    PX = ("<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');"
+          "document.addEventListener('DOMContentLoaded',function(){if(window.JJ_EDITOR)return;window.JJ_PX=true;fbq('init',location.hostname.slice(-19)==='justjennybeauty.com'?'595625809809184':'2040844393290901');fbq('track','PageView');fbq('track','ViewContent',{content_type:'product',content_name:'HearBack Drops'})});</script>\n")
+    CFG = 'window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img";window.JJ_BG_SEL=".no-bg";window.JJ_CONTENT_URL="/hearback-pdp/a/content.json";window.JJ_ASSET_BASE="/hearback-pdp/a/";'
+    LIVE = f'<script>{CFG}</script>\n<script defer src="/apply-content.js?v=sg3"></script>\n' + PX
+    ED = (f'<script>{CFG}window.JJ_NO_APPLY=true;window.JJ_REPO_PREFIX="hearback-pdp/a/";window.JJ_LIVE_URL=location.origin+"/Hearback";window.JJ_READY_SEL=".bun";window.JJ_EDITOR=true;document.documentElement.classList.add("ed");</script>\n'
+          '<script defer src="/apply-content.js?v=sg3"></script>\n<link rel="stylesheet" href="/editor/editor.css">\n<script defer src="/editor/editor.js?v=sg5"></script>\n')
+    TRACK = '<script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>\n'
+    if not os.path.exists(D + 'a/content.json'):
+        open(D + 'a/content.json', 'w').write('{}')
+    os.makedirs(D + 'a/editor', exist_ok=True)
+    open(D + 'a/index.html', 'w').write(page.replace('</head>', LIVE + '</head>', 1).replace('</body>', TRACK + '</body>', 1))
+    open(D + 'a/editor/index.html', 'w').write(page.replace('<title>NeuroTone™</title>', '<title>HearBack salespagina – Edit &amp; publish</title>').replace('</head>', ED + '</head>', 1))
 print('ok')
