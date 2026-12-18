@@ -142,11 +142,12 @@ details[open] summary svg{transform:rotate(180deg)}
   .ing-g{grid-template-columns:1fr 1fr}
   .rv-g{display:flex;grid-template-columns:none;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:30px -20px 0;padding:0 20px 10px}
   .rv-g::-webkit-scrollbar{display:none}
-  .rvs .rv{flex:0 0 82%;scroll-snap-align:center}
-  .rvs .rv-img{aspect-ratio:16/11}
-  .rvs .rv-b{padding:14px 16px 16px}
-  .rvs .rv-b h4{font-size:16px}
-  .rvs .rv-b p{font-size:13.5px;margin:8px 0}
+  .rvs .rv{flex:0 0 80%;scroll-snap-align:center;display:flex;flex-direction:column;max-height:76vh}
+  .rvs .rv-img{aspect-ratio:16/9;flex:none}
+  .rvs .rv-b{padding:12px 14px 14px;overflow-y:auto;min-height:0}
+  .rvs .rv-b h4{font-size:15px}
+  .rvs .rv-b .tp i{width:16px;height:16px;font-size:11px}
+  .rvs .rv-b p{font-size:12.5px;line-height:1.5;margin:6px 0}
   .offer{grid-template-columns:1fr;padding:24px 18px}
   .of-img{max-width:260px;width:100%;margin:0 auto}
   .btn{width:100%;max-width:420px}
