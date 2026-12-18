@@ -1,11 +1,17 @@
 {
- "saved": "2026-12-18T05:13:00.411Z",
+ "saved": "2026-12-18T05:13:52.871Z",
  "texts": [
   {
-   "section": "NeuroTone™ stops the constant ringing without mask",
+   "section": "HearBack Drops™ stops the constant ringing without",
    "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>h1",
-   "original": "NeuroTone™ stops constant noise in your ears without background music to mask it and restores hair cells in less than 4 days",
-   "new": "NeuroTone™ stops the constant ringing without masking background music and restores hair cells in less than 4 days"
+   "original": "NeuroTone™ stops the constant ringing without masking background music and restores hair cells in less than 4 days",
+   "new": "HearBack Drops™ stops the constant ringing without masking background music and restores hair cells in less than 4 days"
+  },
+  {
+   "section": "HearBack Drops™ stops the constant ringing without",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "4.8 out of 5 | [number] reviews",
+   "new": "4.8 out of 5 | 4.282 reviews"
   }
  ],
  "images": []
