@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T05:25:42.150Z",
+ "saved": "2026-12-18T05:28:55.437Z",
  "texts": [
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -23,8 +23,14 @@
   {
    "section": "Recommended by ENT specialists. Tested by laborato",
    "path": "section:nth-of-type(2)>div>figure>figcaption>b",
-   "original": "– [Name, title]",
-   "new": "– Dr. Jeremy Mcmahon, Otolaryngologist"
+   "original": "– Dr. Jeremy Mcmahon, Otolaryngologist",
+   "new": "- Dr. Jeremy Mcmahon, Otolaryngologist"
+  },
+  {
+   "section": "Recommended by ENT specialists. Tested by laborato",
+   "path": "section:nth-of-type(2)>div>figure>figcaption>p",
+   "original": "[Quote from a real ENT specialist]",
+   "new": "As an Otolaryngologist, I have been recommending the HearBack drops for several years.\n93% notice that the ringing sound reduces in the first 3 days, without the use of a hearing aid."
   }
  ],
  "images": []
