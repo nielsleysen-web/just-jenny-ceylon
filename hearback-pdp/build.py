@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 14
+V = 15
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -181,13 +181,6 @@ html = f'''
   <div class="ctaw">{CTA}</div>
 </div></section>
 
-<footer class="ft-c"><div class="in">
-  <p>📍 Via Torino 29, 20123 Milan, Italy</p>
-  <p>✉️ <b>Write to us:</b> hello@justjennybeauty.com</p>
-  <p>📞 <b>Phone:</b> +1 (848) 353-0020</p>
-  <p>🕓 <b>Monday – Friday:</b> 8:00 – 22:00<br>🕓 <b>Saturday – Sunday:</b> 8:00 – 18:00</p>
-  <p>We aim to respond to all inquiries within 24 hours.</p>
-</div></footer>
 '''
 
 F = 'family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@600;700;800'
