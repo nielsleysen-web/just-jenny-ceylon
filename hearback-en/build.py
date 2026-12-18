@@ -3,7 +3,7 @@
 import os, json, html
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-en/assets/'
-V = 3
+V = 4
 PDP = 'https://shop.getjustjenny.com/Hearback'
 T = json.load(open(D + 'source_texts.json'))
 def t(path): return html.escape(T[path], quote=False)

@@ -22,8 +22,8 @@ p{font-size:18.5px;line-height:1.7;margin:0 0 18px}
 .lead{font-size:23px;line-height:1.45;font-weight:600;margin-top:4px}
 h2{font-size:29px;line-height:1.22;font-weight:700;letter-spacing:-.3px;margin:40px 0 16px}
 .art-img{width:100%;background-size:cover;background-position:center;border-radius:14px;margin:6px 0 26px}
-.lk{color:#1f5c99;text-decoration:underline;text-underline-offset:2px}
-.lk2{text-decoration:underline;text-underline-offset:2px}
+.lk,.lk2{color:#2a5bd7;text-decoration:underline;text-underline-offset:2px}
+.lk:hover,.lk2:hover{color:#1f45b0}
 /* pull quote */
 .pq{margin:28px 0;padding:6px 0 6px 22px;border-left:4px solid #1f5c99}
 .pq p{font-size:28px;line-height:1.3;font-weight:700;margin:0}
