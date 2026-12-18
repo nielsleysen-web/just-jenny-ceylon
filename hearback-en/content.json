@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T09:22:49.894Z",
+ "saved": "2026-12-18T09:24:22.811Z",
  "texts": [
   {
    "section": "",
@@ -319,6 +319,12 @@
    "path": "div>main>p:nth-of-type(27)",
    "original": "Ear Care Drops™ contains substances such as Astragalus and glycerin.",
    "new": "Ear Care Drops™ is made with ingredients such as Astragalus and glycerin."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(45)",
+   "original": "I’m not saying you shouldn’t trust your loved ones, but I do invite you to reflect on it.",
+   "new": "I’m not saying you shouldn’t trust your loved ones, but I recommend you give this a second thought."
   }
  ],
  "images": [
