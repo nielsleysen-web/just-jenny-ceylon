@@ -3,7 +3,7 @@
 import os, json, html
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-en/assets/'
-V = 5
+V = 6
 PDP = 'https://shop.getjustjenny.com/Hearback'
 T = json.load(open(D + 'source_texts.json'))
 def t(path): return html.escape(T[path], quote=False)
@@ -125,7 +125,7 @@ src = f'''<!DOCTYPE html>
 <link rel="stylesheet" href="/hearback-en/hb.css?v={V}">
 <script>!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');document.addEventListener('DOMContentLoaded',function(){{if(window.JJ_EDITOR)return;window.JJ_PX=true;fbq('init',location.hostname.slice(-19)==='justjennybeauty.com'?'595625809809184':'2040844393290901');fbq('track','PageView');fbq('track','ViewContent',{{content_type:'product',content_name:'HearBack Drops',currency:'USD'}})}});</script>
 </head><body>
-<header class="mast"><div class="mast-in"><a class="logo" href="#" aria-label="Health Today"><span class="ed-img logo-img" style="background-image:url({A}logo2.webp)"></span></a><span class="sec">Hearing</span></div><div class="prog"><i id="prog"></i></div></header>
+<header class="mast"><div class="mast-in"><a class="logo" href="#" aria-label="Health Today"><span class="ed-img logo-img" style="background-image:url({A}logo2.webp)"></span></a></div><div class="prog"><i id="prog"></i></div></header>
 <div class="wrap"><main class="art">{article}</main>{side}</div>
 {sticky}
 <script>function jjRep(e){{e.classList.toggle('on');var n=e.closest('.cm').nextElementSibling;if(n)n.classList.toggle('open')}}(function(){{var b=document.getElementById('prog'),s=document.getElementById('stk'),pc=document.querySelector('.pcard');function f(){{var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';if(s&&pc){{var r=pc.getBoundingClientRect();s.classList.toggle('on',r.top<window.innerHeight*0.2)}}}}addEventListener('scroll',f,{{passive:true}});f()}})();</script>
