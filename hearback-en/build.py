@@ -3,7 +3,7 @@
 import os, json, html
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-en/assets/'
-V = 1
+V = 2
 PDP = 'https://shop.getjustjenny.com/Hearback'
 T = json.load(open(D + 'source_texts.json'))
 def t(path): return html.escape(T[path], quote=False)
@@ -16,7 +16,7 @@ def link_brand(s, cls='lk'):
 def im(name, ratio, cls=''):
     return f'<div class="ed-img {cls}" style="background-image:url({A}{name}.webp);aspect-ratio:{ratio}"></div>'
 CTA_TXT = t('div>main>div:nth-of-type(8)>a')
-def CTA(): return f'<div class="cta"><a class="btn" href="{PDP}">{CTA_TXT} <span aria-hidden="true">→</span></a><div class="trust"><span>✓ Free shipping</span><span>✓ Secure payment</span></div></div>'
+def CTA(): return f'<div class="cta"><a class="btn" href="{PDP}">{CTA_TXT} <span aria-hidden="true">→</span></a></div>'
 CHECK = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#1e8a4c"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 p59 = T['div>main>p:nth-of-type(59)'].split('\n')
@@ -25,12 +25,22 @@ buy2 = html.escape([x for x in p59[1:] if x.strip()][0], quote=False)
 p49 = html.escape(p(49), quote=False).replace('the official website', f'<a class="lk2" href="{PDP}">the official website</a>', 1)
 
 TREE = [0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1]
-def cm(i, reply):
+UP = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#3c3c3c" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v11H3V10h4zm0 0l4-8c1.7 0 3 1.3 3 3v3h5.2c1.3 0 2.2 1.2 1.9 2.4l-1.8 8A2 2 0 0 1 17.4 21H7"/></svg>'
+DOWN = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#3c3c3c" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(180deg)"><path d="M7 10v11H3V10h4zm0 0l4-8c1.7 0 3 1.3 3 3v3h5.2c1.3 0 2.2 1.2 1.9 2.4l-1.8 8A2 2 0 0 1 17.4 21H7"/></svg>'
+R_LIKE = '<i class="rx" style="background:#1877f2"><svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><path fill="#fff" d="M5 7v7H2.5V7H5zm0 0l2.6-5c1 0 1.8.8 1.8 1.8V6h3.2c.8 0 1.4.8 1.2 1.5l-1.1 5c-.1.6-.7 1-1.3 1H5"/></svg></i>'
+R_LOVE = '<i class="rx" style="background:#f33e58"><svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7A3 3 0 0 1 8 5.2 3 3 0 0 1 13.5 7c0 3.7-5.5 7-5.5 7z"/></svg></i>'
+R_CARE = '<i class="rx" style="background:#f7b125;font-size:11px;line-height:18px">🤗</i>'
+RX = [R_LIKE + R_LOVE + R_CARE, R_LIKE + R_LOVE, R_LIKE, R_LIKE + R_LOVE, R_LIKE]
+def cm(i, reply, has_reply=False):
+    rx = RX[i % len(RX)]
     return (f'<div class="cm{" rp" if reply else ""}">{im("av-ph", "1/1", "cm-av")}<div class="cm-b">'
-            f'<p class="cm-t"><b class="cm-n">Name Surname</b> <span>Comment text {i}</span></p>'
-            f'<div class="cm-m">Like · Reply · <span>👍 0</span> · <span>0 min</span></div></div></div>')
+            f'<div class="cm-h"><b class="cm-n">Name Surname</b><span class="cm-dot">·</span><span class="cm-time">3d</span></div>'
+            f'<p class="cm-t">Comment text {i}</p>'
+            f'<div class="cm-a">{UP}{DOWN}<span class="cm-r">Reply</span><span class="cm-rx">{rx}<span class="cm-c">0</span></span></div>'
+            + ('<button class="cm-v" type="button" onclick="jjRep(this)"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" fill="none" stroke="#4a4a4a" stroke-width="2" stroke-linecap="round"/></svg>View 1 reply</button>' if has_reply else '')
+            + '</div></div>')
 COMMENTS = ('<section class="cms"><h3 class="cms-h">Comments</h3><div class="cms-in">Add a comment...</div>'
-            + ''.join(cm(i + 1, r) for i, r in enumerate(TREE)) + '</section>')
+            + ''.join(cm(i + 1, r, i + 1 < len(TREE) and TREE[i + 1] == 1 and not r) for i, r in enumerate(TREE)) + '</section>')
 
 article = f'''
 <div class="crumb">{t('div>main>div:nth-of-type(1)')}</div>
@@ -42,7 +52,7 @@ article = f'''
 <h2>{H2(1)}</h2>
 {P(16,17,18,19)}
 <blockquote class="pq"><p>{html.escape(p(20), quote=False)}</p></blockquote>
-<figure class="fig"><figcaption>How it works</figcaption>{im('cells', '1200/658', 'fig-img')}</figure>
+<figure class="fig">{im('cells', '1200/658', 'fig-img')}</figure>
 <div class="mk"><h2>{H2(2)}</h2>{P(21,22,23,24)}</div>
 <div class="mk"><h2>{H2(3)}</h2>{P(25,26,27,28,29)}</div>
 {im('split', '1200/476', 'art-img')}
@@ -118,7 +128,7 @@ src = f'''<!DOCTYPE html>
 <header class="mast"><div class="mast-in"><div class="logo">Health <span>&amp;</span> Wellness</div><div class="sec">Hearing</div></div><div class="prog"><i id="prog"></i></div></header>
 <div class="wrap"><main class="art">{article}</main>{side}</div>
 {sticky}
-<script>(function(){{var b=document.getElementById('prog'),s=document.getElementById('stk'),pc=document.querySelector('.pcard');function f(){{var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';if(s&&pc){{var r=pc.getBoundingClientRect();s.classList.toggle('on',r.top<window.innerHeight*0.2)}}}}addEventListener('scroll',f,{{passive:true}});f()}})();</script>
+<script>function jjRep(e){{e.classList.toggle('on');var n=e.closest('.cm').nextElementSibling;if(n)n.classList.toggle('open')}}(function(){{var b=document.getElementById('prog'),s=document.getElementById('stk'),pc=document.querySelector('.pcard');function f(){{var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';if(s&&pc){{var r=pc.getBoundingClientRect();s.classList.toggle('on',r.top<window.innerHeight*0.2)}}}}addEventListener('scroll',f,{{passive:true}});f()}})();</script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>'''
 
