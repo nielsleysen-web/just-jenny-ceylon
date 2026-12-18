@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 20
+V = 21
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -23,7 +23,7 @@ I = {
  'chev': svg('<path d="M6 9l6 6 6-6"/>', 18),
 }
 def img(name, cls='', alt=''):
-    return f'<div class="ed-img {cls}" role="img" aria-label="{alt}" style="background-image:url({A}{name}.webp)"></div>'
+    return f'<div class="ed-img {cls}" role="img" aria-label="{alt}" style="background-image:url({A}{name}.webp?v={V})"></div>'
 CTA = '<a class="btn" href="#offer">GET 50% OFF TODAY</a>'
 PAY = '<div class="pay"><span class="pp">PayPal</span><span class="vi">VISA</span><span class="mc"><i></i><i></i></span><span class="ax">AMEX</span></div>'
 
