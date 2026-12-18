@@ -169,13 +169,15 @@ body.ec[data-step="2"] .ec-s1{display:none!important}
 .ec-edit .ec-zone{display:flex!important;align-items:center;justify-content:center;min-height:84px;border:2px dashed #8C949A;background:#F7F8F9 center/cover no-repeat;color:#5E676D;font-size:13px;font-weight:600;cursor:pointer}
 .ec-edit .ec-zone:not(.has-img):before{content:"Nieuwe foto"}
 .ec-edit .ec-zone.has-img{border-style:solid}
+.ec-edit .ed-more:not(.has-img):not(.show){display:none!important}
+.ec-edit .ec-add{display:block;margin:10px auto 0;border:1px solid #2C3A40;background:#fff;color:#2C3A40;border-radius:99px;padding:7px 16px;font:600 12.5px Montserrat,sans-serif;cursor:pointer}
 .ec-edit .ec-txt{display:block!important;min-height:22px;border:1px dashed #C3C8CC;border-radius:8px;padding:8px}
 .ec-edit .ec-txt.ec-ph{color:#9AA1A7;font-style:italic}
 .ec-edit .ec-stepsep{margin:34px 0 6px;padding:8px 12px;background:#2C3A40;color:#fff;border-radius:8px;font-weight:700;font-size:13px;text-align:center}
 .ec-edit #jj-timer{display:none!important}
 .ec-note{max-width:500px;margin:0 auto 90px;padding:14px 16px;border:1px solid #D9DDE1;border-radius:10px;font:13px/1.6 Montserrat,sans-serif;color:#2C3A40}
 </style>
-<script>window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img";window.JJ_BG_SEL=".no-bg";window.JJ_CONTENT_URL="/earcare-checkout/content.json";window.JJ_ASSET_BASE="/earcare-checkout/";window.JJ_NO_APPLY=true;window.JJ_REPO_PREFIX="earcare-checkout/";window.JJ_LIVE_URL="https://checkout.getjustjenny.com/en/earcare";window.JJ_READY_SEL=".ec-why";window.JJ_EDITOR=true;document.documentElement.classList.add("ed");</script>
+<script>window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img,.ed-more";window.JJ_BG_SEL=".no-bg";window.JJ_CONTENT_URL="/earcare-checkout/content.json";window.JJ_ASSET_BASE="/earcare-checkout/";window.JJ_NO_APPLY=true;window.JJ_REPO_PREFIX="earcare-checkout/";window.JJ_LIVE_URL="https://checkout.getjustjenny.com/en/earcare";window.JJ_READY_SEL=".ec-why";window.JJ_EDITOR=true;document.documentElement.classList.add("ed");</script>
 <script defer src="/apply-content.js?v=sg3"></script>
 <link rel="stylesheet" href="/editor/editor.css">
 <script>
@@ -193,7 +195,7 @@ document.addEventListener('DOMContentLoaded', function () {
   slot.querySelectorAll('.js-renewal-amt').forEach(function (e) { e.textContent = '$39.95'; });
   document.getElementById('pay-btn-text').textContent = 'Complete Order';
   document.querySelector('.sub-terms').textContent = 'By clicking “Complete Order”, you agree to our terms of service including arbitration agreement and class action waiver. You agree to charges at the listed price and frequency until canceled. Change or cancel anytime by logging into your portal or by emailing hello@justjennybeauty.com';
-  ['.prod-row', '.ec-refill-row', '.js-compare', '.js-ec-save', '.js-total', '.js-shipping', '.t-total .usd', '.of-p', '.js-of-sub', '.pm-group', '.mobile-checkout-footer', '.summary-mobile', '#already-purchased', '.ec-note', '#jj-timer'].forEach(function (sel) {
+  ['.js-pack-label', '.js-price', '.qty-badge', '.cc-ph', '.ec-add', '.ec-refill-row', '.js-compare', '.js-ec-save', '.js-total', '.js-shipping', '.t-total .usd', '.of-p', '.js-of-sub', '.mobile-checkout-footer', '.summary-mobile', '#already-purchased', '.ec-note', '#jj-timer'].forEach(function (sel) {
     document.querySelectorAll(sel).forEach(function (r) { r.classList.add('ed-fixed'); r.querySelectorAll('*').forEach(function (e) { e.classList.add('ed-fixed'); }); }); });
   document.querySelectorAll('#country,#bill-country').forEach(function (e) { e.innerHTML = '<option>United States</option>'; }); document.querySelector('#state').innerHTML = '<option>Select…</option>';
   document.getElementById('checkout-form').addEventListener('submit', function (e) { e.preventDefault(); });
@@ -203,6 +205,15 @@ document.addEventListener('DOMContentLoaded', function () {
     var mark = function () { t.classList.toggle('ec-ph', t.innerText.trim() === PH); }; mark(); setTimeout(mark, 1500); setTimeout(mark, 4000); setTimeout(mark, 13000);
     t.addEventListener('focus', function () { if (t.innerText.trim() === PH) t.textContent = ''; mark(); });
     t.addEventListener('blur', function () { if (!t.innerText.trim()) t.textContent = PH; mark(); }); });
+  // meerdere foto's per vak: knop "+ Nog een foto" toont het volgende lege vak (max. 4 per plek)
+  document.querySelectorAll('.ec-x').forEach(function (x) {
+    var more = [].slice.call(x.querySelectorAll('.ed-more')), btn = document.createElement('button'); btn.type = 'button'; btn.className = 'ec-add ed-fixed'; btn.textContent = '＋ Nog een foto';
+    x.insertBefore(btn, x.querySelector('.ec-txt'));
+    var free = function () { return more.filter(function (m) { return !m.classList.contains('show') && !m.classList.contains('has-img'); }); };
+    var sync = function () { btn.style.display = free().length ? '' : 'none'; };
+    btn.addEventListener('click', function (e) { e.preventDefault(); var n = free()[0]; if (n) n.classList.add('show'); sync(); });
+    sync(); setInterval(sync, 1500);
+  });
   // gesleepte foto in zijn eigen verhouding tonen
   document.querySelectorAll('.ec-zone').forEach(function (z) { new MutationObserver(function () { var m = /url\(["']?([^"')]+)/.exec(z.style.backgroundImage || ''); if (!m) return; var im = new Image(); im.onload = function () { z.style.aspectRatio = im.naturalWidth + '/' + im.naturalHeight; z.style.minHeight = '0'; }; im.src = m[1]; }).observe(z, { attributes: true, attributeFilter: ['style'] }); });
 });
@@ -214,11 +225,11 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="ec-sale"><span class="t1">CHRISTMAS SALE</span><span class="t2">55% OFF</span><span>Give More. Save More.</span><small>Holiday savings are here for a limited time.</small></div>
 <header class="ec-head">
   <img src="https://cdn.shopify.com/s/files/1/0901/0606/9258/files/Layer_1.png?v=1749455114" alt="Just Jenny">
-  <div class="sec"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6 10V7a6 6 0 0 1 12 0v3h1.500A1.500 1.500 0 0 1 21 11.500v9A1.500 1.500 0 0 1 19.500 22h-15A1.500 1.500 0 0 1 3 20.500v-9A1.500 1.500 0 0 1 4.500 10zm2.500 0h7V7a3.500 3.500 0 0 0-7 0z"/></svg>SECURE CHECKOUT</div>
+  <div class="sec"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6 10V7a6 6 0 0 1 12 0v3h1.500A1.500 1.500 0 0 1 21 11.500v9A1.500 1.500 0 0 1 19.500 22h-15A1.500 1.500 0 0 1 3 20.500v-9A1.500 1.500 0 0 1 4.500 10zm2.500 0h7V7a3.500 3.500 0 0 0-7 0z"/></svg><span id="ec-l-secure">SECURE CHECKOUT</span></div>
 </header>
 <div class="ec-steps">
-  <div class="st s1 on" id="ec-st1"><i>1</i>SHIPPING</div>
-  <div class="st s2" id="ec-st2"><i>2</i>COMPLETE ORDER</div>
+  <div class="st s1 on" id="ec-st1"><i>1</i><span id="ec-l-st1">SHIPPING</span></div>
+  <div class="st s2" id="ec-st2"><i>2</i><span id="ec-l-st2">COMPLETE ORDER</span></div>
 </div>
 <div class="ec-res">Your order reservation has expired, order now before the offer is taken</div>
 <div class="jj-timer ec-hide" id="jj-timer">
@@ -253,7 +264,7 @@ document.addEventListener('DOMContentLoaded', function () {
           </div>
         </section>
 
-        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z1"></div><div class="ec-txt" id="ec-t1"></div></div>
+        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z1"></div><div class="ed-more ec-zone" id="ec-z1b"></div><div class="ed-more ec-zone" id="ec-z1c"></div><div class="ed-more ec-zone" id="ec-z1d"></div><div class="ec-txt" id="ec-t1"></div></div>
 
         <div class="ec-fast"><span class="ck"><svg width="12" height="10" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>FAST SHIPPING</b><span>Orders ship within 24 hours</span></div></div>
 
@@ -321,10 +332,10 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="ec-ship"><svg width="13" height="11" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" fill="none" stroke="#12A150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Free Shipping —</span> <b>Delivered in 2–5 Days</b></div>
 
         <div id="ec-err1" class="pay-error" role="alert" hidden></div>
-        <button type="button" class="ec-btn" id="ec-continue">CONTINUE <svg width="16" height="12" viewBox="0 0 16 12"><path d="M1 6h13M9.500 1.500L14 6l-4.500 4.500" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="ec-lock">Your information is secure and encrypted <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6 10V7a6 6 0 0 1 12 0v3h1.500A1.500 1.500 0 0 1 21 11.500v9A1.500 1.500 0 0 1 19.500 22h-15A1.500 1.500 0 0 1 3 20.500v-9A1.500 1.500 0 0 1 4.500 10zm2.500 0h7V7a3.500 3.500 0 0 0-7 0z"/></svg></div>
+        <button type="button" class="ec-btn" id="ec-continue"><span id="ec-l-cont">CONTINUE</span> <svg width="16" height="12" viewBox="0 0 16 12"><path d="M1 6h13M9.500 1.500L14 6l-4.500 4.500" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="ec-lock"><span id="ec-l-lock1">Your information is secure and encrypted</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6 10V7a6 6 0 0 1 12 0v3h1.500A1.500 1.500 0 0 1 21 11.500v9A1.500 1.500 0 0 1 19.500 22h-15A1.500 1.500 0 0 1 3 20.500v-9A1.500 1.500 0 0 1 4.500 10zm2.500 0h7V7a3.500 3.500 0 0 0-7 0z"/></svg></div>
 
-        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z2"></div><div class="ec-txt" id="ec-t2"></div></div>
+        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z2"></div><div class="ed-more ec-zone" id="ec-z2b"></div><div class="ed-more ec-zone" id="ec-z2c"></div><div class="ed-more ec-zone" id="ec-z2d"></div><div class="ec-txt" id="ec-t2"></div></div>
 
         <div class="ec-help">
           <b>Need help with your order?</b>
@@ -347,7 +358,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       <!-- ================= STAP 2: COMPLETE ORDER ================= -->
       <div class="ec-s2">
-        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z3"></div><div class="ec-txt" id="ec-t3"></div></div>
+        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z3"></div><div class="ed-more ec-zone" id="ec-z3b"></div><div class="ed-more ec-zone" id="ec-z3c"></div><div class="ed-more ec-zone" id="ec-z3d"></div><div class="ec-txt" id="ec-t3"></div></div>
         <section style="margin-top:8px">
           <h2>2. Enter your payment details</h2>
           <div class="pm-group">
@@ -376,7 +387,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 <label class="bill-check">
                   <input type="checkbox" id="bill-same" checked>
                   <span class="checkmark"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                  Use shipping address as billing address
+                  <span id="ec-l-bill">Use shipping address as billing address</span>
                 </label>
                 <div id="billing-fields" hidden>
                   <div class="fld fld-select">
@@ -406,16 +417,16 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
             <div id="paypal-gate-note" class="pp-gate-note" hidden></div>
           </div>
-          <div class="ec-lock" style="margin-top:14px"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6 10V7a6 6 0 0 1 12 0v3h1.500A1.500 1.500 0 0 1 21 11.500v9A1.500 1.500 0 0 1 19.500 22h-15A1.500 1.500 0 0 1 3 20.500v-9A1.500 1.500 0 0 1 4.500 10zm2.500 0h7V7a3.500 3.500 0 0 0-7 0z"/></svg><b>Secured and Encrypted</b></div>
+          <div class="ec-lock" style="margin-top:14px"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6 10V7a6 6 0 0 1 12 0v3h1.500A1.500 1.500 0 0 1 21 11.500v9A1.500 1.500 0 0 1 19.500 22h-15A1.500 1.500 0 0 1 3 20.500v-9A1.500 1.500 0 0 1 4.500 10zm2.500 0h7V7a3.500 3.500 0 0 0-7 0z"/></svg><b id="ec-l-lock2">Secured and Encrypted</b></div>
         </section>
 
         <div class="ec-sum-h">ORDER SUMMARY</div>
         <div class="js-summary-slot"></div>
         <div id="pay-error" class="pay-error" role="alert" hidden></div>
         <button type="submit" id="pay-btn" class="pay-btn"><span id="pay-btn-text">Complete order</span><span id="pay-spinner" class="spinner" hidden></span><span class="pb-sub">RISK FREE · 90 DAYS MONEY-BACK GUARANTEE</span></button>
-        <div class="ec-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6 10V7a6 6 0 0 1 12 0v3h1.500A1.500 1.500 0 0 1 21 11.500v9A1.500 1.500 0 0 1 19.500 22h-15A1.500 1.500 0 0 1 3 20.500v-9A1.500 1.500 0 0 1 4.500 10zm2.500 0h7V7a3.500 3.500 0 0 0-7 0z"/></svg>Your information is secure and encrypted</div>
+        <div class="ec-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6 10V7a6 6 0 0 1 12 0v3h1.500A1.500 1.500 0 0 1 21 11.500v9A1.500 1.500 0 0 1 19.500 22h-15A1.500 1.500 0 0 1 3 20.500v-9A1.500 1.500 0 0 1 4.500 10zm2.500 0h7V7a3.500 3.500 0 0 0-7 0z"/></svg><span id="ec-l-lock3">Your information is secure and encrypted</span></div>
         <p class="sub-terms legal" id="ec-terms"></p>
-        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z4"></div><div class="ec-txt" id="ec-t4"></div></div>
+        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z4"></div><div class="ed-more ec-zone" id="ec-z4b"></div><div class="ed-more ec-zone" id="ec-z4c"></div><div class="ed-more ec-zone" id="ec-z4d"></div><div class="ec-txt" id="ec-t4"></div></div>
 
         <div class="ec-why">
           <h3>Why Choose Ear Care Drops</h3>
@@ -428,7 +439,7 @@ document.addEventListener('DOMContentLoaded', function () {
               <div><b>Fast Shipping From The USA</b><span>Your order ships FREE from our U.S. warehouse and arrives in 3–5 days. Fast, reliable delivery you can trust.</span></div></li>
           </ul>
         </div>
-        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z5"></div><div class="ec-txt" id="ec-t5"></div></div>
+        <div class="ec-x"><div class="ed-img ec-zone" id="ec-z5"></div><div class="ed-more ec-zone" id="ec-z5b"></div><div class="ed-more ec-zone" id="ec-z5c"></div><div class="ed-more ec-zone" id="ec-z5d"></div><div class="ec-txt" id="ec-t5"></div></div>
       </div>
 
       <!-- nodig voor checkout.js, niet zichtbaar -->
@@ -443,7 +454,7 @@ document.addEventListener('DOMContentLoaded', function () {
   </main>
 </div>
 
-<div class="ec-note"><b>Zo werkt deze bewerker</b><br>Klik op een tekst om hem te wijzigen. Sleep een foto op een gestippeld vak om hem toe te voegen: er staan 5 vakken, onder de aanbiedingen, onder de Continue-knop, bovenaan stap 2, onder de voorwaarden en helemaal onderaan. Onder elk fotovak staat een tekstvak voor extra tekst. Lege vakken zijn op de live checkout niet zichtbaar. Stap 1 en stap 2 staan hier onder elkaar; live zijn het twee aparte schermen. Prijzen, bedragen, de productregel, de Refill-regel en de betaalvelden komen uit de checkout zelf en kan je hier niet typen. Klik rechtsboven op Publiceren om je wijzigingen live te zetten.</div>
+<div class="ec-note"><b>Zo werkt deze bewerker</b><br>Klik op een tekst om hem te wijzigen. Sleep een foto op een gestippeld vak om hem toe te voegen: er staan 5 plekken, onder de aanbiedingen, onder de Continue-knop, bovenaan stap 2, onder de voorwaarden en helemaal onderaan. Met "＋ Nog een foto" zet je tot 4 foto’s onder elkaar op één plek. Onder elk fotovak staat een tekstvak voor extra tekst. Lege vakken zijn op de live checkout niet zichtbaar. Stap 1 en stap 2 staan hier onder elkaar; live zijn het twee aparte schermen. Bedragen (prijzen, besparing, totaal), de Refill-regel en de kaartvelden komen uit de checkout zelf en kan je hier niet typen. Klik rechtsboven op Publiceren om je wijzigingen live te zetten.</div>
 <footer class="ec-foot">
   Just Jenny™ - Copyright 2026 - All Rights Reserved.
   <nav>
@@ -460,7 +471,7 @@ document.addEventListener('DOMContentLoaded', function () {
   <div class="prod-row">
     <div class="prod-thumb"><img src="" alt="Ear Care Drops"><span class="qty-badge js-ec-qty">1</span></div>
     <div class="prod-info">
-      <div class="prod-name">Ear Care Drops</div>
+      <div class="prod-name" id="ec-l-name">Ear Care Drops</div>
       <div class="prod-variant js-pack-label"></div>
       <div class="prod-save js-save" hidden></div>
     </div>

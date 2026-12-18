@@ -14,7 +14,7 @@ s = s[:body_end] + '</body>\n</html>\n'                                         
 s = s.replace('href="/checkout/assets/', f'href="{CO}/checkout/assets/').replace('src="/checkout/assets/', f'src="{CO}/checkout/assets/')
 s = s.replace('<body class="ec" data-step="1">', '<body class="ec ec-edit">')
 s = s.replace('<title>Checkout — Ear Care Drops — Just Jenny</title>', '<title>Ear Care Drops checkout – Edit &amp; publish</title>')
-CFG = ('window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img";window.JJ_BG_SEL=".no-bg";window.JJ_CONTENT_URL="/earcare-checkout/content.json";'
+CFG = ('window.JJ_NO_ALPINE=true;window.JJ_IMG_SEL=".ed-img,.ed-more";window.JJ_BG_SEL=".no-bg";window.JJ_CONTENT_URL="/earcare-checkout/content.json";'
        'window.JJ_ASSET_BASE="/earcare-checkout/";window.JJ_NO_APPLY=true;window.JJ_REPO_PREFIX="earcare-checkout/";'
        'window.JJ_LIVE_URL="https://checkout.getjustjenny.com/en/earcare";window.JJ_READY_SEL=".ec-why";window.JJ_EDITOR=true;document.documentElement.classList.add("ed");')
 HEAD = f'''<style>
@@ -22,6 +22,8 @@ HEAD = f'''<style>
 .ec-edit .ec-zone{{display:flex!important;align-items:center;justify-content:center;min-height:84px;border:2px dashed #8C949A;background:#F7F8F9 center/cover no-repeat;color:#5E676D;font-size:13px;font-weight:600;cursor:pointer}}
 .ec-edit .ec-zone:not(.has-img):before{{content:"Nieuwe foto"}}
 .ec-edit .ec-zone.has-img{{border-style:solid}}
+.ec-edit .ed-more:not(.has-img):not(.show){{display:none!important}}
+.ec-edit .ec-add{{display:block;margin:10px auto 0;border:1px solid #2C3A40;background:#fff;color:#2C3A40;border-radius:99px;padding:7px 16px;font:600 12.5px Montserrat,sans-serif;cursor:pointer}}
 .ec-edit .ec-txt{{display:block!important;min-height:22px;border:1px dashed #C3C8CC;border-radius:8px;padding:8px}}
 .ec-edit .ec-txt.ec-ph{{color:#9AA1A7;font-style:italic}}
 .ec-edit .ec-stepsep{{margin:34px 0 6px;padding:8px 12px;background:#2C3A40;color:#fff;border-radius:8px;font-weight:700;font-size:13px;text-align:center}}
@@ -46,7 +48,7 @@ document.addEventListener('DOMContentLoaded', function () {{
   slot.querySelectorAll('.js-renewal-amt').forEach(function (e) {{ e.textContent = '$39.95'; }});
   document.getElementById('pay-btn-text').textContent = 'Complete Order';
   document.querySelector('.sub-terms').textContent = 'By clicking “Complete Order”, you agree to our terms of service including arbitration agreement and class action waiver. You agree to charges at the listed price and frequency until canceled. Change or cancel anytime by logging into your portal or by emailing hello@justjennybeauty.com';
-  ['.prod-row', '.ec-refill-row', '.js-compare', '.js-ec-save', '.js-total', '.js-shipping', '.t-total .usd', '.of-p', '.js-of-sub', '.pm-group', '.mobile-checkout-footer', '.summary-mobile', '#already-purchased', '.ec-note', '#jj-timer'].forEach(function (sel) {{
+  ['.js-pack-label', '.js-price', '.qty-badge', '.cc-ph', '.ec-add', '.ec-refill-row', '.js-compare', '.js-ec-save', '.js-total', '.js-shipping', '.t-total .usd', '.of-p', '.js-of-sub', '.mobile-checkout-footer', '.summary-mobile', '#already-purchased', '.ec-note', '#jj-timer'].forEach(function (sel) {{
     document.querySelectorAll(sel).forEach(function (r) {{ r.classList.add('ed-fixed'); r.querySelectorAll('*').forEach(function (e) {{ e.classList.add('ed-fixed'); }}); }}); }});
   document.querySelectorAll('#country,#bill-country').forEach(function (e) {{ e.innerHTML = '<option>United States</option>'; }}); document.querySelector('#state').innerHTML = '<option>Select…</option>';
   document.getElementById('checkout-form').addEventListener('submit', function (e) {{ e.preventDefault(); }});
@@ -56,6 +58,15 @@ document.addEventListener('DOMContentLoaded', function () {{
     var mark = function () {{ t.classList.toggle('ec-ph', t.innerText.trim() === PH); }}; mark(); setTimeout(mark, 1500); setTimeout(mark, 4000); setTimeout(mark, 13000);
     t.addEventListener('focus', function () {{ if (t.innerText.trim() === PH) t.textContent = ''; mark(); }});
     t.addEventListener('blur', function () {{ if (!t.innerText.trim()) t.textContent = PH; mark(); }}); }});
+  // meerdere foto's per vak: knop "+ Nog een foto" toont het volgende lege vak (max. 4 per plek)
+  document.querySelectorAll('.ec-x').forEach(function (x) {{
+    var more = [].slice.call(x.querySelectorAll('.ed-more')), btn = document.createElement('button'); btn.type = 'button'; btn.className = 'ec-add ed-fixed'; btn.textContent = '＋ Nog een foto';
+    x.insertBefore(btn, x.querySelector('.ec-txt'));
+    var free = function () {{ return more.filter(function (m) {{ return !m.classList.contains('show') && !m.classList.contains('has-img'); }}); }};
+    var sync = function () {{ btn.style.display = free().length ? '' : 'none'; }};
+    btn.addEventListener('click', function (e) {{ e.preventDefault(); var n = free()[0]; if (n) n.classList.add('show'); sync(); }});
+    sync(); setInterval(sync, 1500);
+  }});
   // gesleepte foto in zijn eigen verhouding tonen
   document.querySelectorAll('.ec-zone').forEach(function (z) {{ new MutationObserver(function () {{ var m = /url\\(["']?([^"')]+)/.exec(z.style.backgroundImage || ''); if (!m) return; var im = new Image(); im.onload = function () {{ z.style.aspectRatio = im.naturalWidth + '/' + im.naturalHeight; z.style.minHeight = '0'; }}; im.src = m[1]; }}).observe(z, {{ attributes: true, attributeFilter: ['style'] }}); }});
 }});
@@ -64,9 +75,9 @@ document.addEventListener('DOMContentLoaded', function () {{
 '''
 s = s.replace('</head>', HEAD + '</head>', 1)
 s = s.replace('      <div class="ec-s2">\n', '      <div class="ec-s2">\n', 1)
-NOTE = ('<div class="ec-note"><b>Zo werkt deze bewerker</b><br>Klik op een tekst om hem te wijzigen. Sleep een foto op een gestippeld vak om hem toe te voegen: er staan 5 vakken, onder de aanbiedingen, onder de Continue-knop, bovenaan stap 2, onder de voorwaarden en helemaal onderaan. '
+NOTE = ('<div class="ec-note"><b>Zo werkt deze bewerker</b><br>Klik op een tekst om hem te wijzigen. Sleep een foto op een gestippeld vak om hem toe te voegen: er staan 5 plekken, onder de aanbiedingen, onder de Continue-knop, bovenaan stap 2, onder de voorwaarden en helemaal onderaan. Met "＋ Nog een foto" zet je tot 4 foto’s onder elkaar op één plek. '
         'Onder elk fotovak staat een tekstvak voor extra tekst. Lege vakken zijn op de live checkout niet zichtbaar. Stap 1 en stap 2 staan hier onder elkaar; live zijn het twee aparte schermen. '
-        'Prijzen, bedragen, de productregel, de Refill-regel en de betaalvelden komen uit de checkout zelf en kan je hier niet typen. Klik rechtsboven op Publiceren om je wijzigingen live te zetten.</div>')
+        'Bedragen (prijzen, besparing, totaal), de Refill-regel en de kaartvelden komen uit de checkout zelf en kan je hier niet typen. Klik rechtsboven op Publiceren om je wijzigingen live te zetten.</div>')
 s = s.replace('<footer class="ec-foot">', NOTE + '\n<footer class="ec-foot">', 1)
 os.makedirs(D + 'editor', exist_ok=True)
 open(D + 'editor/index.html', 'w').write(s)
