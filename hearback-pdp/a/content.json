@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T05:32:50.101Z",
+ "saved": "2026-12-18T05:37:31.665Z",
  "texts": [
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -85,6 +85,36 @@
    "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>p",
    "original": "From the first use, you'll notice the annoying ringing in your ears subside. For faster results, use the drops daily for the first week. Afterward, ENT specialists recommend continuing with the drops twice a week for preventative purposes.",
    "new": "From the first use, you'll notice the annoying ringing in your ears is reduced. For faster results, use the drops daily for the first week. After that, Otolaryngologists recommend using the drops twice a week to prevent it from returning."
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>p",
+   "original": "NeuroTone Drops™ contains a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore hair cells – but also protect the ear from high-pitched sounds.",
+   "new": "HearBack Drops™ contain a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore the hair cells – but also protect the ear from high-pitched sounds."
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>h3",
+   "original": "It acts at the cellular level",
+   "new": "Acts at the cellular level"
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>p",
+   "original": "The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and effectively repairs them.",
+   "new": "The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and repairs them."
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>p",
+   "original": "It contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects.",
+   "new": "Contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects."
+  },
+  {
+   "section": "Inspired by nature. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>details>p",
+   "original": "",
+   "new": "Sophora, Cortex Dictamni, Cnidium, artificial bezoar, borneol, petrolatum, tea tree oil, phytosphingosine, ceramide 3, propanediol (plant-derived), Vitis Vinifera (grape) seed oil, squalane (from sugarcane), glycerin (plant-derived), Terminalia Ferdinandiana (Kakadu plum) fruit extract."
   }
  ],
  "images": []
