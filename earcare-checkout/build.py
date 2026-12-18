@@ -47,8 +47,8 @@ document.addEventListener('DOMContentLoaded', function () {{
   slot.querySelector('.js-ec-save').textContent = '$80.05'; slot.querySelector('.js-total').textContent = '$39.95';
   slot.querySelectorAll('.js-renewal-amt').forEach(function (e) {{ e.textContent = '$39.95'; }});
   document.getElementById('pay-btn-text').textContent = 'Complete Order';
-  document.querySelector('.sub-terms').innerHTML = 'By clicking “Complete Order”, you agree to our terms of service including arbitration agreement and class action waiver. You agree to charges of $39.95 every 28 days until canceled. Cancel anytime by emailing hello@justjennybeauty.com';
-  ['.js-pack-label', '.js-price', '.qty-badge', '.cc-ph', '.ec-add', '.sub-terms', '.js-compare', '.js-ec-save', '.js-total', '.js-shipping', '.t-total .usd', '.of-p', '.js-of-sub', '.mobile-checkout-footer', '.summary-mobile', '#already-purchased', '.ec-note', '#jj-timer'].forEach(function (sel) {{
+  document.querySelector('.sub-terms').textContent = 'By clicking “Complete Order”, you agree to our terms of service including arbitration agreement and class action waiver. You agree to charges at the listed price and frequency until canceled. Cancel anytime by emailing hello@justjennybeauty.com';
+  ['.js-pack-label', '.js-price', '.qty-badge', '.cc-ph', '.ec-add', '.js-compare', '.js-ec-save', '.js-total', '.js-shipping', '.t-total .usd', '.of-p', '.js-of-sub', '.mobile-checkout-footer', '.summary-mobile', '#already-purchased', '.ec-note', '#jj-timer'].forEach(function (sel) {{
     document.querySelectorAll(sel).forEach(function (r) {{ r.classList.add('ed-fixed'); r.querySelectorAll('*').forEach(function (e) {{ e.classList.add('ed-fixed'); }}); }}); }});
   document.querySelectorAll('#country,#bill-country').forEach(function (e) {{ e.innerHTML = '<option>United States</option>'; }}); document.querySelector('#state').innerHTML = '<option>Select…</option>';
   document.getElementById('checkout-form').addEventListener('submit', function (e) {{ e.preventDefault(); }});
@@ -77,7 +77,7 @@ s = s.replace('</head>', HEAD + '</head>', 1)
 s = s.replace('      <div class="ec-s2">\n', '      <div class="ec-s2">\n', 1)
 NOTE = ('<div class="ec-note"><b>Zo werkt deze bewerker</b><br>Klik op een tekst om hem te wijzigen. Sleep een foto op een gestippeld vak om hem toe te voegen: er staan 5 plekken, onder de aanbiedingen, onder de Continue-knop, bovenaan stap 2, onder de voorwaarden en helemaal onderaan. Met "＋ Nog een foto" zet je tot 4 foto’s onder elkaar op één plek. '
         'Onder elk fotovak staat een tekstvak voor extra tekst. Lege vakken zijn op de live checkout niet zichtbaar. Stap 1 en stap 2 staan hier onder elkaar; live zijn het twee aparte schermen. '
-        'Bedragen (prijzen, besparing, totaal), de Refill-regel en de kaartvelden komen uit de checkout zelf en kan je hier niet typen. Klik rechtsboven op Publiceren om je wijzigingen live te zetten.</div>')
+        'Bedragen (prijzen, besparing, totaal) en de kaartvelden komen uit de checkout zelf en kan je hier niet typen. De voorwaardentekst onderaan kan je wel wijzigen; de link “terms of service” blijft automatisch werken. Klik rechtsboven op Publiceren om je wijzigingen live te zetten.</div>')
 s = s.replace('<footer class="ec-foot">', NOTE + '\n<footer class="ec-foot">', 1)
 os.makedirs(D + 'editor', exist_ok=True)
 open(D + 'editor/index.html', 'w').write(s)
