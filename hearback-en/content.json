@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T09:07:31.157Z",
+ "saved": "2026-12-18T09:11:20.873Z",
  "texts": [
   {
    "section": "",
@@ -277,6 +277,12 @@
    "original": "Ever since Ear Care Drops™ was recommended by [source of recommendation], it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
    "new": "Ever since Ear Care Drops™ was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
    "html": "Ever since <b>Ear Care Drops™</b> was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time."
+  },
+  {
+   "section": "",
+   "path": "div>main>h1",
+   "original": "Tinnitus is not solely due to aging or hearing damage. A new study involving 95,000 Australians shows this to be the case. It depends on...",
+   "new": "Tinnitus is not solely due to aging or hearing damage. A new study involving 95,000 Australians shows that the real reason is your hai..."
   }
  ],
  "images": [
