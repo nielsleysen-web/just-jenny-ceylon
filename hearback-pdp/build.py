@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 13
+V = 14
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -27,7 +27,11 @@ def img(name, cls='', alt=''):
 CTA = '<a class="btn" href="#offer">GET 50% OFF TODAY</a>'
 PAY = '<div class="pay"><span class="pp">PayPal</span><span class="vi">VISA</span><span class="mc"><i></i><i></i></span><span class="ax">AMEX</span></div>'
 
-bullets = [('clock','Never sleep with the TV on again'),('shield','Protects the eardrum from worsening'),('badge','Feel present in conversations again'),('heart','Noticeable difference within 24 hours!')]
+I['tvoff'] = svg('<rect x="3" y="5.5" width="18" height="11.5" rx="2"/><path d="M8.5 20.5h7M4 3.5l16 17"/>')
+I['earshield'] = svg('<path d="M12 2.5l8 3v6c0 4.6-3.4 8.4-8 9.2-4.6-.8-8-4.6-8-9.2v-6z"/><path d="M9.7 10.3a2.6 2.6 0 1 1 4.8 1.4c-.5.7-1 1.1-1 2a1.5 1.5 0 0 1-2.7.8"/>')
+I['chat'] = svg('<path d="M4 4.5h9.5A1.5 1.5 0 0 1 15 6v5a1.5 1.5 0 0 1-1.5 1.5H8.5l-3 2.5v-2.5H4A1.5 1.5 0 0 1 2.5 11V6A1.5 1.5 0 0 1 4 4.5z"/><path d="M18 9.5h2a1.5 1.5 0 0 1 1.5 1.5v4.500a1.5 1.5 0 0 1-1.5 1.5h-1v2.300L16.200 17H12"/>')
+I['h24'] = svg('<path d="M20.5 12a8.500 8.500 0 1 1-2.600-6.100"/><path d="M18.600 2.600v3.500h-3.500"/><text x="12" y="15" font-size="7.5" font-weight="700" font-family="Arial,sans-serif" text-anchor="middle" fill="currentColor" stroke="none">24</text>')
+bullets = [('tvoff','Never sleep with the TV on again'),('earshield','Protects the eardrum from worsening'),('chat','Feel present in conversations again'),('h24','Noticeable difference within 24 hours!')]
 nos = ['No chemicals','No preservatives','Lanolin-free','Without petrochemicals','Without steroids','Fragrance-free/scent-free','Paraben-free','Without flavors']
 _SL = '<circle cx="12" cy="12" r="10.2"/><path d="M4.8 4.8l14.4 14.4"/>'
 NO_IC = {
