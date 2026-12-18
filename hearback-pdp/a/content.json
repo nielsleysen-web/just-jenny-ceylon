@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T05:31:02.973Z",
+ "saved": "2026-12-18T05:32:50.101Z",
  "texts": [
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -71,8 +71,20 @@
   {
    "section": "Here's how it works",
    "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>h3",
-   "original": "Watch your tinnitus disappear",
-   "new": "Watch Your Tinnitus Disappear"
+   "original": "Watch Your Tinnitus Disappear",
+   "new": "Notice Your Tinnitus Disappearing"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(2)>div>p",
+   "original": "Tilt your head so that the affected ear is facing upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may feel a sensation similar to having water in your ear.",
+   "new": "Tilt your head so that the affected ear is upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may get the feeling like you are having water in your ear."
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>p",
+   "original": "From the first use, you'll notice the annoying ringing in your ears subside. For faster results, use the drops daily for the first week. Afterward, ENT specialists recommend continuing with the drops twice a week for preventative purposes.",
+   "new": "From the first use, you'll notice the annoying ringing in your ears is reduced. For faster results, use the drops daily for the first week. After that, Otolaryngologists recommend using the drops twice a week to prevent it from returning."
   }
  ],
  "images": []
