@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T05:29:19.827Z",
+ "saved": "2026-12-18T05:30:38.443Z",
  "texts": [
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -31,6 +31,30 @@
    "path": "section:nth-of-type(2)>div>figure>figcaption>p",
    "original": "[Quote from a real ENT specialist]",
    "new": "As an Otolaryngologist, I have been recommending the HearBack drops for several years.\n93% notice that the ringing sound reduces in the first 3 days, without the use of a hearing aid."
+  },
+  {
+   "section": "First aid for tinnitus",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Formulated to quickly treat tinnitus and relieve symptoms – such as difficulty sleeping and concentration problems.",
+   "new": "Formulated to quickly treat tinnitus and relieve symptoms, such as difficulty sleeping and concentration problems."
+  },
+  {
+   "section": "First aid for tinnitus",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>p:nth-of-type(2)",
+   "original": "Our 5-star formula safely treats tinnitus at all stages. Not only does it immediately restore control of your hearing, but it also addresses the very cause of the problem.",
+   "new": "Our 5-star formula safely treats tinnitus at all stages. Not only does it immediately restore control of your hearing, but it also addresses the root cause of the problem."
+  },
+  {
+   "section": "First aid for tinnitus",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "It penetrates deep into the ear canal and acts directly on damaged hair cells to repair them, while also strengthening the eardrum to dampen high-pitched sounds – delivering fast, visible results (unlike most other products on the market).",
+   "new": "Penetrates deep into the ear canal and goes directly to damaged hair cells to repair them, while also strengthening the eardrums to dampen high-pitched sounds.\nDelivering fast, noticeable results (unlike most other products on the market)."
+  },
+  {
+   "section": "First aid for tinnitus",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>span:nth-of-type(2)",
+   "original": "Fast and effective natural treatment to get rid of tinnitus.",
+   "new": "Fast and effective natural treatment to treat your tinnitus."
   }
  ],
  "images": []
