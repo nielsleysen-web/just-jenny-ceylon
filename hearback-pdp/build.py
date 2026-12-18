@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 19
+V = 20
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -143,6 +143,7 @@ html = f'''
   <h2 class="c">You're not alone. Authentic reviews from people like you.</h2>
   <p class="c lead">An average rating of [rating]/5 from over [number] satisfied customers</p>
   <div class="rv-g">{review(1)}{review(2)}{review(3)}</div>
+  <aside class="ctaw c">{CTA}</aside>
 </div></section>
 
 <section class="sec max"><div class="in">
@@ -167,12 +168,14 @@ html = f'''
   <p>Try it for 90 days, completely risk-free. If you don't see the results you want within 90 days or less, we don't want your money! Our 90-day money-back guarantee gives you the chance to try it without any worries.</p>
   <p>Please contact our 24/7 customer service team at hello@justjennybeauty.com to request your refund.</p>
   <p>Buying products online can seem risky, so we want you to know that ordering from us and trying them out is completely risk-free. If you're not satisfied, you get 100% of your money back.<br>We offer 24/7 email customer support. Contact us if you need assistance.</p>
+  <aside class="ctaw c">{CTA}</aside>
 </div></section>
 
 <section class="sec faq"><div class="in nar">
   <h2 class="c">Frequently Asked Questions</h2>
   <p class="c">Contact us at hello@justjennybeauty.com</p>
   {''.join(f'<details class="q"><summary>{q}{I["chev"]}</summary><p>[Answer]</p></details>' for q in faq)}
+  <aside class="ctaw c">{CTA}</aside>
 </div></section>
 
 

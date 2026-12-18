@@ -188,3 +188,4 @@ details[open] summary svg{transform:rotate(180deg)}
 .aid-bdg .aid-av .ck svg{width:11px;height:11px}
 .aid-bdg{padding:8px 20px 8px 8px}
 @media (max-width:860px){.aid-av,.aid-avi{width:46px;height:46px}.aid-bdg{padding:7px 14px 7px 7px}}
+aside.ctaw{display:block;text-align:center;margin-top:34px}
