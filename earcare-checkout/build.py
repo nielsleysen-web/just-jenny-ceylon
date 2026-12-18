@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', function () {{
   slot.querySelectorAll('.js-renewal-amt').forEach(function (e) {{ e.textContent = '$39.95'; }});
   document.getElementById('pay-btn-text').textContent = 'Complete Order';
   document.querySelector('.sub-terms').textContent = 'By clicking “Complete Order”, you agree to our terms of service including arbitration agreement and class action waiver. You agree to charges at the listed price and frequency until canceled. Change or cancel anytime by logging into your portal or by emailing hello@justjennybeauty.com';
-  ['.js-pack-label', '.js-price', '.qty-badge', '.cc-ph', '.ec-add', '.ec-refill-row', '.js-compare', '.js-ec-save', '.js-total', '.js-shipping', '.t-total .usd', '.of-p', '.js-of-sub', '.mobile-checkout-footer', '.summary-mobile', '#already-purchased', '.ec-note', '#jj-timer'].forEach(function (sel) {{
+  ['.js-pack-label', '.js-price', '.qty-badge', '.cc-ph', '.ec-add', '#ec-refill-amt', '.js-compare', '.js-ec-save', '.js-total', '.js-shipping', '.t-total .usd', '.of-p', '.js-of-sub', '.mobile-checkout-footer', '.summary-mobile', '#already-purchased', '.ec-note', '#jj-timer'].forEach(function (sel) {{
     document.querySelectorAll(sel).forEach(function (r) {{ r.classList.add('ed-fixed'); r.querySelectorAll('*').forEach(function (e) {{ e.classList.add('ed-fixed'); }}); }}); }});
   document.querySelectorAll('#country,#bill-country').forEach(function (e) {{ e.innerHTML = '<option>United States</option>'; }}); document.querySelector('#state').innerHTML = '<option>Select…</option>';
   document.getElementById('checkout-form').addEventListener('submit', function (e) {{ e.preventDefault(); }});
