@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 28
+V = 29
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -33,7 +33,7 @@ I['earshield'] = svg('<path d="M12 2.5l8 3v6c0 4.6-3.4 8.4-8 9.2-4.6-.8-8-4.6-8-
 I['chat'] = svg('<path d="M4 4.5h9.5A1.5 1.5 0 0 1 15 6v5a1.5 1.5 0 0 1-1.5 1.5H8.5l-3 2.5v-2.5H4A1.5 1.5 0 0 1 2.5 11V6A1.5 1.5 0 0 1 4 4.5z"/><path d="M18 9.5h2a1.5 1.5 0 0 1 1.5 1.5v4.500a1.5 1.5 0 0 1-1.5 1.5h-1v2.300L16.200 17H12"/>')
 I['h24'] = svg('<path d="M20.5 12a8.500 8.500 0 1 1-2.600-6.100"/><path d="M18.600 2.600v3.500h-3.500"/><text x="12" y="15" font-size="7.5" font-weight="700" font-family="Arial,sans-serif" text-anchor="middle" fill="currentColor" stroke="none">24</text>')
 bullets = [('tvoff','Never sleep with the TV on again'),('earshield','Protects the eardrum from worsening'),('chat','Feel present in conversations again'),('h24','Noticeable difference within 24 hours!')]
-nos = ['No chemicals','No preservatives','Lanolin-free','Without petrochemicals','Without steroids','Fragrance-free/scent-free','Paraben-free','Without flavors']
+nos = ['No chemicals','No preservatives','Lanolin-free','Without petrochemicals','Without steroids','Fragrance-free/scent-free','Paraben-free','No Perfume']
 _SL = '<circle cx="12" cy="12" r="10.2"/><path d="M4.8 4.8l14.4 14.4"/>'
 NO_IC = {
  'No chemicals': '<path d="M10 6.5h4M10.6 6.5v3.4l-3.3 5.9a1.3 1.3 0 0 0 1.1 1.9h7.2a1.3 1.3 0 0 0 1.1-1.9l-3.3-5.9V6.5"/>',
@@ -43,7 +43,7 @@ NO_IC = {
  'Without steroids': '<path d="M15.6 7.2l1.6 1.6M16.4 8l-6.8 6.8-1.8.4.4-1.8L15 6.6M11 9.8l1.2 1.2M9.6 11.2l1.2 1.2M7.8 16.2l-1.2 1.2"/>',
  'Fragrance-free/scent-free': '<rect x="9" y="10.5" width="6" height="7" rx="1.3"/><path d="M10.5 10.5V9h3v1.5M12 9V7.4M14.3 7.2h1.4M14.6 5.9l1 .6M14.6 8.5l1-.6"/>',
  'Paraben-free': '<path d="M10.2 17V8h2.6a2.4 2.4 0 0 1 0 4.8h-2.6"/>',
- 'Without flavors': '<circle cx="12" cy="10.2" r="3.4"/><path d="M12 13.6v4.2M10.4 9.4c.6-.9 1.6-.9 2.2 0"/>',
+ 'No Perfume': '<rect x="9" y="11" width="6.5" height="6.5" rx="1.4"/><path d="M10.8 11V9.2h2.9V11M11.6 9.2V7.6h1.3M8.8 7.4h.01M7.6 8.6h.01M7.6 6.2h.01"/>',
 }
 def noicon(t):
     return f'<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{NO_IC[t]}{_SL}</svg>'
