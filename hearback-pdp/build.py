@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 12
+V = 13
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -29,6 +29,19 @@ PAY = '<div class="pay"><span class="pp">PayPal</span><span class="vi">VISA</spa
 
 bullets = [('clock','Never sleep with the TV on again'),('shield','Protects the eardrum from worsening'),('badge','Feel present in conversations again'),('heart','Noticeable difference within 24 hours!')]
 nos = ['No chemicals','No preservatives','Lanolin-free','Without petrochemicals','Without steroids','Fragrance-free/scent-free','Paraben-free','Without flavors']
+_SL = '<circle cx="12" cy="12" r="10.2"/><path d="M4.8 4.8l14.4 14.4"/>'
+NO_IC = {
+ 'No chemicals': '<path d="M10 6.5h4M10.6 6.5v3.4l-3.3 5.9a1.3 1.3 0 0 0 1.1 1.9h7.2a1.3 1.3 0 0 0 1.1-1.9l-3.3-5.9V6.5"/>',
+ 'No preservatives': '<rect x="8" y="9" width="8" height="8.5" rx="1.4"/><path d="M8.6 9V7.2h6.8V9M10.5 12.5h3"/>',
+ 'Lanolin-free': '<path d="M8.2 15.5a2.3 2.3 0 0 1-.6-4.4 2.6 2.6 0 0 1 4.4-2.6 2.6 2.6 0 0 1 4.4 2.6 2.3 2.3 0 0 1-.6 4.4z"/><path d="M10 15.5v2M14 15.5v2"/>',
+ 'Without petrochemicals': '<path d="M12 6.2s4 4.3 4 7.2a4 4 0 0 1-8 0c0-2.9 4-7.2 4-7.2z"/><path d="M10.4 14a1.7 1.7 0 0 0 1.6 1.4"/>',
+ 'Without steroids': '<path d="M15.6 7.2l1.6 1.6M16.4 8l-6.8 6.8-1.8.4.4-1.8L15 6.6M11 9.8l1.2 1.2M9.6 11.2l1.2 1.2M7.8 16.2l-1.2 1.2"/>',
+ 'Fragrance-free/scent-free': '<rect x="9" y="10.5" width="6" height="7" rx="1.3"/><path d="M10.5 10.5V9h3v1.5M12 9V7.4M14.3 7.2h1.4M14.6 5.9l1 .6M14.6 8.5l1-.6"/>',
+ 'Paraben-free': '<path d="M10.2 17V8h2.6a2.4 2.4 0 0 1 0 4.8h-2.6"/>',
+ 'Without flavors': '<circle cx="12" cy="10.2" r="3.4"/><path d="M12 13.6v4.2M10.4 9.4c.6-.9 1.6-.9 2.2 0"/>',
+}
+def noicon(t):
+    return f'<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{NO_IC[t]}{_SL}</svg>'
 faq = ['Does it really work for tinnitus?','How quickly do I notice results?','Is it safe?','Are there any side effects?',"Does it work even if I've had tinnitus for several years?",'Can I use it in conjunction with my current treatment?','Can it come back if I stop using it?',"What if it doesn't work for me?"]
 ings = [('ing1','Astragalus','Cellular repair in the ears'),('ing2','Glycerine','Sound transmission'),('ing3','Norwegian Angelica','Relaxation of the eardrum'),('ing4','Safflower','Blood circulation in the ears'),('ing5','Chamomile','Anti-inflammatory'),('ing6','Vitamin E','Antioxidant protection')]
 # (key, label, title, total, was, save, per, badge, img)
@@ -68,7 +81,7 @@ html = f'''
     <h2>Recommended by ENT specialists. Tested by laboratory experts.</h2>
     <p>NeuroTone Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.</p>
     <p>Even today we continue to optimize the product in collaboration with dermatologists and laboratories.</p>
-    <ul class="nos">{''.join(f'<li><span class="ic sm">{I["no"]}</span>{t}</li>' for t in nos)}</ul>
+    <ul class="nos">{''.join(f'<li><span class="ic sm">{noicon(t)}</span>{t}</li>' for t in nos)}</ul>
   </div>
   <figure class="doc">{img('ph','doc-img','Photo of the specialist')}<figcaption><p>[Quote from a real ENT specialist]</p><b>– [Name, title]</b></figcaption></figure>
 </div></section>
