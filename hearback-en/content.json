@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T09:20:32.182Z",
+ "saved": "2026-12-18T09:20:48.432Z",
  "texts": [
   {
    "section": "",
@@ -307,6 +307,12 @@
    "path": "div>main>div:nth-of-type(5)>p:nth-of-type(1)",
    "original": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only alleviate the initial symptoms.",
    "new": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only treat the initial symptoms."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(5)>p:nth-of-type(2)",
+   "original": "Truly effective treatments are rarely prescribed. Because if everyone were to truly recover, where would the profit be then?",
+   "new": "Truly effective treatments are rarely prescribed. Because if everyone were to be recover from tinnitus, where would the profit be then?"
   }
  ],
  "images": [
