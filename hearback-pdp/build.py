@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 10
+V = 11
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -60,18 +60,7 @@ html = f'''
     <ul class="ib">{''.join(f'<li><span class="ic">{I[i]}</span>{t}</li>' for i,t in bullets)}</ul>
     <div class="ctaw">{CTA}<p class="guar">100% risk-free money back guarantee</p></div>
   </div>
-  <div class="hm">
-    <div class="hm-pic">{img('use','hm-use','Drops being applied in the ear')}{img('product-cut','hm-prod','HearBack Drops')}</div>
-    <div class="hm-ben">
-      <div class="hm-t">HearBack Drops™</div>
-      <ul>
-        <li><span class="ck">{I['check']}</span>Restores hair cells</li>
-        <li><span class="ck">{I['check']}</span>Limits damage caused by high-pitched sounds</li>
-        <li><span class="ck">{I['check']}</span>100% natural</li>
-        <li><span class="ck">{I['check']}</span>Noticeable difference immediately</li>
-      </ul>
-    </div>
-  </div>
+  {img('hero','hero-img','NeuroTone Drops')}
 </div></section>
 
 <section class="sec ent"><div class="in g2">
