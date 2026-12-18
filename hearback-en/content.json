@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T04:05:05.453Z",
+ "saved": "2026-12-18T09:07:31.157Z",
  "texts": [
   {
    "section": "",
@@ -270,6 +270,13 @@
    "path": "div:nth-of-type(1)>main>section>div:nth-of-type(11)>div:nth-of-type(2)>div:nth-of-type(1)>b",
    "original": "Name Surname",
    "new": "Angela Clemmet"
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(10)>p:nth-of-type(1)",
+   "original": "Ever since Ear Care Drops™ was recommended by [source of recommendation], it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "new": "Ever since Ear Care Drops™ was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "html": "Ever since <b>Ear Care Drops™</b> was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time."
   }
  ],
  "images": [
