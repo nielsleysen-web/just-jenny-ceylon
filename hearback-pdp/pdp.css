@@ -140,7 +140,13 @@ details[open] summary svg{transform:rotate(180deg)}
   .eff-g{grid-template-columns:1fr;grid-template-areas:none;gap:24px}
   .eff-g>*{grid-area:auto!important}
   .ing-g{grid-template-columns:1fr 1fr}
-  .rv-g{grid-template-columns:1fr}
+  .rv-g{display:flex;grid-template-columns:none;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:30px -20px 0;padding:0 20px 10px}
+  .rv-g::-webkit-scrollbar{display:none}
+  .rvs .rv{flex:0 0 82%;scroll-snap-align:center}
+  .rvs .rv-img{aspect-ratio:16/11}
+  .rvs .rv-b{padding:14px 16px 16px}
+  .rvs .rv-b h4{font-size:16px}
+  .rvs .rv-b p{font-size:13.5px;margin:8px 0}
   .offer{grid-template-columns:1fr;padding:24px 18px}
   .of-img{max-width:260px;width:100%;margin:0 auto}
   .btn{width:100%;max-width:420px}
