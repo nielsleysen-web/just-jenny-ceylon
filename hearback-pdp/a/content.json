@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T05:41:26.821Z",
+ "saved": "2026-12-18T05:58:54.130Z",
  "texts": [
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -166,6 +166,26 @@
    "original": "Written on: [date]",
    "new": "Written on: December 8, 2026",
    "html": "<b>Written on: </b>December 8, 2026"
+  },
+  {
+   "section": "Maximum support against tinnitus",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Try NeuroTone Drops™ now completely risk-free – at a truly affordable price!",
+   "new": "Try HearBack Drops™ now completely risk-free – at a affordable price!"
+  },
+  {
+   "section": "Maximum support against tinnitus",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "50% Off – NeuroTone™",
+   "new": "50% Off – HearBack Drops™",
+   "html": "<b>50% Off</b> – HearBack Drops™"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(8)>p",
+   "original": "",
+   "new": "",
+   "html": "Then it costs you absolutely nothing!<br><br><br><b>Our guarantee:</b><br><br><br>– 90-day money back guarantee <br>– No questions asked <br>– We even pay the return shipping costs"
   }
  ],
  "images": [
