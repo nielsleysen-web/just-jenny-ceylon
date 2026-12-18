@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T05:30:38.443Z",
+ "saved": "2026-12-18T05:31:02.973Z",
  "texts": [
   {
    "section": "HearBack Drops™ stops the constant ringing without",
@@ -55,6 +55,24 @@
    "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>span:nth-of-type(2)",
    "original": "Fast and effective natural treatment to get rid of tinnitus.",
    "new": "Fast and effective natural treatment to treat your tinnitus."
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(1)>div>h3",
+   "original": "Wash your hands",
+   "new": "Wash Your Hands"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(2)>div>h3",
+   "original": "Treat tinnitus",
+   "new": "Treat Your Tinnitus"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>h3",
+   "original": "Watch your tinnitus disappear",
+   "new": "Watch Your Tinnitus Disappear"
   }
  ],
  "images": []
