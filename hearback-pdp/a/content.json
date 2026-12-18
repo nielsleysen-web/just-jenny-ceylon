@@ -1,1 +1,12 @@
-{}
+{
+ "saved": "2026-12-18T05:13:00.411Z",
+ "texts": [
+  {
+   "section": "NeuroTone™ stops the constant ringing without mask",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>h1",
+   "original": "NeuroTone™ stops constant noise in your ears without background music to mask it and restores hair cells in less than 4 days",
+   "new": "NeuroTone™ stops the constant ringing without masking background music and restores hair cells in less than 4 days"
+  }
+ ],
+ "images": []
+}
