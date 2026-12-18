@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 18
+V = 19
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -175,11 +175,6 @@ html = f'''
   {''.join(f'<details class="q"><summary>{q}{I["chev"]}</summary><p>[Answer]</p></details>' for q in faq)}
 </div></section>
 
-<section class="sec bun" id="offer"><div class="in">
-  <div class="bun-h"><h2 class="c">Choose your offer</h2>{PAY}<p class="c tpl">[rating]/5 out of [number] reviews</p></div>
-  <div class="bun-g">{''.join(bcard(*b) for b in bundles)}</div>
-  <div class="ctaw">{CTA}</div>
-</div></section>
 
 '''
 
