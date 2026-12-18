@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T03:11:29.492Z",
+ "saved": "2026-12-18T03:27:44.853Z",
  "texts": [
   {
    "section": "",
@@ -234,6 +234,219 @@
    "path": "div>main>p:nth-of-type(32)",
    "original": "Aiutano il timpano ad attenuare le onde sonore intense, dando così alle cellule ciliate lo spazio per recuperare.",
    "new": "They help the eardrum dampen intense sound waves, thereby giving the hair cells room to recover."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(33)",
+   "original": "Allo stesso tempo, riparano le cellule ciliate danneggiate in modo da poter percepire di nuovo il suono nella sua forma originale – e il fischio persistente scompare.",
+   "new": "At the same time, they repair damaged hair cells so that sound can once again be perceived in its original form, and the persistent whistling disappears."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(34)",
+   "original": "Le gocce possono essere usate in tutte le fasi, anche a scopo preventivo, ma sono particolarmente preziose quando i segnali d'allarme sono già evidenti: un fischio costante, difficoltà a dormire o concentrazione ridotta.",
+   "new": "The drops can be used at any stage, even for preventive purposes, but they are especially valuable when warning signs are already apparent: a constant ringing sound, difficulty sleeping, or reduced concentration."
+  },
+  {
+   "section": "",
+   "path": "div>main>h2:nth-of-type(5)",
+   "original": "Come funziona NeuroTone Gocce™?",
+   "new": "How does HearBack Drops™ work?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(35)",
+   "original": "Il trattamento funziona così: prima versi il liquido nell'orecchio, il che può dare una breve sensazione di avere \"acqua nelle orecchie\".",
+   "new": "The treatment works like this: first, you pour the liquid into your ear, which may give a feeling like having \"water in your ears.\""
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(36)",
+   "original": "Lì, gli ingredienti vengono assorbiti dal timpano e proseguono verso le cellule ciliate.",
+   "new": "There, the ingredients are absorbed by the eardrum and continue on toward the hair cells."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(37)",
+   "original": "NeuroTone Gocce™ contiene sostanze come Astragalo e glicerina.",
+   "new": "HearBack Drops™ contains substances such as Astragalus and glycerin."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(38)",
+   "original": "L'Astragalo fa sì che il timpano riceva le sostanze nutritive giuste per poter attenuare le onde sonore.",
+   "new": "The astragalus in the drops provide the eardrum the proper nutrients to dampen sound waves."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(39)",
+   "original": "Se questo non avviene, le cellule ciliate non ottengono mai il riposo di cui hanno bisogno per potersi rigenerare.",
+   "new": "If this does not happen, the hair cells never get the rest they need to be able to regenerate."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(40)",
+   "original": "La glicerina fornisce poi alle cellule ciliate il nutrimento necessario affinché possano ripararsi da sole.",
+   "new": "Glycerin then provides the hair cells with the nutrients they need to repair themselves."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(41)",
+   "original": "Come risultato, le cellule ciliate possono di nuovo trasformare le onde sonore in toni chiari – e il costante \"fischio\" scompare.",
+   "new": "As a result, the hair cells can once again transform sound waves into clear tones, and the constant \"whistling\" disappears."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(42)",
+   "original": "È importante notare che NeuroTone Gocce™ garantisce un lungo periodo senza sintomi.",
+   "new": "It is important to note that HearBack Drops™ ensures a long period without symptoms."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(43)",
+   "original": "Non è chiaro se l'acufene scompaia per sempre, ma con ogni probabilità non tornerà nei prossimi 5 anni.",
+   "new": "It is unclear whether the tinnitus will disappear for good, but it will not return within the next 5 years."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(44)",
+   "original": "Prima di tutto, il prodotto fa sì che le cellule ciliate non vengano nuovamente danneggiate.",
+   "new": "First of all, the product ensures that the hair cells are not damaged again."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(45)",
+   "original": "Questo impedisce la comparsa di toni acuti.",
+   "new": "This prevents the appearance of high-pitched tones."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(46)",
+   "original": "Poi il corpo si abitua alla nuova condizione e la accetta come normale.",
+   "new": "Then the hair cells get used to the new condition and accepts it as normal."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(47)",
+   "original": "Se in futuro non ci si espone a suoni estremamente forti, l'acufene di solito non ritorna.",
+   "new": "If you just avoid exposure to extremely loud sounds in the future, the tinnitus usually does not return."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(48)",
+   "original": "Consiglio a tutti i nostri lettori di iniziare il trattamento il prima possibile. Prima inizi, minore è il rischio di malattie conseguenti legate all'acufene.",
+   "new": "I advise all our readers to begin treatment as soon as possible. The sooner you start, the lower the risk of subsequent conditions linked to tinnitus."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(49)",
+   "original": "Sul sito ufficiale puoi saperne di più sulle caratteristiche principali delle gocce e leggere le esperienze dirette degli utenti.",
+   "new": "On the official website, you can read more about the main features of the drops and read about the direct experiences of users."
+  },
+  {
+   "section": "",
+   "path": "div>main>h2:nth-of-type(6)",
+   "original": "In conclusione vorrei dire che...",
+   "new": "In conclusion, I would like to say that..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(50)",
+   "original": "Quando ci troviamo di fronte a un problema, spesso ci rivolgiamo a chi ci è più vicino – amici, la mamma o altri familiari.",
+   "new": "When we are faced with a problem, we often turn to those closest to us, friends, our mother, or other family members."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(51)",
+   "original": "Ovviamente ci vogliono bene.",
+   "new": "Obviously, they care about us."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(52)",
+   "original": "Ma capiscono davvero come ci sentiamo?",
+   "new": "But do they really understand how we feel?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(53)",
+   "original": "Sono davvero pronti a risolvere un problema come l'acufene?",
+   "new": "Are they truly prepared to solve a problem like tinnitus?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(54)",
+   "original": "Lo hanno vissuto loro stessi – e sono riusciti a liberarsene?",
+   "new": "Did they experience it themselves, and did they manage to get rid of it?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(55)",
+   "original": "Non dico che non devi fidarti dei tuoi cari, ma ti invito a rifletterci.",
+   "new": "I’m not saying you shouldn’t trust your loved ones, but I do invite you to reflect on it."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(56)",
+   "original": "NeuroTone Gocce™ ha proprietà rigenerative documentate che rafforzano sia le cellule ciliate sia il timpano.",
+   "new": "HearBack Drops™ has clinically proven regenerative properties that strengthen both the hair cells and at the same time suppress the loud sound waves."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(57)",
+   "original": "Aiutano inoltre l'orecchio a trasformare correttamente le onde sonore – così i fischi acuti scompaiono.",
+   "new": "They also help the ear to correctly process sound waves, so high-pitched whistling sounds disappear."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(58)",
+   "original": "E soprattutto: già entro 7 giorni la maggior parte delle persone nota risultati evidenti.",
+   "new": "And above all: most people notice clear results within just 7 days."
+  },
+  {
+   "section": "",
+   "path": "div>main>h2:nth-of-type(7)",
+   "original": "Come si può acquistare?",
+   "new": "How can you purchase it?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(59)",
+   "original": "Puoi ordinare NeuroTone Gocce™ solo QUI – tramite il sito ufficiale del produttore.\nSe provi ad acquistarle in negozio o su altri siti web, il rischio di ricevere un falso è alto.",
+   "new": "You can order HearBack Drops™ only HERE – via the manufacturer’s official website.\n\n\nIf you try to purchase them in a store or on other websites, there is a high risk of receiving a counterfeit product."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(8)>a",
+   "original": "Riscatta lo sconto e verifica lo stock",
+   "new": "Redeem discount and check stock availability"
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(9)>h3",
+   "original": "OFFERTA LIMITATA",
+   "new": "LIMITED OFFER"
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(9)>p:nth-of-type(1)",
+   "original": "Da quando NeuroTone Gocce™ è stato consigliato da [fonte della raccomandazione], è diventato una vera tendenza sia in Italia che in Svizzera, diffondendosi rapidamente sui social media. La domanda è cresciuta fortemente e le scorte sono andate esaurite a tempo record.",
+   "new": "Ever since HearBack Drops™ was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "html": "Ever since <b>HearBack Drops™</b> was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(9)>p:nth-of-type(2)",
+   "original": "Scorte limitate! Acquista il tuo ora con il 50% DI SCONTO + SPEDIZIONE GRATUITA prima che sia troppo tardi.",
+   "new": "Limited stock! Buy yours now at 50% OFF + FREE SHIPPING before it’s too late.",
+   "html": "Limited stock! Buy yours now at <b>50% OFF + FREE SHIPPING</b> before it’s too late."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(9)>p:nth-of-type(3)",
+   "original": "N.B.: Questo prodotto NON è disponibile su Amazon né nella tua farmacia locale.",
+   "new": "PS: This product is NOT available on Amazon or at your local pharmacy.",
+   "html": "PS: This product is <b>NOT</b> available on Amazon or at your local pharmacy."
   }
  ],
  "images": []
