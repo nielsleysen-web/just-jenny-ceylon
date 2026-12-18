@@ -3,7 +3,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-pdp/assets/'
-V = 25
+V = 26
 
 def svg(p, w=26):
     return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>'
@@ -24,7 +24,8 @@ I = {
 }
 def img(name, cls='', alt=''):
     return f'<div class="ed-img {cls}" role="img" aria-label="{alt}" style="background-image:url({A}{name}.webp?v={V})"></div>'
-CTA = '<a class="btn" href="#offer">GET 50% OFF TODAY</a>'
+CHECKOUT = 'https://checkout.getjustjenny.com/en/earcare'
+CTA = f'<a class="btn" href="{CHECKOUT}">GET 50% OFF TODAY</a>'
 PAY = '<div class="pay"><span class="pp">PayPal</span><span class="vi">VISA</span><span class="mc"><i></i><i></i></span><span class="ax">AMEX</span></div>'
 
 I['tvoff'] = svg('<rect x="3" y="5.5" width="18" height="11.5" rx="2"/><path d="M8.5 20.5h7M4 3.5l16 17"/>')
@@ -205,6 +206,7 @@ for t in 'abc':
     ED = (f'<script>{CFG}window.JJ_NO_APPLY=true;window.JJ_REPO_PREFIX="hearback-pdp/a/";window.JJ_LIVE_URL=location.origin+"/Hearback";window.JJ_READY_SEL=".bun";window.JJ_EDITOR=true;document.documentElement.classList.add("ed");</script>\n'
           '<script defer src="/apply-content.js?v=sg3"></script>\n<link rel="stylesheet" href="/editor/editor.css">\n<script defer src="/editor/editor.js?v=sg5"></script>\n')
     TRACK = '<script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>\n'
+    TRACK += '<script>document.addEventListener("click",function(e){var i=e.target.closest&&e.target.closest(".ed-img");if(!i||e.target.closest("a"))return;var b=document.querySelector("a.btn");if(b)b.click()});</script>\n<style>.ed-img{cursor:pointer}</style>\n'
     if not os.path.exists(D + 'a/content.json'):
         open(D + 'a/content.json', 'w').write('{}')
     os.makedirs(D + 'a/editor', exist_ok=True)

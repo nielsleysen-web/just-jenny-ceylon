@@ -34,7 +34,7 @@ p{margin:0 0 14px}
 .ib li{display:flex;align-items:center;gap:14px;font-size:17px;padding:9px 0}
 .ib .ic{width:40px;height:40px;border-radius:12px;background:var(--accs)}
 .guar{font-size:13.5px;color:var(--muted);font-style:italic;margin:10px 0 0;padding-left:4px}
-.hero-img{aspect-ratio:886/831;box-shadow:0 24px 60px -30px rgba(10,30,60,.45)}
+.hero-img{aspect-ratio:1/1;box-shadow:0 24px 60px -30px rgba(10,30,60,.45)}
 /* ENT */
 .nos{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .nos li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;font-size:12.5px;line-height:1.3;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 8px}
@@ -197,3 +197,7 @@ details[open] summary svg{transform:rotate(180deg)}
 .aid-bdg{padding:8px 20px 8px 8px}
 @media (max-width:860px){.aid-av,.aid-avi{width:46px;height:46px}.aid-bdg{padding:7px 14px 7px 7px}}
 aside.ctaw{display:block;text-align:center;margin-top:34px}
+
+/* hero-foto vierkant en groter (origineel formaat volledig zichtbaar) */
+.hero .g2{grid-template-columns:1fr 1.18fr;gap:44px}
+@media (max-width:860px){.hero .g2{grid-template-columns:1fr}.hero-img{margin:0 -8px}}
