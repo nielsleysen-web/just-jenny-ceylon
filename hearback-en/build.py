@@ -3,7 +3,7 @@
 import os, json, html
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-en/assets/'
-V = 8
+V = 9
 PDP = 'https://shop.getjustjenny.com/Hearback'
 T = json.load(open(D + 'source_texts.json'))
 def t(path): return html.escape(T[path], quote=False)
@@ -127,7 +127,6 @@ src = f'''<!DOCTYPE html>
 </head><body>
 <header class="mast"><div class="mast-in"><a class="logo" href="#" aria-label="Health Today"><span class="ed-img logo-img" style="background-image:url({A}logo2.webp)"></span></a></div><div class="prog"><i id="prog"></i></div></header>
 <div class="wrap"><main class="art">{article}</main>{side}</div>
-{sticky}
 <script>document.addEventListener('click',function(e){{if(window.JJ_EDITOR)return;var t=e.target.closest('.art-img,.fig-img,.pc-img,.sb-img,.stk-img');if(!t)return;var a=document.querySelector('a.btn[href*="/Hearback"]');location.href=a?a.href:'{PDP}'}});function jjRep(e){{e.classList.toggle('on');var n=e.closest('.cm').nextElementSibling;if(n)n.classList.toggle('open')}}(function(){{var b=document.getElementById('prog'),s=document.getElementById('stk'),pc=document.querySelector('.pcard');function f(){{var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';if(s&&pc){{var r=pc.getBoundingClientRect();s.classList.toggle('on',r.top<window.innerHeight*0.2)}}}}addEventListener('scroll',f,{{passive:true}});f()}})();</script>
 <script src="https://jjb-profit-dashboard.vercel.app/jjb-track.js" defer></script>
 </body></html>'''
