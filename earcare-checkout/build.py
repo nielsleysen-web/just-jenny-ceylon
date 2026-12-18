@@ -38,7 +38,7 @@ HEAD = f'''<style>
 document.addEventListener('DOMContentLoaded', function () {{
   var P = {{1: [60, 29.95], 2: [120, 39.95], 3: [180, 49.95]}}, f = function (n) {{ return '$' + n.toFixed(2); }};
   document.querySelectorAll('.offer').forEach(function (o) {{ var k = +o.dataset.k, p = P[k]; o.querySelector('.js-of-was').textContent = f(p[0]); o.querySelector('.js-of-price').textContent = f(p[1]);
-    o.querySelector('.js-of-sub').innerHTML = (k > 1 ? 'Only ' + f(p[1] / k) + ' per bottle · ' : '') + '<span class="of-save">Save ' + f(p[0] - p[1]) + '</span>'; }});
+    o.querySelector('.js-of-sub').textContent = (k > 1 ? 'Only ' + f(p[1] / k) + ' per bottle' : ''); o.querySelector('.js-of-save').textContent = 'Save ' + f(p[0] - p[1]); }});
   var slot = document.querySelector('.js-summary-slot'), tpl = document.getElementById('summary-template');
   slot.appendChild(tpl.content.cloneNode(true));
   slot.querySelector('.prod-thumb img').src = 'https://shop.getjustjenny.com/hearback-pdp/assets/ec-2.webp';
