@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T09:20:48.432Z",
+ "saved": "2026-12-18T09:22:49.894Z",
  "texts": [
   {
    "section": "",
@@ -313,6 +313,12 @@
    "path": "div>main>div:nth-of-type(5)>p:nth-of-type(2)",
    "original": "Truly effective treatments are rarely prescribed. Because if everyone were to truly recover, where would the profit be then?",
    "new": "Truly effective treatments are rarely prescribed. Because if everyone were to be recover from tinnitus, where would the profit be then?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(27)",
+   "original": "Ear Care Drops™ contains substances such as Astragalus and glycerin.",
+   "new": "Ear Care Drops™ is made with ingredients such as Astragalus and glycerin."
   }
  ],
  "images": [
