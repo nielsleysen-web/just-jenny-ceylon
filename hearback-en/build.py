@@ -3,8 +3,8 @@
 import os, json, html
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 A = '/hearback-en/assets/'
-V = 11
-PDP = 'https://shop.getjustjenny.com/Hearback'
+V = 12
+PDP = '/Hearback'  # relatief: funnel blijft op hetzelfde domein (shop.getjustjenny.com óf try.justjennybeauty.com)
 T = json.load(open(D + 'source_texts.json'))
 def t(path): return html.escape(T[path], quote=False)
 def p(n): return T[f'div>main>p:nth-of-type({n})']
