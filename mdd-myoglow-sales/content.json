@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:49:09.287Z",
+ "saved": "2026-12-23T08:59:03.466Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -87,10 +87,10 @@
    "new": "From the first use, you'll notice that your arms will feel more dense and less soft. We recommend using the MyoGlow for the first week every single day to see the fastest results."
   },
   {
-   "section": "Effective against tinnitus in all stages",
+   "section": "Effective against flabby arms in all stages",
    "path": "section:nth-of-type(5)>div>p",
-   "original": "NeuroTone Drops™ contains a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore hair cells – but also protect the ear from high-pitched sounds.",
-   "new": "Ear Care Drops™ contain a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore the hair cells – but also protect the ear from high-pitched sounds."
+   "original": "Ear Care Drops™ contain a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore the hair cells – but also protect the ear from high-pitched sounds.",
+   "new": "MyoGlow™ contains a unique combination of proven technologies that does not only tightens the skin around the arm, but also stimulates the fibroblasts to get activated again."
   },
   {
    "section": "Effective against tinnitus in all stages",
@@ -99,16 +99,16 @@
    "new": "Acts at the cellular level"
   },
   {
-   "section": "Effective against tinnitus in all stages",
+   "section": "Effective against flabby arms in all stages",
    "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>p",
-   "original": "The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and effectively repairs them.",
-   "new": "The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and repairs them."
+   "original": "The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and repairs them.",
+   "new": "The powerful heat therapy opens up the capillaries so that more blood and oxygen can flow through the slack skin."
   },
   {
-   "section": "Effective against tinnitus in all stages",
+   "section": "Effective against flabby arms in all stages",
    "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>p",
-   "original": "It contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects.",
-   "new": "Contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects."
+   "original": "Contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects.",
+   "new": "Made to work on a sensitives kin, and doesn't heat over 68°F – so you don't have to worry about hurting your skin."
   },
   {
    "section": "Inspired by nature. Clinically tested.",
@@ -306,6 +306,24 @@
    "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(1)>div>p",
    "original": "Wash your hands with mild soap and warm water before use.",
    "new": "Make sure there is nothing between your arms and the MyoGlow device."
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>h3",
+   "original": "No steroids or chemicals",
+   "new": "Sensitive Skin Safe"
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(5)>p",
+   "original": "High-quality natural ingredients treat tinnitus instantly and give you back control.",
+   "new": "High-quality, proven technology that tightens the skin and prevents it from starting to sag again."
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(6)>p",
+   "original": "Dermatologically tested and suitable for use by people of all ages.",
+   "new": "Dermatologically tested and suitable for all skin types and all ages."
   }
  ],
  "images": [
