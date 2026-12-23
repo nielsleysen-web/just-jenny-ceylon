@@ -220,3 +220,13 @@ aside.ctaw{display:block;text-align:center;margin-top:34px}
 .nos li:nth-child(6)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232f7bd1' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10.9' stroke-width='1.2'/%3E%3Cg transform='translate%285.5 5.5%29 scale%28.54%29' stroke-width='2.5'%3E%3Cpath d='M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76' /%3E %3Cpath d='m16 9-5.5 5.5L8 12' /%3E%3C/g%3E%3C/svg%3E")}
 .nos li:nth-child(7)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232f7bd1' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10.9' stroke-width='1.2'/%3E%3Cg transform='translate%285.5 5.5%29 scale%28.54%29' stroke-width='2.5'%3E%3Cpath d='m19 5 3-3' /%3E %3Cpath d='m2 22 3-3' /%3E %3Cpath d='M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z' /%3E %3Cpath d='M7.5 13.5 10 11' /%3E %3Cpath d='M10.5 16.5 13 14' /%3E %3Cpath d='m12 6 6 6 2.3-2.3a2.4 2.4 0 0 0 0-3.4l-2.6-2.6a2.4 2.4 0 0 0-3.4 0Z' /%3E%3C/g%3E%3C/svg%3E")}
 .nos li:nth-child(8)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232f7bd1' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10.9' stroke-width='1.2'/%3E%3Cg transform='translate%285.5 5.5%29 scale%28.54%29' stroke-width='2.5'%3E%3Cpath d='M6 20a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2' /%3E %3Cpath d='M8 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14' /%3E %3Cpath d='M10 20h4' /%3E %3Ccircle cx='16' cy='20' r='2' /%3E %3Ccircle cx='8' cy='20' r='2' /%3E%3C/g%3E%3C/svg%3E")}
+/* technologies (2 videos) */
+.tech-g{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+.tech-c{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.tech-vid{aspect-ratio:16/9;border-radius:0;position:relative;overflow:hidden}
+.tech-vid .jj-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tech-b{padding:20px 22px 24px}
+.tech-b .kick{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.tech-b h3{font-size:20px;margin-bottom:6px}
+.tech-b p{color:var(--muted);margin:0}
+@media (max-width:860px){.tech-g{grid-template-columns:1fr;gap:16px;margin-top:24px}}

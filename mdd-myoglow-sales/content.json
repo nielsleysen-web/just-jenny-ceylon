@@ -111,12 +111,6 @@
    "new": "Made to work on a sensitives kin, and doesn't heat over 68°F – so you don't have to worry about hurting your skin."
   },
   {
-   "section": "Inspired by nature. Clinically tested.",
-   "path": "section:nth-of-type(6)>div>details>p",
-   "original": "",
-   "new": "Sophora, Cortex Dictamni, Cnidium, artificial bezoar, borneol, petrolatum, tea tree oil, phytosphingosine, ceramide 3, propanediol (plant-derived), Vitis Vinifera (grape) seed oil, squalane (from sugarcane), glycerin (plant-derived), Terminalia Ferdinandiana (Kakadu plum) fruit extract."
-  },
-  {
    "section": "You're not alone. Authentic reviews from people li",
    "path": "section:nth-of-type(7)>div>div>article:nth-of-type(1)>div:nth-of-type(2)>h4",
    "original": "[Customer name]",
@@ -448,19 +442,19 @@
  ],
  "images": [
   {
-   "key": ".ed-img#13",
+   "key": ".ed-img#9",
    "label": "ed-img",
    "src": "assets/uploads/ed-img-12.webp?v=mxsk8u9q",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#14",
+   "key": ".ed-img#10",
    "label": "ed-img",
    "src": "assets/uploads/ed-img-13.webp?v=mxsk8u9q",
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#15",
+   "key": ".ed-img#11",
    "label": "ed-img",
    "src": "assets/uploads/ed-img-14.webp?v=mxsk8u9q",
    "type": "image/webp"
@@ -490,39 +484,9 @@
    "type": "image/webp"
   },
   {
-   "key": ".ed-img#16",
+   "key": ".ed-img#12",
    "label": "ed-img",
    "src": "assets/uploads/ed-img-16.webp?v=mxsltd8p",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#7",
-   "label": "ed-img",
-   "src": "assets/uploads/ed-img-7.webp?v=mxsm1fq5",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#8",
-   "label": "ed-img",
-   "src": "assets/uploads/ed-img-8.webp?v=mxsm1fq5",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#9",
-   "label": "ed-img",
-   "src": "assets/uploads/ed-img-9.webp?v=mxsm1fq5",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#10",
-   "label": "ed-img",
-   "src": "assets/uploads/ed-img-10.webp?v=mxsm1fq5",
-   "type": "image/webp"
-  },
-  {
-   "key": ".ed-img#11",
-   "label": "ed-img",
-   "src": "assets/uploads/ed-img-11.webp?v=mxsm1fq5",
    "type": "image/webp"
   },
   {
