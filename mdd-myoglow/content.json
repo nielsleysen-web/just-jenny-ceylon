@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:51:55.555Z",
+ "saved": "2026-12-23T05:55:04.873Z",
  "texts": [
   {
    "section": "",
@@ -668,6 +668,48 @@
    "original": "PS: This product is NOT available on Amazon or at your local pharmacy.",
    "new": "PS: This product is NOT available on Amazon or at your local Walmart.",
    "html": "PS: This product is <b>NOT</b> available on Amazon or at your local Walmart."
+  },
+  {
+   "section": "Comments",
+   "path": "div>main>section>div:nth-of-type(3)>div:nth-of-type(2)>p",
+   "original": "Hi Susanna, my husband received his order within a week.",
+   "new": "Hi Susanna, I received his order within a week."
+  },
+  {
+   "section": "Comments",
+   "path": "div>main>section>div:nth-of-type(5)>div:nth-of-type(2)>p",
+   "original": "Hi Doctor. Fantastic! My tinnitus has improved a lot. I can barely hear the ringing anymore.",
+   "new": "Hi Amanda. Fantastic! My arms got significantly tighter over the last weeks. they barely wobbly anymore."
+  },
+  {
+   "section": "Comments",
+   "path": "div>main>section>div:nth-of-type(6)>div:nth-of-type(2)>p",
+   "original": "My husband has been using these drops for about 4 days and is really thrilled with the results. His whistling is already much quieter",
+   "new": "My sister has been using this device for about 4 days and is really thrilled with the results. She says her shirts fit much better."
+  },
+  {
+   "section": "Comments",
+   "path": "div>main>section>div:nth-of-type(9)>div:nth-of-type(2)>p",
+   "original": "Thanks for the advice. I was just about to order. My mother has been struggling with this problem for a while but she didn't want to talk about it... Now I'm motivated to help her!",
+   "new": "Thanks for the advice. I was just about to order. I have been struggling with this problem for a while but I didn't want to talk about it... Now I'm motivated to finally take it on!"
+  },
+  {
+   "section": "Comments",
+   "path": "div>main>section>div:nth-of-type(10)>div:nth-of-type(2)>p",
+   "original": "I thought the feeling in my ears would be horrible, but it wasn't! The loud ringing has reduced after a week",
+   "new": "I thought the heat was going to burn my skin, but it wasn't! The skin on my arms has started to tighten after a week."
+  },
+  {
+   "section": "Comments",
+   "path": "div>main>section>div:nth-of-type(11)>div:nth-of-type(2)>p",
+   "original": "My doctor recommended these drops to my husband. :)",
+   "new": "My dermatologist recommended this device to me :)"
+  },
+  {
+   "section": "Comments",
+   "path": "div>main>section>div:nth-of-type(12)>div:nth-of-type(2)>p",
+   "original": "This is actually quite old news; these drops have been on the market for a while. My father already treated his tinnitus with them a year ago, with excellent results.",
+   "new": "This is actually quite old news; this device has been on the market for a while. I already got rid of my flabby arms about 6 months ago, with excellent results! They keep feeling tight."
   }
  ],
  "images": [
