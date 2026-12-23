@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:01:20.022Z",
+ "saved": "2026-12-23T05:04:41.461Z",
  "texts": [
   {
    "section": "",
@@ -305,8 +305,8 @@
   {
    "section": "",
    "path": "div>main>div:nth-of-type(5)>p:nth-of-type(1)",
-   "original": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only alleviate the initial symptoms.",
-   "new": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only treat the initial symptoms."
+   "original": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only treat the initial symptoms.",
+   "new": "Dermatologist often prescribe the \"standard list\" of solutions for flabby arms like retinoid creams or heat-therapy, but that doesn't touch what's happening underneath the skin."
   },
   {
    "section": "",
@@ -467,8 +467,8 @@
   {
    "section": "",
    "path": "div>main>div:nth-of-type(4)>p:nth-of-type(2)",
-   "original": "It often begins with a faint, constant sound in the ears that they try to ignore.",
-   "new": "And it often begins with the skin starting to look crepey or they feel more wobbly..."
+   "original": "And it often begins with the skin starting to look crepey or they feel more wobbly...",
+   "new": "And it often begins with the skin starting to feel soft, look crepey or they feel more wobbly..."
   },
   {
    "section": "",
