@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T06:31:51.219Z",
+ "saved": "2026-12-23T06:35:07.787Z",
  "texts": [
   {
    "section": "",
@@ -800,7 +800,7 @@
   {
    "key": ".ed-img#2",
    "label": "av",
-   "src": "assets/uploads/ed-img-2.webp?v=mxsgq0yd",
+   "src": "assets/uploads/ed-img-2.webp?v=mxzrd63s",
    "type": "image/webp"
   },
   {
@@ -812,13 +812,19 @@
   {
    "key": ".ed-img#6",
    "label": "ed-img",
-   "src": "assets/uploads/ed-img-6.webp?v=mxsrzya7",
+   "src": "assets/uploads/ed-img-6.webp?v=mxzrd63s",
    "type": "image/webp"
   },
   {
    "key": ".ed-img#1",
    "label": "ed-img",
    "src": "assets/uploads/ed-img-1.webp?v=mxzlgm4k",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#19",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-19.webp?v=mxzrd63s",
    "type": "image/webp"
   }
  ]
