@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T04:47:48.425Z",
+ "saved": "2026-12-23T04:50:55.390Z",
  "texts": [
   {
    "section": "",
@@ -421,6 +421,30 @@
    "path": "div>main>h2:nth-of-type(1)",
    "original": "The real reason why we develop tinnitus is that...",
    "new": "The real reason how we develop flabby arms..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(16)",
+   "original": "As we age, are exposed to varying levels of noise, or frequently listen to music through headphones, the sensitive hair cells in our inner ear become damaged.",
+   "new": "As we age, the tiny capillaries in our bodies narrow down."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(17)",
+   "original": "These cells are essential because they transform sound waves into signals that the brain can understand.",
+   "new": "As a result, these vessels can no longer circulate enough blood to our skin cells, causing some of them to die off."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(18)",
+   "original": "But when the hair cells are damaged, they can no longer correctly process all sound waves.",
+   "new": "And because the cells responsible for producing collagen are the thinnest in our skin, they are the first one to die off."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(19)",
+   "original": "Instead, they send incorrect signals to the brain, perceived as high-pitched, persistent whistling sounds.",
+   "new": "The skin becomes thinner, loses its elasticity, and begins to sag.\n\n\nSince our arms are the part of the body we use most frequently, the sagging of the skin becomes particularly noticeable there.\n\n\nAs a result, you may find yourself constantly hiding your arms under long sleeves, no longer wanting to show them."
   }
  ],
  "images": [
