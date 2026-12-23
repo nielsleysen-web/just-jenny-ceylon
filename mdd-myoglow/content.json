@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:48:18.749Z",
+ "saved": "2026-12-23T05:51:55.555Z",
  "texts": [
   {
    "section": "",
@@ -274,9 +274,9 @@
   {
    "section": "",
    "path": "div>main>div:nth-of-type(10)>p:nth-of-type(1)",
-   "original": "Ever since Ear Care Drops™ was recommended by [source of recommendation], it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
-   "new": "Ever since Ear Care Drops™ was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
-   "html": "Ever since <b>Ear Care Drops™</b> was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time."
+   "original": "Ever since Ear Care Drops™ was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "new": "Ever since MyoGlow™ was recommended by Dermatologist. Amanada Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "html": "Ever since <b>MyoGlow™</b> was recommended by Dermatologist. Amanada Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time."
   },
   {
    "section": "",
@@ -637,6 +637,37 @@
    "path": "div>main>p:nth-of-type(39)",
    "original": "On the official website, you can read more about the main features of the drops and read about the direct experiences of users.",
    "new": "On the official website, you can read more about the main features of the device and read about the direct experiences of users."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(43)",
+   "original": "Are they truly prepared to solve a problem like tinnitus?",
+   "new": "Are they truly prepared to solve a problem like flabby arms?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(46)",
+   "original": "Ear Care Drops™ has clinically proven regenerative properties that strengthen both the hair cells and at the same time suppress the loud sound waves.",
+   "new": "MyoGlow™ is made with clinically proven technologies that increase the blood circulation in the outer skin layer so it regains it’s skin elasticity."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(47)",
+   "original": "They also help the ear to correctly process sound waves, so high-pitched whistling sounds disappear.",
+   "new": "And it also stimulates the collagen producing cells to get stimulated again, so the skin on your arms start tightening again."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(49)",
+   "original": "You can order Ear Care Drops™ only HERE – via the manufacturer’s official website.",
+   "new": "You can order MyoGlow™ only HERE – via the manufacturer’s official website."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(10)>p:nth-of-type(3)",
+   "original": "PS: This product is NOT available on Amazon or at your local pharmacy.",
+   "new": "PS: This product is NOT available on Amazon or at your local Walmart.",
+   "html": "PS: This product is <b>NOT</b> available on Amazon or at your local Walmart."
   }
  ],
  "images": [
