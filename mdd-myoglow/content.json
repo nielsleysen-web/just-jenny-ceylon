@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T06:30:37.349Z",
+ "saved": "2026-12-23T06:31:51.219Z",
  "texts": [
   {
    "section": "",
@@ -274,9 +274,9 @@
   {
    "section": "",
    "path": "div>main>div:nth-of-type(10)>p:nth-of-type(1)",
-   "original": "Ever since Ear Care Drops™ was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
-   "new": "Ever since MyoGlow™ was recommended by Dermatologist. Amanada Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
-   "html": "Ever since <b>MyoGlow™</b> was recommended by Dermatologist. Amanada Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time."
+   "original": "Ever since MyoGlow™ was recommended by Dermatologist. Amanada Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "new": "Ever since MyoGlow™ was recommended by Dermatologist. Amanda Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "html": "Ever since <b>MyoGlow™</b> was recommended by Dermatologist. Amanda Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time."
   },
   {
    "section": "",
@@ -305,8 +305,8 @@
   {
    "section": "",
    "path": "div>main>div:nth-of-type(5)>p:nth-of-type(1)",
-   "original": "Dermatologist often prescribe the \"standard list\" of solutions for flabby arms like retinoid creams or heat-therapy, but that doesn't touch what's happening underneath the skin.",
-   "new": "Dermatologist often prescribe the \"standard list\" of solutions for flabby arms like retinoid creams, but that doesn't touch what's happening underneath the skin."
+   "original": "Dermatologist often prescribe the \"standard list\" of solutions for flabby arms like retinoid creams, but that doesn't touch what's happening underneath the skin.",
+   "new": "Dermatologists often prescribe the \"standard list\" of solutions for flabby arms like retinoid creams, but that doesn't touch what's happening underneath the skin."
   },
   {
    "section": "",
@@ -563,8 +563,8 @@
   {
    "section": "",
    "path": "div>main>p:nth-of-type(25)",
-   "original": "The treatment works like this: first, you pour the liquid into your ear, which may give a feeling like having \"water in your ears.\"",
-   "new": "The treatment works like this: first,you slowly move the MyoGlow over the back of your upper arm, and feel the gentle heat going through your skin."
+   "original": "The treatment works like this: first,you slowly move the MyoGlow over the back of your upper arm, and feel the gentle heat going through your skin.",
+   "new": "The treatment works like this: first, you slowly move the MyoGlow over the back of your upper arm, and feel the gentle heat going through your skin."
   },
   {
    "section": "",
@@ -647,8 +647,8 @@
   {
    "section": "",
    "path": "div>main>p:nth-of-type(46)",
-   "original": "Ear Care Drops™ has clinically proven regenerative properties that strengthen both the hair cells and at the same time suppress the loud sound waves.",
-   "new": "MyoGlow™ is made with clinically proven technologies that increase the blood circulation in the outer skin layer so it regains it’s skin elasticity."
+   "original": "MyoGlow™ is made with clinically proven technologies that increase the blood circulation in the outer skin layer so it regains it’s skin elasticity.",
+   "new": "MyoGlow™ is made with clinically proven technologies that increase the blood circulation in the outer skin layer so it regains its skin elasticity."
   },
   {
    "section": "",
@@ -672,14 +672,14 @@
   {
    "section": "Comments",
    "path": "div>main>section>div:nth-of-type(3)>div:nth-of-type(2)>p",
-   "original": "Hi Susanna, my husband received his order within a week.",
-   "new": "Hi Susanna, I received his order within a week."
+   "original": "Hi Susanna, I received his order within a week.",
+   "new": "Hi Susanna, I received my order within a week."
   },
   {
    "section": "Comments",
    "path": "div>main>section>div:nth-of-type(5)>div:nth-of-type(2)>p",
-   "original": "Hi Doctor. Fantastic! My tinnitus has improved a lot. I can barely hear the ringing anymore.",
-   "new": "Hi Amanda. Fantastic! My arms got significantly tighter over the last weeks. they barely wobbly anymore."
+   "original": "Hi Amanda. Fantastic! My arms got significantly tighter over the last weeks. they barely wobbly anymore.",
+   "new": "Hi Amanda. Fantastic! My arms got significantly tighter over the last weeks. they barely wobble anymore."
   },
   {
    "section": "Comments",
@@ -696,8 +696,8 @@
   {
    "section": "Comments",
    "path": "div>main>section>div:nth-of-type(10)>div:nth-of-type(2)>p",
-   "original": "I thought the feeling in my ears would be horrible, but it wasn't! The loud ringing has reduced after a week",
-   "new": "I thought the heat was going to burn my skin, but it wasn't! The skin on my arms has started to tighten after a week."
+   "original": "I thought the heat was going to burn my skin, but it wasn't! The skin on my arms has started to tighten after a week.",
+   "new": "I thought the heat was going to burn my skin, but it didn't! The skin on my arms has started to tighten after a week."
   },
   {
    "section": "Comments",
