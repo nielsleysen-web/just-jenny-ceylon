@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:00:20.134Z",
+ "saved": "2026-12-23T05:01:20.022Z",
  "texts": [
   {
    "section": "",
@@ -475,6 +475,12 @@
    "path": "div>main>div:nth-of-type(4)>p:nth-of-type(3)",
    "original": "But if the problem is not addressed, the whistling can gradually become louder and more intrusive, to the point where even holding a normal conversation becomes difficult.",
    "new": "But if the problem is not addressed, the arms can start sagging so bad that they start chafing in the armpit area."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(4)>p:nth-of-type(4)",
+   "original": "In the worst-case scenario, the only solution may be a surgical procedure in which the auditory nerve is severed, completely blocking sound from the ear.",
+   "new": "In the worst-case scenario, the only solution is an arm lift, where the excess skin is surgically removed, leaving behind a large scar."
   }
  ],
  "images": [
