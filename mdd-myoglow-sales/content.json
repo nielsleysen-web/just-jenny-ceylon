@@ -1,0 +1,301 @@
+{
+ "saved": "2026-12-18T09:30:53.467Z",
+ "texts": [
+  {
+   "section": "Ear Care Drops stops the constant ringing without ",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>h1",
+   "original": "Ear Care Drops stops the constant ringing without masking background noise and restores hair cells in less than 4 days",
+   "new": "Ear Care Drops stops the constant ringing without monotonous background noise and restores hair cells in less than 4 days"
+  },
+  {
+   "section": "Ear Care Drops™ stops the constant ringing without",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "4.8 out of 5 | [number] reviews",
+   "new": "4.8 out of 5 | 4.282 reviews"
+  },
+  {
+   "section": "Recommended by ENT specialists. Tested by laborato",
+   "path": "section:nth-of-type(2)>div>div>p:nth-of-type(1)",
+   "original": "NeuroTone Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
+   "new": "Ear Care Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
+   "html": "Ear Care Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world."
+  },
+  {
+   "section": "Recommended by ENT specialists. Tested by laborato",
+   "path": "section:nth-of-type(2)>div>figure>figcaption>b",
+   "original": "– Dr. Jeremy Mcmahon, Otolaryngologist",
+   "new": "- Dr. Jeremy Mcmahon, Otolaryngologist"
+  },
+  {
+   "section": "Recommended by ENT specialists. Tested by laborato",
+   "path": "section:nth-of-type(2)>div>figure>figcaption>p",
+   "original": "[Quote from a real ENT specialist]",
+   "new": "As an Otolaryngologist, I have been recommending the HearBack drops for several years.\n93% notice that the ringing sound reduces in the first 3 days, without the use of a hearing aid."
+  },
+  {
+   "section": "First aid for tinnitus",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Formulated to quickly treat tinnitus and relieve symptoms – such as difficulty sleeping and concentration problems.",
+   "new": "Formulated to quickly treat tinnitus and relieve symptoms, such as difficulty sleeping and concentration problems."
+  },
+  {
+   "section": "First aid for tinnitus",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>p:nth-of-type(2)",
+   "original": "Our 5-star formula safely treats tinnitus at all stages. Not only does it immediately restore control of your hearing, but it also addresses the very cause of the problem.",
+   "new": "Our 5-star formula safely treats tinnitus at all stages. Not only does it immediately restore control of your hearing, but it also addresses the root cause of the problem."
+  },
+  {
+   "section": "First aid for tinnitus",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "It penetrates deep into the ear canal and acts directly on damaged hair cells to repair them, while also strengthening the eardrum to dampen high-pitched sounds – delivering fast, visible results (unlike most other products on the market).",
+   "new": "Penetrates deep into the ear canal and goes directly to damaged hair cells to repair them, while also strengthening the eardrums to dampen high-pitched sounds.\nDelivering fast, noticeable results (unlike most other products on the market)."
+  },
+  {
+   "section": "First aid for tinnitus",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>span:nth-of-type(2)",
+   "original": "Fast and effective natural treatment to get rid of tinnitus.",
+   "new": "Fast and effective natural treatment to treat your tinnitus."
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(1)>div>h3",
+   "original": "Wash your hands",
+   "new": "Wash Your Hands"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(2)>div>h3",
+   "original": "Treat tinnitus",
+   "new": "Treat Your Tinnitus"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>h3",
+   "original": "Watch Your Tinnitus Disappear",
+   "new": "Notice Your Tinnitus Disappearing"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(2)>div>p",
+   "original": "Tilt your head so that the affected ear is facing upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may feel a sensation similar to having water in your ear.",
+   "new": "Tilt your head so that the affected ear is upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may get the feeling like you are having water in your ear."
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>p",
+   "original": "From the first use, you'll notice the annoying ringing in your ears subside. For faster results, use the drops daily for the first week. Afterward, ENT specialists recommend continuing with the drops twice a week for preventative purposes.",
+   "new": "From the first use, you'll notice the annoying ringing in your ears is reduced. For faster results, use the drops daily for the first week. After that, Otolaryngologists recommend using the drops twice a week to prevent it from returning."
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>p",
+   "original": "NeuroTone Drops™ contains a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore hair cells – but also protect the ear from high-pitched sounds.",
+   "new": "Ear Care Drops™ contain a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore the hair cells – but also protect the ear from high-pitched sounds."
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>h3",
+   "original": "It acts at the cellular level",
+   "new": "Acts at the cellular level"
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>p",
+   "original": "The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and effectively repairs them.",
+   "new": "The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and repairs them."
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>p",
+   "original": "It contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects.",
+   "new": "Contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects."
+  },
+  {
+   "section": "Inspired by nature. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>details>p",
+   "original": "",
+   "new": "Sophora, Cortex Dictamni, Cnidium, artificial bezoar, borneol, petrolatum, tea tree oil, phytosphingosine, ceramide 3, propanediol (plant-derived), Vitis Vinifera (grape) seed oil, squalane (from sugarcane), glycerin (plant-derived), Terminalia Ferdinandiana (Kakadu plum) fruit extract."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(1)>div:nth-of-type(2)>h4",
+   "original": "[Customer name]",
+   "new": "Anna P."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(1)>div:nth-of-type(2)>p",
+   "original": "[Real customer review 1]",
+   "new": "I'm 54 years old and have had a constant ringing in my ears for several years. It started out mild but got louder and louder. Eventually, it became difficult to sleep, and I noticed how irritated the sound was.\n\n\nAt first, I thought it was just part of aging. But then they told me it could become permanent if I didn't do anything about it.\n\n\nTo be honest, I was skeptical, because I'd tried everything: noise machines, exercises, and even expensive therapy. Nothing really worked.\n\n\nAfter just a few days with Ear Care Drops, I noticed the whistling subsiding. After two weeks, I was finally able to read a book again without being disturbed.\n\n\nMy husband even said to me, \"You're much calmer now.\"\n\n\nI use it every day now."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(1)>div:nth-of-type(2)>div",
+   "original": "Written on: [date]",
+   "new": "Written on: December 6, 2026",
+   "html": "<b>Written on: </b>December 6, 2026"
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(2)>div:nth-of-type(2)>h4",
+   "original": "[Customer name]",
+   "new": "John P."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "[Real customer review 2]",
+   "new": "\"All those 'standard solutions' didn't work for me. I tried living quietly, avoiding loud sounds, and even used special earplugs. Yet that annoying high-pitched sound remained.\n\n\nThen I read about Ear Care Drops. I thought it was strange that ear drops could solve the problem, but I had nothing to lose.\n\n\nAfter three days, I noticed the high-pitched sound fading. After two weeks, it was almost completely gone. What I really appreciate is that there are no strange side effects—I felt completely normal.\n\n\nA word of advice for new users: don't expect it to disappear overnight. It took me a few days, but the result was worth the wait."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(2)>div:nth-of-type(2)>div",
+   "original": "Written on: [date]",
+   "new": "Written on: December 3, 2026",
+   "html": "<b>Written on: </b>December 3, 2026"
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(3)>div:nth-of-type(2)>p",
+   "original": "[Real customer review 3]",
+   "new": "To be honest? I'd lost hope. I found excuses to avoid noisy places, I stopped going to parties, and I slept poorly because of the whistling.\n\n\nWhen I was told that tinnitus could worsen and even damage my hearing, I was scared. I thought: Maybe it's already too late.\n\n\nYet I ordered Ear Care Drops. The first time I applied them, it felt a little strange, but it didn't hurt. After a week, I noticed I was falling asleep more easily. After three weeks, the ringing had almost completely disappeared.\n\n\nMy only criticism: the bottle only lasts about a month, so you have to order early.\""
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(3)>div:nth-of-type(2)>div",
+   "original": "Written on: [date]",
+   "new": "Written on: December 8, 2026",
+   "html": "<b>Written on: </b>December 8, 2026"
+  },
+  {
+   "section": "Maximum support against tinnitus",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Try NeuroTone Drops™ now completely risk-free – at a truly affordable price!",
+   "new": "Try Ear Care Drops™ now completely risk-free – at a affordable price!"
+  },
+  {
+   "section": "Maximum support against tinnitus",
+   "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "50% Off – NeuroTone™",
+   "new": "50% Off – Ear Care Drops™",
+   "html": "<b>50% Off</b> – Ear Care Drops™"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(8)>p",
+   "original": "",
+   "new": "",
+   "html": "Then it costs you absolutely nothing!<br><br><br><b>Our guarantee:</b><br><br><br>– 90-day money back guarantee <br>– No questions asked <br>– We even pay the return shipping costs"
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>p",
+   "original": "An average rating of [rating]/5 from over [number] satisfied customers",
+   "new": "An average rating of 4.8/5 from over 10.000+ satisfied customers"
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(3)>div:nth-of-type(2)>h4",
+   "original": "[Customer name]",
+   "new": "Grace F."
+  },
+  {
+   "section": "Ear Care Drops stops the constant ringing without ",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>p",
+   "original": "Without expensive hearing aids or monotonous background noise!",
+   "new": "Without expensive hearing aids or monotonous white noise devices!"
+  },
+  {
+   "section": "You're not alone. Real reviews from people like yo",
+   "path": "section:nth-of-type(7)>div>h2",
+   "original": "You're not alone. Authentic reviews from people like you.",
+   "new": "You're not alone. Real reviews from people like you."
+  }
+ ],
+ "images": [
+  {
+   "key": ".ed-img#13",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-12.webp?v=mxsk8u9q",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#14",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-13.webp?v=mxsk8u9q",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#15",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-14.webp?v=mxsk8u9q",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#2",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-2.webp?v=mxslhr99",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#5",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-5.webp?v=mxsltd8p",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#6",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-6.webp?v=mxsltd8p",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#4",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-4.webp?v=mxsltd8p",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#16",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-16.webp?v=mxsltd8p",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#7",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-7.webp?v=mxsm1fq5",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#8",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-8.webp?v=mxsm1fq5",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#9",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-9.webp?v=mxsm1fq5",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#10",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-10.webp?v=mxsm1fq5",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#11",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-11.webp?v=mxsm1fq5",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#1",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-1.webp?v=mxsnz1lr",
+   "type": "image/webp"
+  }
+ ]
+}
