@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:31:58.516Z",
+ "saved": "2026-12-23T08:32:27.235Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -33,10 +33,10 @@
    "new": "As an dermatologist, I have been recommending the MyoGlow for several years.\n93% notice that the skin around their arm starts tightening and that the arms feel less wobbly within the first 6 days, without intensive exercises."
   },
   {
-   "section": "First aid for tinnitus",
+   "section": "First aid for flabby arms",
    "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>p:nth-of-type(1)",
-   "original": "Formulated to quickly treat tinnitus and relieve symptoms – such as difficulty sleeping and concentration problems.",
-   "new": "Formulated to quickly treat tinnitus and relieve symptoms, such as difficulty sleeping and concentration problems."
+   "original": "Formulated to quickly treat tinnitus and relieve symptoms, such as difficulty sleeping and concentration problems.",
+   "new": "Formulated to quickly tighten the skin around your arms and relieve symptoms, such as  tinnitus and relieve symptoms, such as difficulty sleeping and concentration problems."
   },
   {
    "section": "First aid for tinnitus",
