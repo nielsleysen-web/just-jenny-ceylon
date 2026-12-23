@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:06:55.938Z",
+ "saved": "2026-12-23T05:09:17.297Z",
  "texts": [
   {
    "section": "",
@@ -467,8 +467,8 @@
   {
    "section": "",
    "path": "div>main>div:nth-of-type(4)>p:nth-of-type(2)",
-   "original": "And it often begins with the skin starting to look crepey or they feel more wobbly...",
-   "new": "And it often begins with the skin starting to feel soft, look crepey or they feel more wobbly..."
+   "original": "And it often begins with the skin starting to feel soft, look crepey or they feel more wobbly...",
+   "new": "And it often begins with the skin starting to feel soft, look crepey or it feels more wobbly..."
   },
   {
    "section": "",
@@ -487,6 +487,18 @@
    "path": "div>main>div:nth-of-type(5)>p:nth-of-type(3)",
    "original": "If you constantly hear a high-pitched ringing in your ears, struggle to fall asleep because of the sound, or find it hard to concentrate...",
    "new": "If you feel like your arms are wobbling whenever you are waving, the loose skin is hanging from the back of your arms or do your sleeves  feel tight around your upper arms..."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(5)>p:nth-of-type(4)",
+   "original": "That means the hair cells are already severely damaged, and there is no more time to lose.",
+   "new": "That means the cells that are responsible for producing the collagen are almost completely died off, and there is no more time to lose."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(5)>p:nth-of-type(5)",
+   "original": "At this stage, background noise or hearing aids usually no longer help.",
+   "new": "At this stage, arm-workouts or greasy cream usually no longer help."
   }
  ],
  "images": [
