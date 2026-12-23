@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:40:06.038Z",
+ "saved": "2026-12-23T05:43:19.361Z",
  "texts": [
   {
    "section": "",
@@ -317,8 +317,8 @@
   {
    "section": "",
    "path": "div>main>p:nth-of-type(27)",
-   "original": "Ear Care Drops™ contains substances such as Astragalus and glycerin.",
-   "new": "Ear Care Drops™ is made with ingredients such as Astragalus and glycerin."
+   "original": "Ear Care Drops™ is made with ingredients such as Astragalus and glycerin.",
+   "new": "The MyoGlow™ combines 2 technologies: heat therapy and red-light therapy."
   },
   {
    "section": "",
@@ -553,6 +553,54 @@
    "path": "div>aside>div>ul>li:nth-of-type(3)>span",
    "original": "Reduces the high-pitched whistling after 3 days",
    "new": "Reduces the sagging skin in less than 6 days"
+  },
+  {
+   "section": "",
+   "path": "div>main>h2:nth-of-type(3)",
+   "original": "How does the MyoGlow Care Drops™ work?",
+   "new": "How does the MyoGlow™ work?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(25)",
+   "original": "The treatment works like this: first, you pour the liquid into your ear, which may give a feeling like having \"water in your ears.\"",
+   "new": "The treatment works like this: first,you slowly move the MyoGlow over the back of your upper arm, and feel the gentle heat going through your skin."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(26)",
+   "original": "There, the ingredients are absorbed by the eardrum and continue on toward the hair cells.",
+   "new": "The heat and the red light immediately penetrate through your outer layer of skin to your capillaries and your collagen-producing cells."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(28)",
+   "original": "The astragalus in the drops provide the eardrum the proper nutrients to dampen sound waves.",
+   "new": "The heat from the MyoGlow opens up the capillaries, so that more blood and oxygen can flow through the slack skin."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(29)",
+   "original": "If this does not happen, the hair cells never get the rest they need to be able to regenerate.",
+   "new": "If we don't do this, the skin will continue to sag, and we don't prevent it from getting worse."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(30)",
+   "original": "Glycerin then provides the hair cells with the nutrients they need to repair themselves.",
+   "new": "And the red light stimulates a growth signal that switches the production of collagen by our collagen-producing cells back on."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(31)",
+   "original": "As a result, the hair cells can once again transform sound waves into clear tones, and the constant \"whistling\" disappears.",
+   "new": "This way, it prevents the skin on our arms from sagging again, and the skin keeps its firmness."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(32)",
+   "original": "It is important to note that Ear Care Drops™ ensures a long period without symptoms.",
+   "new": "It is important to note that the MyoGlow™ prevents the flabby arms from returning."
   }
  ],
  "images": [
