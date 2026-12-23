@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T09:53:47.326Z",
+ "saved": "2026-12-23T09:53:59.890Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -168,17 +168,17 @@
    "html": "<b>Written on: </b>December 8, 2026"
   },
   {
-   "section": "Maximum support against tinnitus",
+   "section": "Maximum support to tighten the arm skin",
    "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>p:nth-of-type(1)",
-   "original": "Try NeuroTone Drops™ now completely risk-free – at a truly affordable price!",
-   "new": "Try Ear Care Drops™ now completely risk-free – at a affordable price!"
+   "original": "Try MyoGlow C™ now completely risk-free – at a affordable price!",
+   "new": "Try MyoGlow™ now completely risk-free – at a affordable price!"
   },
   {
-   "section": "Maximum support against tinnitus",
+   "section": "Maximum support to tighten the arm skin",
    "path": "section:nth-of-type(8)>div>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span:nth-of-type(2)",
-   "original": "50% Off – NeuroTone™",
-   "new": "50% Off – Ear Care Drops™",
-   "html": "<b>50% Off</b> – Ear Care Drops™"
+   "original": "50% Off – Ear Care Drops™",
+   "new": "50% Off – MyoGlow™",
+   "html": "<b>50% Off</b> – MyoGlow™"
   },
   {
    "section": "Frequently Asked Questions",
