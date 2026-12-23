@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:37:15.594Z",
+ "saved": "2026-12-23T08:39:26.758Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -294,6 +294,12 @@
    "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>span:nth-of-type(2)",
    "original": "Hypoallergenic, non-irritating and with an extremely powerful formulation.",
    "new": "Gentle on the skin and no need for surgery or needles."
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>p",
+   "original": "Natural, deep-acting treatment for tinnitus",
+   "new": "Natural, deep-working treatment for flabby arms"
   }
  ],
  "images": [
