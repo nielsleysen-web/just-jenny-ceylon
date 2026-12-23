@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T03:50:49.263Z",
+ "saved": "2026-12-23T04:25:48.288Z",
  "texts": [
   {
    "section": "",
@@ -281,26 +281,26 @@
   {
    "section": "",
    "path": "div>main>h1",
-   "original": "Tinnitus isn't caused by aging or hearing damage alone. A new study involving over 95,000 Australians reveals that this is caused by...",
-   "new": "Flabby arms aren't caused by weight loss or losing skin elasticity. A new skin study of over 95,000 women revealed that it's actually caused by..."
+   "original": "Flabby arms aren't caused by weight loss or losing skin elasticity. A new skin study of over 95,000 women revealed that it's actually caused by...",
+   "new": "Flabby arms aren't caused by weight loss or losing skin elasticity. A new skin study of over 10,000 women revealed that it's actually caused by..."
   },
   {
    "section": "",
    "path": "div>main>p:nth-of-type(7)",
-   "original": "And stress make it worse.",
-   "new": "And stress makes it worse."
+   "original": "And stress makes it worse.",
+   "new": "All of them had one thing in common."
   },
   {
    "section": "",
    "path": "div>main>p:nth-of-type(12)",
-   "original": "Weeks go by, and you find you can barely follow even a single conversation...",
-   "new": "Weeks go by, and you can barely follow a single conversation..."
+   "original": "Weeks go by, and you can barely follow a single conversation...",
+   "new": "Because the actual reason you develop flabby arms is..."
   },
   {
    "section": "",
    "path": "div>main>p:nth-of-type(13)",
-   "original": "You try countless solutions... but nothing seems to work.",
-   "new": "You try countless solutions... but nothing works."
+   "original": "You try countless solutions... but nothing works.",
+   "new": ""
   },
   {
    "section": "",
@@ -343,6 +343,78 @@
    "path": "div>aside>div>div:nth-of-type(3)",
    "original": "Ear Care Drops™",
    "new": "MyoGlow™"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(1)",
+   "original": "One of the most frustrating conditions you could ever experience...",
+   "new": "What's the number one cause of flabby arms?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(2)",
+   "original": "You’re in bed, trying to relax...",
+   "new": "A) Aging"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(3)",
+   "original": "But that high-pitched ringing won’t stop.",
+   "new": "B) Weight Loss"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(4)",
+   "original": "It keeps you from sleeping and makes it impossible to focus.",
+   "new": "C) Menopause"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(5)",
+   "original": "You try to ignore it, but it’s always there.",
+   "new": "It's none of those 3."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(6)",
+   "original": "Even at night, when you think you might finally get some rest.",
+   "new": "Because after seeing over 10,000 women with flabby arms."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(8)",
+   "original": "It drives you crazy.",
+   "new": "And it's the one thing the beauty industry doesn't want you to know."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(9)",
+   "original": "And the people around you often just don’t understand...",
+   "new": "Because arm lift surgeries make them a fortune."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(10)",
+   "original": "\"Have you tried falling asleep with some background music?\"",
+   "new": "But today I will share the real reason with you..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(11)",
+   "original": "\"Maybe you should get a hearing aid?\"",
+   "new": "The real reason your arms get so wobbly."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(14)",
+   "original": "But what if you could address all of this at home, with a simple evening routine?",
+   "new": ""
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(15)",
+   "original": "Because a study involving 95,000 Australians has shown that...",
+   "new": ""
   }
  ],
  "images": [
