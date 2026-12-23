@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T04:50:55.390Z",
+ "saved": "2026-12-23T04:53:36.531Z",
  "texts": [
   {
    "section": "",
@@ -443,8 +443,14 @@
   {
    "section": "",
    "path": "div>main>p:nth-of-type(19)",
-   "original": "Instead, they send incorrect signals to the brain, perceived as high-pitched, persistent whistling sounds.",
-   "new": "The skin becomes thinner, loses its elasticity, and begins to sag.\n\n\nSince our arms are the part of the body we use most frequently, the sagging of the skin becomes particularly noticeable there.\n\n\nAs a result, you may find yourself constantly hiding your arms under long sleeves, no longer wanting to show them."
+   "original": "The skin becomes thinner, loses its elasticity, and begins to sag.\n\n\nSince our arms are the part of the body we use most frequently, the sagging of the skin becomes particularly noticeable there.\n\n\nAs a result, you may find yourself constantly hiding your arms under long sleeves, no longer wanting to show them.",
+   "new": "The skin becomes thinner, loses its elasticity, and begins to sag.\n\n\nSince our arms are the part of the body we use most frequently, we can see the signs of sagging there first."
+  },
+  {
+   "section": "",
+   "path": "div>main>blockquote>p",
+   "original": "The result? A constant ringing in the ears.",
+   "new": "The result? You constantly hide your arms."
   }
  ],
  "images": [
