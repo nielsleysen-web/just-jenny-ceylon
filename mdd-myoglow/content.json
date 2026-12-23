@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T06:28:18.889Z",
+ "saved": "2026-12-23T06:30:37.349Z",
  "texts": [
   {
    "section": "",
@@ -710,6 +710,24 @@
    "path": "div>main>section>div:nth-of-type(12)>div:nth-of-type(2)>p",
    "original": "This is actually quite old news; these drops have been on the market for a while. My father already treated his tinnitus with them a year ago, with excellent results.",
    "new": "This is actually quite old news; this device has been on the market for a while. I already got rid of my flabby arms about 6 months ago, with excellent results! They keep feeling tight."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(7)>div:nth-of-type(2)>ul>li:nth-of-type(1)>span",
+   "original": "Supports the eardrum",
+   "new": "Increases the blood circulation"
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(7)>div:nth-of-type(2)>ul>li:nth-of-type(2)>span",
+   "original": "Restores damaged hair cells",
+   "new": "Restores the dying collagen cells"
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(7)>div:nth-of-type(2)>ul>li:nth-of-type(3)>span",
+   "original": "100% natural and safe",
+   "new": "Reduces the sagging skin in less than 6 days"
   }
  ],
  "images": [
