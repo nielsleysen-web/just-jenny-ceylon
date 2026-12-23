@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:27:29.975Z",
+ "saved": "2026-12-23T08:29:22.891Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -234,6 +234,12 @@
    "path": "section:nth-of-type(2)>div>div>h2",
    "original": "Recommended by ENT specialists. Tested by laboratory experts.",
    "new": "Recommended by Dermatologists. 3rd party tested by laboratories."
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(1)",
+   "original": "No chemicals",
+   "new": "Skin-Gentle"
   }
  ],
  "images": [
