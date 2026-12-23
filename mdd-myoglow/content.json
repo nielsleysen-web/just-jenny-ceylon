@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T04:53:36.531Z",
+ "saved": "2026-12-23T05:00:20.134Z",
  "texts": [
   {
    "section": "",
@@ -449,8 +449,32 @@
   {
    "section": "",
    "path": "div>main>blockquote>p",
-   "original": "The result? A constant ringing in the ears.",
-   "new": "The result? You constantly hide your arms."
+   "original": "The result? You constantly hide your arms.",
+   "new": "The result? You constantly hide your arms"
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(4)>h2",
+   "original": "Mistake #1: Underestimating how serious the problem actually is",
+   "new": "Mistake #1: Ignoring the problem"
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(4)>p:nth-of-type(1)",
+   "original": "Many people initially do not recognize the high pitched sound as tinnitus, and therefore ignore it.",
+   "new": "Many people ignore the first signs of their arms starting to become flabby..."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(4)>p:nth-of-type(2)",
+   "original": "It often begins with a faint, constant sound in the ears that they try to ignore.",
+   "new": "And it often begins with the skin starting to look crepey or they feel more wobbly..."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(4)>p:nth-of-type(3)",
+   "original": "But if the problem is not addressed, the whistling can gradually become louder and more intrusive, to the point where even holding a normal conversation becomes difficult.",
+   "new": "But if the problem is not addressed, the arms can start sagging so bad that they start chafing in the armpit area."
   }
  ],
  "images": [
