@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T07:09:12.424Z",
+ "saved": "2026-12-23T07:38:42.883Z",
  "texts": [
   {
    "section": "",
@@ -837,6 +837,12 @@
    "key": ".ed-img#5",
    "label": "ed-img",
    "src": "assets/uploads/ed-img-5.webp?v=mxzs4pwi",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#3",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-3.webp?v=mxztmy2t",
    "type": "image/webp"
   }
  ]
