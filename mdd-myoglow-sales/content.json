@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:40:14.931Z",
+ "saved": "2026-12-23T08:45:58.579Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -71,20 +71,20 @@
   {
    "section": "Here's how it works",
    "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>h3",
-   "original": "Watch Your Tinnitus Disappear",
-   "new": "Notice Your Tinnitus Disappearing"
+   "original": "Notice Your Tinnitus Disappearing",
+   "new": "Notice Your Arms Tightening"
   },
   {
    "section": "Here's how it works",
    "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(2)>div>p",
-   "original": "Tilt your head so that the affected ear is facing upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may feel a sensation similar to having water in your ear.",
-   "new": "Tilt your head so that the affected ear is upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may get the feeling like you are having water in your ear."
+   "original": "Tilt your head so that the affected ear is upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may get the feeling like you are having water in your ear.",
+   "new": "Slowly move the MyoGlow over the back of your upper arm, and feel the gentle heat going through your skin."
   },
   {
    "section": "Here's how it works",
    "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>p",
-   "original": "From the first use, you'll notice the annoying ringing in your ears subside. For faster results, use the drops daily for the first week. Afterward, ENT specialists recommend continuing with the drops twice a week for preventative purposes.",
-   "new": "From the first use, you'll notice the annoying ringing in your ears is reduced. For faster results, use the drops daily for the first week. After that, Otolaryngologists recommend using the drops twice a week to prevent it from returning."
+   "original": "From the first use, you'll notice the annoying ringing in your ears is reduced. For faster results, use the drops daily for the first week. After that, Otolaryngologists recommend using the drops twice a week to prevent it from returning.",
+   "new": "From the first use, you'll notice that your arms will feel more dense and less soft. We recommend using the MyoGlow for the first week every single day to see the fastest results."
   },
   {
    "section": "Effective against tinnitus in all stages",
