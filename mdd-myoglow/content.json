@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:09:17.297Z",
+ "saved": "2026-12-23T05:36:42.056Z",
  "texts": [
   {
    "section": "",
@@ -305,8 +305,8 @@
   {
    "section": "",
    "path": "div>main>div:nth-of-type(5)>p:nth-of-type(1)",
-   "original": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only treat the initial symptoms.",
-   "new": "Dermatologist often prescribe the \"standard list\" of solutions for flabby arms like retinoid creams or heat-therapy, but that doesn't touch what's happening underneath the skin."
+   "original": "Dermatologist often prescribe the \"standard list\" of solutions for flabby arms like retinoid creams or heat-therapy, but that doesn't touch what's happening underneath the skin.",
+   "new": "Dermatologist often prescribe the \"standard list\" of solutions for flabby arms like retinoid creams, but that doesn't touch what's happening underneath the skin."
   },
   {
    "section": "",
@@ -499,6 +499,36 @@
    "path": "div>main>div:nth-of-type(5)>p:nth-of-type(5)",
    "original": "At this stage, background noise or hearing aids usually no longer help.",
    "new": "At this stage, arm-workouts or greasy cream usually no longer help."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(20)",
+   "original": "When it comes to treatment, The Ear Care Drops™ are considered one of the most effective solutions on the market.",
+   "new": "When it comes to treatment, The MyoGlow™ is considered one of the most effective solutions on the market."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(21)",
+   "original": "These are ear drops that contain astragalus and glycerin.",
+   "new": "This is a device specifically made to tighten the skin on the arms that releases heat and red-light."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(22)",
+   "original": "They help the eardrum dampen intense sound waves, thereby giving the hair cells room to recover.",
+   "new": "It helps to restore the blood-flow through the capillaries so that more blood and oxygen can flow through the flabby skin."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(23)",
+   "original": "At the same time, they repair damaged hair cells so that sound can once again be perceived in its original form, and the persistent whistling disappears.",
+   "new": "At the same time, it stimulates a growth signal that switches the production of collagen by our collagen-producing cells back on."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(24)",
+   "original": "The drops can be used at any stage, even for preventive purposes, but they are especially valuable when warning signs are already apparent: a constant ringing sound, difficulty sleeping, or reduced concentration.",
+   "new": "The device can be used at any stage, even for preventive purposes, but it is going to give you the most results when the symptoms are already noticeable: arms feel wobbly and the skin starts sagging..."
   }
  ],
  "images": [
