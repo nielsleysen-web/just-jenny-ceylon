@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:22:14.599Z",
+ "saved": "2026-12-23T08:27:29.975Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -14,11 +14,11 @@
    "new": "4.8 out of 5 | 4.282 reviews"
   },
   {
-   "section": "Recommended by ENT specialists. Tested by laborato",
+   "section": "Recommended by Dermatologists. 3rd party tested by",
    "path": "section:nth-of-type(2)>div>div>p:nth-of-type(1)",
-   "original": "NeuroTone Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
-   "new": "Ear Care Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
-   "html": "Ear Care Drops™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world."
+   "original": "Ear Care Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
+   "new": "MyoGlow™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized dermatologists and laboratories in the world.",
+   "html": "<b>MyoGlow</b>™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized dermatologists and laboratories in the world."
   },
   {
    "section": "Recommended by ENT specialists. Tested by laborato",
@@ -228,6 +228,12 @@
    "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>ul>li:nth-of-type(3)",
    "original": "Feel present in conversations again",
    "new": "Tightens the skin on the upper arms"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>h2",
+   "original": "Recommended by ENT specialists. Tested by laboratory experts.",
+   "new": "Recommended by Dermatologists. 3rd party tested by laboratories."
   }
  ],
  "images": [
