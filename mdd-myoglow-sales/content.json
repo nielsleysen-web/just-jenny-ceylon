@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T12:39:27.299Z",
+ "saved": "2026-12-23T13:45:44.905Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -432,6 +432,12 @@
    "path": "section:nth-of-type(10)>div>details:nth-of-type(7)>p",
    "original": "",
    "new": "We sell MyoGlow™ only through our official website to prevent third-party markups and counterfeit lookalikes. Every order ships from our warehouse with tracking, and most US orders arrive in around 5 days."
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>h2",
+   "original": "Effective against tinnitus in all stages",
+   "new": "Effective against flabby arms in all stages"
   }
  ],
  "images": [
