@@ -1,0 +1,416 @@
+{
+ "saved": "2026-12-18T09:24:22.811Z",
+ "texts": [
+  {
+   "section": "",
+   "path": "div:nth-of-type(1)>aside>div>div:nth-of-type(4)>span:nth-of-type(2)",
+   "original": "0.0/5 | 0 reviews",
+   "new": "4.8./5 | 4.282 reviews"
+  },
+  {
+   "section": "",
+   "path": "div:nth-of-type(1)>main>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)",
+   "original": "[Author name, title]",
+   "new": "Dr. Jeremy Mcmahon, Otolaryngologist"
+  },
+  {
+   "section": "",
+   "path": "div:nth-of-type(1)>aside>div>ul>li:nth-of-type(3)>span",
+   "original": "Eliminates the high-pitched whistling after 3 days",
+   "new": "Reduces the high-pitched whistling after 3 days"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Susanna Carli"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "6d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "Comment text 1",
+   "new": "How long does delivery take? My husband wants to buy it."
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "9"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Anna Grace"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "5d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(3)>div:nth-of-type(2)>p",
+   "original": "Comment text 2",
+   "new": "Hi Susanna, my husband received his order within a week."
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "1"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Caterina Longhi"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "4d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(4)>div:nth-of-type(2)>p",
+   "original": "Comment text 3",
+   "new": "Bought it at full price and now it's 50% off? That's not fair!"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "8"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(5)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "4d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(5)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "1"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(7)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "3"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(8)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "2d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(8)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "4"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(9)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "2d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(9)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "7"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(10)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "1d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(10)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "5"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(11)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "1d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(11)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "14"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(12)>div:nth-of-type(2)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "3d",
+   "new": "1d"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(12)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "4"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(5)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Ines Villa"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(5)>div:nth-of-type(2)>p",
+   "original": "Comment text 4",
+   "new": "Hi Doctor. Fantastic! My tinnitus has improved a lot. I can barely hear the ringing anymore."
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(6)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Giovanna Serena"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(6)>div:nth-of-type(2)>p",
+   "original": "Comment text 5",
+   "new": "My husband has been using these drops for about 4 days and is really thrilled with the results. His whistling is already much quieter"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(7)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Elisa Mancini"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(7)>div:nth-of-type(2)>p",
+   "original": "Comment text 6",
+   "new": "Did you buy one? How long does it take to receive it?"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(6)>div:nth-of-type(2)>div:nth-of-type(2)>span:nth-of-type(2)>span",
+   "original": "0",
+   "new": "4"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(8)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Grace Mcwreight"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(8)>div:nth-of-type(2)>p",
+   "original": "Comment text 7",
+   "new": "arrived to us after 7 working days."
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(9)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Amanda Brooks"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(9)>div:nth-of-type(2)>p",
+   "original": "Comment text 8",
+   "new": "Thanks for the advice. I was just about to order. My mother has been struggling with this problem for a while but she didn't want to talk about it... Now I'm motivated to help her!"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(10)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Shelly Jones"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(10)>div:nth-of-type(2)>p",
+   "original": "Comment text 9",
+   "new": "I thought the feeling in my ears would be horrible, but it wasn't! The loud ringing has reduced after a week"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(11)>div:nth-of-type(2)>p",
+   "original": "Comment text 10",
+   "new": "My doctor recommended these drops to my husband. :)"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(12)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Kate Robertson"
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(12)>div:nth-of-type(2)>p",
+   "original": "Comment text 11",
+   "new": "This is actually quite old news; these drops have been on the market for a while. My father already treated his tinnitus with them a year ago, with excellent results."
+  },
+  {
+   "section": "Comments",
+   "path": "div:nth-of-type(1)>main>section>div:nth-of-type(11)>div:nth-of-type(2)>div:nth-of-type(1)>b",
+   "original": "Name Surname",
+   "new": "Angela Clemmet"
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(10)>p:nth-of-type(1)",
+   "original": "Ever since Ear Care Drops™ was recommended by [source of recommendation], it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "new": "Ever since Ear Care Drops™ was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time.",
+   "html": "Ever since <b>Ear Care Drops™</b> was recommended by Dr. Jeremy Mcmahon, it has become a real trend in both the USA and the UK, spreading rapidly across social media. Demand has surged, and stocks have sold out in record time."
+  },
+  {
+   "section": "",
+   "path": "div>main>h1",
+   "original": "Tinnitus is not solely due to aging or hearing damage. A new study involving 95,000 Australians shows that the real reason is this...",
+   "new": "Tinnitus isn't caused by aging or hearing damage alone. A new study involving over 95,000 Australians reveals that this is caused by..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(7)",
+   "original": "And stress make it worse.",
+   "new": "And stress makes it worse."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(12)",
+   "original": "Weeks go by, and you find you can barely follow even a single conversation...",
+   "new": "Weeks go by, and you can barely follow a single conversation..."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(13)",
+   "original": "You try countless solutions... but nothing seems to work.",
+   "new": "You try countless solutions... but nothing works."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(5)>p:nth-of-type(1)",
+   "original": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only alleviate the initial symptoms.",
+   "new": "Doctors often prescribe the \"standard list\" of solutions for tinnitus, but 9 out of 10 only treat the initial symptoms."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(5)>p:nth-of-type(2)",
+   "original": "Truly effective treatments are rarely prescribed. Because if everyone were to truly recover, where would the profit be then?",
+   "new": "Truly effective treatments are rarely prescribed. Because if everyone were to be recover from tinnitus, where would the profit be then?"
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(27)",
+   "original": "Ear Care Drops™ contains substances such as Astragalus and glycerin.",
+   "new": "Ear Care Drops™ is made with ingredients such as Astragalus and glycerin."
+  },
+  {
+   "section": "",
+   "path": "div>main>p:nth-of-type(45)",
+   "original": "I’m not saying you shouldn’t trust your loved ones, but I do invite you to reflect on it.",
+   "new": "I’m not saying you shouldn’t trust your loved ones, but I recommend you give this a second thought."
+  }
+ ],
+ "images": [
+  {
+   "key": ".ed-img#8",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-8.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#10",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-10.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#9",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-9.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#11",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-11.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#12",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-12.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#13",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-13.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#14",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-14.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#15",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-15.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#16",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-16.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#17",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-17.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#18",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-18.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#2",
+   "label": "av",
+   "src": "assets/uploads/ed-img-2.webp?v=mxsgq0yd",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#4",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-4.webp?v=mxsrwu9z",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#6",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-6.webp?v=mxsrzya7",
+   "type": "image/webp"
+  }
+ ]
+}
