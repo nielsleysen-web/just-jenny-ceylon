@@ -120,3 +120,11 @@ html.ed .art-img,html.ed .fig-img,html.ed .pc-img,html.ed .sb-img{cursor:auto}
 .lead{font-weight:600;letter-spacing:-.3px}
 .pq p{font-weight:700;letter-spacing:-.4px}
 .pc-n{font-weight:700;letter-spacing:-.4px}
+
+/* productfoto's: hele toestel zichtbaar en gecentreerd, met wat lucht rondom */
+@media (min-width:901px){.pcard{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.pc-img,.sb-img{box-sizing:border-box;padding:16px;background-size:contain!important;background-origin:content-box!important;background-clip:border-box!important;background-repeat:no-repeat!important;background-position:calc(50% + 8px) 50%!important}
+.pc-img{aspect-ratio:auto!important;width:100%;min-height:280px}
+.sb-img{aspect-ratio:6/5!important}
+.stk-img{background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-color:#f3f1ec}
+@media (max-width:900px){.pc-img{aspect-ratio:6/5!important;min-height:0;padding:20px}}
