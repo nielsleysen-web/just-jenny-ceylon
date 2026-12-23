@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T06:27:40.000Z",
+ "saved": "2026-12-23T06:28:18.889Z",
  "texts": [
   {
    "section": "",
@@ -601,12 +601,6 @@
    "path": "div>main>p:nth-of-type(32)",
    "original": "It is important to note that Ear Care Drops™ ensures a long period without symptoms.",
    "new": "It is important to note that the MyoGlow™ prevents the flabby arms from returning."
-  },
-  {
-   "section": "",
-   "path": "div>main>p:nth-of-type(33)",
-   "original": "It is unclear whether the tinnitus will disappear for good, but it will not return within the next 5 years.",
-   "new": ""
   },
   {
    "section": "",
