@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:36:42.056Z",
+ "saved": "2026-12-23T05:37:22.048Z",
  "texts": [
   {
    "section": "",
@@ -529,6 +529,12 @@
    "path": "div>main>p:nth-of-type(24)",
    "original": "The drops can be used at any stage, even for preventive purposes, but they are especially valuable when warning signs are already apparent: a constant ringing sound, difficulty sleeping, or reduced concentration.",
    "new": "The device can be used at any stage, even for preventive purposes, but it is going to give you the most results when the symptoms are already noticeable: arms feel wobbly and the skin starts sagging..."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(7)>div:nth-of-type(2)>div",
+   "original": "Ear Care Drops™",
+   "new": "MyoGlow™"
   }
  ],
  "images": [
