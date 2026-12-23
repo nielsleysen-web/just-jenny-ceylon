@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T03:49:50.539Z",
+ "saved": "2026-12-23T03:50:20.082Z",
  "texts": [
   {
    "section": "",
@@ -337,6 +337,12 @@
    "path": "div>main>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)",
    "original": "Dr. Jeremy Mcmahon, Otolaryngologist",
    "new": "MD. Amanda Mcmahon, Phlebologist"
+  },
+  {
+   "section": "",
+   "path": "div>aside>div>div:nth-of-type(3)",
+   "original": "Ear Care Drops™",
+   "new": "MyoGlow™"
   }
  ],
  "images": [
