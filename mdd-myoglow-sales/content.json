@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:31:40.151Z",
+ "saved": "2026-12-23T08:31:58.516Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -282,6 +282,12 @@
    "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(8)",
    "original": "No Perfume",
    "new": "Travel-Friendly"
+  },
+  {
+   "section": "First aid for flabby arms",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>h2",
+   "original": "First aid for tinnitus",
+   "new": "First aid for flabby arms"
   }
  ],
  "images": [
