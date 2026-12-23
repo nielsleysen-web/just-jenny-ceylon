@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T09:53:59.890Z",
+ "saved": "2026-12-23T09:54:36.566Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -342,6 +342,18 @@
    "path": "section:nth-of-type(8)>div>h2",
    "original": "Maximum support against tinnitus",
    "new": "Maximum support to tighten the arm skin"
+  },
+  {
+   "section": "90-day money back guarantee",
+   "path": "section:nth-of-type(9)>div>p:nth-of-type(2)",
+   "original": "Please contact our 24/7 customer service team at hello@justjennybeauty.com to request your refund.",
+   "new": "Please contact our 24/7 customer service team at hello@mydermadream.com to request your refund."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>p",
+   "original": "Contact us at hello@justjennybeauty.com",
+   "new": "Contact us at info@mydermadream.com"
   }
  ],
  "images": [
