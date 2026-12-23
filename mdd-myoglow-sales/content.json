@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:59:03.466Z",
+ "saved": "2026-12-23T09:00:45.721Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -324,6 +324,18 @@
    "path": "section:nth-of-type(5)>div>div>div:nth-of-type(6)>p",
    "original": "Dermatologically tested and suitable for use by people of all ages.",
    "new": "Dermatologically tested and suitable for all skin types and all ages."
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>h2",
+   "original": "Inspired by nature. Clinically tested.",
+   "new": "Inspired by NASA. Clinically tested."
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>p",
+   "original": "We searched the world over for ingredients with scientifically proven effects – backed by decades of research.",
+   "new": "Red light therapy and heat therapy are proven by NASA to support the stimulation of collagen production and increase the blood circulation."
   }
  ],
  "images": [
