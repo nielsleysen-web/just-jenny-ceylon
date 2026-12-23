@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T05:04:41.461Z",
+ "saved": "2026-12-23T05:06:55.938Z",
  "texts": [
   {
    "section": "",
@@ -311,8 +311,8 @@
   {
    "section": "",
    "path": "div>main>div:nth-of-type(5)>p:nth-of-type(2)",
-   "original": "Truly effective treatments are rarely prescribed. Because if everyone were to truly recover, where would the profit be then?",
-   "new": "Truly effective treatments are rarely prescribed. Because if everyone were to be recover from tinnitus, where would the profit be then?"
+   "original": "Truly effective treatments are rarely prescribed. Because if everyone were to get recover from tinnitus, where would the profit be then?",
+   "new": "Truly effective treatments are rarely prescribed. Because if everyone were to get rid of their flabby arms, where would the profit be then?"
   },
   {
    "section": "",
@@ -481,6 +481,12 @@
    "path": "div>main>div:nth-of-type(4)>p:nth-of-type(4)",
    "original": "In the worst-case scenario, the only solution may be a surgical procedure in which the auditory nerve is severed, completely blocking sound from the ear.",
    "new": "In the worst-case scenario, the only solution is an arm lift, where the excess skin is surgically removed, leaving behind a large scar."
+  },
+  {
+   "section": "",
+   "path": "div>main>div:nth-of-type(5)>p:nth-of-type(3)",
+   "original": "If you constantly hear a high-pitched ringing in your ears, struggle to fall asleep because of the sound, or find it hard to concentrate...",
+   "new": "If you feel like your arms are wobbling whenever you are waving, the loose skin is hanging from the back of your arms or do your sleeves  feel tight around your upper arms..."
   }
  ],
  "images": [
