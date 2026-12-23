@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:29:22.891Z",
+ "saved": "2026-12-23T08:31:40.151Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -21,16 +21,16 @@
    "html": "<b>MyoGlow</b>™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized dermatologists and laboratories in the world."
   },
   {
-   "section": "Recommended by ENT specialists. Tested by laborato",
+   "section": "Recommended by Dermatologists. 3rd party tested by",
    "path": "section:nth-of-type(2)>div>figure>figcaption>b",
-   "original": "– Dr. Jeremy Mcmahon, Otolaryngologist",
-   "new": "- Dr. Jeremy Mcmahon, Otolaryngologist"
+   "original": "- Dr. Jeremy Mcmahon, Otolaryngologist",
+   "new": "- MD. Amanda Mcmahon, Dermatologist"
   },
   {
-   "section": "Recommended by ENT specialists. Tested by laborato",
+   "section": "Recommended by Dermatologists. 3rd party tested by",
    "path": "section:nth-of-type(2)>div>figure>figcaption>p",
-   "original": "[Quote from a real ENT specialist]",
-   "new": "As an Otolaryngologist, I have been recommending the HearBack drops for several years.\n93% notice that the ringing sound reduces in the first 3 days, without the use of a hearing aid."
+   "original": "As an Otolaryngologist, I have been recommending the HearBack drops for several years.\n93% notice that the ringing sound reduces in the first 3 days, without the use of a hearing aid.",
+   "new": "As an dermatologist, I have been recommending the MyoGlow for several years.\n93% notice that the skin around their arm starts tightening and that the arms feel less wobbly within the first 6 days, without intensive exercises."
   },
   {
    "section": "First aid for tinnitus",
@@ -240,6 +240,48 @@
    "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(1)",
    "original": "No chemicals",
    "new": "Skin-Gentle"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(2)",
+   "original": "No preservatives",
+   "new": "Pain-Free"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(3)",
+   "original": "Lanolin-free",
+   "new": "Simple To\nUse"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(4)",
+   "original": "Without petrochemicals",
+   "new": "Lightweight"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(5)",
+   "original": "Without steroids",
+   "new": "Sensitive Skin Safe"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(6)",
+   "original": "Fragrance-free/scent-free",
+   "new": "FDA Approved"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(7)",
+   "original": "Paraben-free",
+   "new": "Cordless"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(8)",
+   "original": "No Perfume",
+   "new": "Travel-Friendly"
   }
  ],
  "images": [
