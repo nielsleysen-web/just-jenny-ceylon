@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T08:18:02.598Z",
+ "saved": "2026-12-23T08:22:14.599Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -200,16 +200,34 @@
    "new": "Grace F."
   },
   {
-   "section": "Ear Care Drops stops the constant ringing without ",
+   "section": "MyoGlow tightens the skin on your flabby arms with",
    "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>p",
-   "original": "Without expensive hearing aids or monotonous background noise!",
-   "new": "Without expensive hearing aids or monotonous white noise devices!"
+   "original": "Without expensive hearing aids or monotonous white noise devices!",
+   "new": "Without useless arm-exercises or painful surgeries!"
   },
   {
    "section": "You're not alone. Real reviews from people like yo",
    "path": "section:nth-of-type(7)>div>h2",
    "original": "You're not alone. Authentic reviews from people like you.",
    "new": "You're not alone. Real reviews from people like you."
+  },
+  {
+   "section": "MyoGlow tightens the skin on your flabby arms with",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>ul>li:nth-of-type(1)",
+   "original": "Never sleep with the TV on again",
+   "new": "Never cover your arms again"
+  },
+  {
+   "section": "MyoGlow tightens the skin on your flabby arms with",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>ul>li:nth-of-type(2)",
+   "original": "Protects the eardrum from worsening",
+   "new": "Restores the bloodcirculation in the skin layer"
+  },
+  {
+   "section": "MyoGlow tightens the skin on your flabby arms with",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>ul>li:nth-of-type(3)",
+   "original": "Feel present in conversations again",
+   "new": "Tightens the skin on the upper arms"
   }
  ],
  "images": [
