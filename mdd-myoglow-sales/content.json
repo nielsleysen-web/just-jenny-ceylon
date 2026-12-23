@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T09:53:21.561Z",
+ "saved": "2026-12-23T09:53:47.326Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -336,6 +336,12 @@
    "path": "section:nth-of-type(6)>div>p",
    "original": "We searched the world over for ingredients with scientifically proven effects – backed by decades of research.",
    "new": "Red light therapy and heat therapy are proven by NASA to support the stimulation of collagen production and increase the blood circulation."
+  },
+  {
+   "section": "Maximum support to tighten the arm skin",
+   "path": "section:nth-of-type(8)>div>h2",
+   "original": "Maximum support against tinnitus",
+   "new": "Maximum support to tighten the arm skin"
   }
  ],
  "images": [
