@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-23T14:26:58.817Z",
+ "saved": "2026-12-24T04:09:40.000Z",
  "texts": [
   {
    "section": "MyoGlow tightens the skin on your flabby arms with",
@@ -78,7 +78,7 @@
    "section": "Here's how it works",
    "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(2)>div>p",
    "original": "Tilt your head so that the affected ear is upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may get the feeling like you are having water in your ear.",
-   "new": "Slowly move the MyoGlow over the back of your upper arm, and feel the gentle heat going through your skin."
+   "new": "Turn on the MYoGlow and slowly move over the back of your upper arm, and feel the gentle heat going through your skin."
   },
   {
    "section": "Here's how it works",
@@ -438,6 +438,30 @@
    "path": "section:nth-of-type(3)>div>div:nth-of-type(1)>div:nth-of-type(2)>span:nth-of-type(2)",
    "original": "Clinically approved by otolaryngologists and laboratory experts to restore the hair cells in your ear canal.",
    "new": "Clinically approved by dermatologists to increase the blood circulation in the arms and restore the collagen production."
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(1)>div:nth-of-type(2)>span",
+   "original": "TECHNOLOGY 1",
+   "new": "STIMULATES THE COLLAGEN CELLS"
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(1)>div:nth-of-type(2)>p",
+   "original": "Red light wavelengths reach below the surface of the skin to support collagen production.",
+   "new": "Red lights stimulate the collagen producing cells to increase the production of collagen again"
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>span",
+   "original": "TECHNOLOGY 2",
+   "new": "WIDENS THE CAPILLARIES"
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "Gentle warmth increases the blood circulation in the upper arms.",
+   "new": "Heat therapy widens the blood vessels in the outer skin layer."
   }
  ],
  "images": [
