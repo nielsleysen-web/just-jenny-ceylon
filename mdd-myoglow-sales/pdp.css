@@ -230,3 +230,5 @@ aside.ctaw{display:block;text-align:center;margin-top:34px}
 .tech-b h3{font-size:20px;margin-bottom:6px}
 .tech-b p{color:var(--muted);margin:0}
 @media (max-width:860px){.tech-g{grid-template-columns:1fr;gap:16px;margin-top:24px}}
+/* doctor bubble: vertically centred on the photo */
+.aid-bdg{bottom:auto;top:50%;transform:translateY(-50%)}
