@@ -232,3 +232,6 @@ aside.ctaw{display:block;text-align:center;margin-top:34px}
 @media (max-width:860px){.tech-g{grid-template-columns:1fr;gap:16px;margin-top:24px}}
 /* doctor bubble: vertically centred on the photo */
 .aid-bdg{bottom:auto;top:50%;transform:translateY(-50%)}
+/* videos in photo slots (autoplay, muted, loop) fill the slot */
+.ed-img:has(> .jj-video){position:relative;overflow:hidden}
+.ed-img > .jj-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
