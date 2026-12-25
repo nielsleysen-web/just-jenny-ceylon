@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>Checkout — MyoGlow</title>
+<link href="/mdd-myoglow-checkout/checkout.css?v=1" rel="stylesheet"/>
+
+<style>:root{--accent:#2f7bd1;--accent-dark:#2565ad;--selected-fill:#eef5fd;--jj-brand:#2f7bd1}
+body.pay-dark .pay-btn,.pay-btn{background:#1f9a5b}body.pay-dark .pay-btn:hover,.pay-btn:hover{background:#188049}
+.trust-row .trust-item{background:#eef5fd;border-color:#dbe7f5}
+.prod-thumb img,.mobile-total img{object-fit:cover!important;background:#f4f5f3}
+.jh-brand{font:800 22px/1 Inter,system-ui,sans-serif;letter-spacing:-.3px;color:#14202b}
+.prod-row+.prod-row{margin-top:12px}.prod-price .free{font-weight:700;color:#1f9a5b}
+.pm-note{margin:12px 0 0;padding:12px 14px;border:1px dashed #c3ccd6;border-radius:8px;background:#f7f9fb;font-size:13.5px;line-height:1.45;color:#44505c}
+.legal{font-size:12.5px;color:#6b7683;text-align:center;margin-top:12px}</style>
+<style>.cc-row .cc-fld{min-width:0}.cc-ph{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}</style>
+
+
+
+</head>
+<body>
+<header class="jh">
+<span class="jh-brand">MyoGlow™</span>
+<div class="jh-ben">
+<span><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="9.2" stroke="currentColor" stroke-width="1.6"></circle><path d="M12 7v5.2l3.4 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"></path></svg><em><b>FAST</b> Shipping</em></span>
+<i></i>
+<span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 2.8l7.5 2.9v5.4c0 4.8-3.2 8.7-7.5 10.3-4.3-1.6-7.5-5.5-7.5-10.3V5.7z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"></path><path d="M8.6 12.2l2.4 2.3 4.4-4.6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg>90-Day Guarantee</span>
+<i></i>
+<span><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="10" rx="2" stroke="currentColor" stroke-width="1.6" width="14" x="5" y="10.5"></rect><path d="M8.3 10.5V7.8a3.7 3.7 0 017.4 0v2.7" fill="none" stroke="currentColor" stroke-width="1.6"></path><circle cx="12" cy="15.5" fill="currentColor" r="1.2"></circle></svg>Secure Checkout</span>
+</div>
+</header>
+<details class="summary-mobile">
+<summary>
+<span class="sm-label">Order summary <svg height="8" viewbox="0 0 12 8" width="12"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="sm-total js-total">$63.90</span>
+</summary>
+<div class="summary-body">
+<div class="js-summary-slot"></div>
+</div>
+</details>
+<div class="wrap">
+<main class="form-col">
+
+<form id="checkout-form" novalidate="">
+
+<div class="jj-timer" id="jj-timer">
+<svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="9.5" stroke="currentColor" stroke-width="1.8"></circle><path d="M12 7v6.2" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="12" cy="16.6" fill="currentColor" r="1.2"></circle></svg>
+<span id="jj-timer-text">Due to high demand, your order is reserved for: <b id="jj-timer-clock">7:00</b> minutes</span>
+</div>
+
+
+<div aria-hidden="false" class="trust-row" style="margin:18px 0 6px">
+<div class="trust-item">
+<svg height="24" viewbox="0 0 22 24" width="22"><path d="M11 1l9 3.5v6c0 5.8-3.8 10.4-9 12.5-5.2-2.1-9-6.7-9-12.5v-6L11 1z" fill="none" stroke="#C9643A" stroke-width="1.6"></path><path d="M7 11.5l2.8 2.8L15 9" fill="none" stroke="#C9643A" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+<span><b>90-Day Guarantee</b>Money-back guarantee</span>
+</div>
+<div class="trust-item">
+<svg height="24" viewbox="0 0 26 24" width="26"><path d="M1.5 5.5h13v11h-13z" fill="none" stroke="#C9643A" stroke-linejoin="round" stroke-width="1.6"></path><path d="M14.5 9.5h5l4 4v3h-9z" fill="none" stroke="#C9643A" stroke-linejoin="round" stroke-width="1.6"></path><circle cx="6" cy="18.5" fill="#fff" r="2.2" stroke="#C9643A" stroke-width="1.6"></circle><circle cx="19" cy="18.5" fill="#fff" r="2.2" stroke="#C9643A" stroke-width="1.6"></circle></svg>
+<span><b>Order by 11 PM</b>= ships tomorrow ✔</span>
+</div>
+<div class="trust-item">
+<svg height="24" viewbox="0 0 18 22" width="20"><rect fill="none" height="11.5" rx="2" stroke="#C9643A" stroke-width="1.6" width="15" x="1.5" y="9"></rect><path d="M5 9V6a4 4 0 018 0v3" fill="none" stroke="#C9643A" stroke-width="1.6"></path><circle cx="9" cy="14.5" fill="#C9643A" r="1.4"></circle></svg>
+<span><b>Secure payment</b>SSL encryption</span>
+</div>
+</div>
+
+<section>
+<h2>Contact</h2>
+<div class="fld fld-help">
+<input autocomplete="email" id="email" name="email" placeholder=" " required="" type="email"/>
+<label for="email">Email</label>
+<button aria-expanded="false" aria-label="Why we need your email" class="help-btn" id="email-help" type="button">
+<svg class="help-ic" height="20" viewbox="0 0 20 20" width="20"><circle cx="10" cy="10" fill="none" r="8" stroke="currentColor" stroke-width="1.4"></circle><path d="M7.6 8a2.4 2.4 0 1 1 3.4 2.2c-.7.3-1 .7-1 1.5v.3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.4"></path><circle cx="10" cy="14.4" fill="currentColor" r="1"></circle></svg>
+</button>
+<div class="help-tip" hidden="" id="email-tip" role="tooltip">We use it for your order confirmation and shipment tracking</div>
+</div>
+<div class="fld-msg" hidden="" id="email-msg">Enter a valid email address</div>
+</section>
+
+<section>
+<h2>Delivery</h2>
+<div class="fld fld-select">
+<select autocomplete="country" id="country" name="country"></select>
+<label for="country">Country/Region</label>
+<svg class="caret" height="8" viewbox="0 0 12 8" width="12"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg>
+</div>
+<div class="row row-2">
+<div class="fld">
+<input autocomplete="given-name" id="first-name" name="first-name" placeholder=" " type="text"/>
+<label for="first-name">First name</label>
+</div>
+<div class="fld">
+<input autocomplete="family-name" id="last-name" name="last-name" placeholder=" " required="" type="text"/>
+<label for="last-name">Last name</label>
+</div>
+</div>
+<div class="fld fld-search">
+<input autocomplete="address-line1" id="address" name="address" placeholder=" " required="" type="text"/>
+<label for="address">Address</label>
+<svg class="search-ic" height="18" viewbox="0 0 18 18" width="18"><circle cx="8" cy="8" fill="none" r="6" stroke="currentColor" stroke-width="1.6"></circle><path d="M12.5 12.5L17 17" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"></path></svg>
+<div class="addr-suggest" hidden="" id="addr-suggest">
+<div class="as-head"><span>Suggestions</span><button aria-label="Close" class="as-close" id="as-close" type="button">×</button></div>
+<div id="as-list"></div>
+</div>
+</div>
+<div class="fld">
+<input autocomplete="address-line2" id="address2" name="address2" placeholder=" " type="text"/>
+<label for="address2">Apartment, suite, etc. (optional)</label>
+</div>
+<div class="row row-3">
+<div class="fld">
+<input autocomplete="postal-code" id="zip" maxlength="10" name="zip" placeholder=" " required="" type="text"/>
+<label for="zip" id="zip-label">ZIP code</label>
+</div>
+<div class="fld">
+<input autocomplete="address-level2" id="city" name="city" placeholder=" " required="" type="text"/>
+<label for="city">City</label>
+</div>
+
+<div class="fld" id="state-text-wrap">
+<input autocomplete="address-level1" id="state-free" name="state-free" placeholder=" " type="text"/>
+<label for="state-free" id="state-free-label">State / Province</label>
+</div>
+</div>
+<div class="fld">
+<input autocomplete="tel" id="phone" name="phone" placeholder=" " type="tel"/>
+<label for="phone">Phone (for the courier)</label>
+</div>
+</section>
+
+<section><h2 class="h2-sm">Shipping method</h2><div class="ship-options"><label class="ship-opt selected"><input checked="" name="ship" type="radio" value="free"/><span class="ship-radio"></span><span class="ship-info"><span class="ship-title">Shipping Including T&amp;T</span><span class="ship-sub">Tracked shipping</span></span><span class="ship-price">FREE</span></label></div></section>
+
+<section>
+<h2>Payment</h2>
+<p class="pay-sub">All transactions are secure and encrypted.</p>
+<div class="pm-group">
+<div class="pm-method pm-cc selected" id="pm-cc">
+<button aria-pressed="true" class="pm-head" id="pm-cc-toggle" type="button">
+<span class="pm-radio"></span>
+<span class="pm-name">Credit card</span>
+<span aria-hidden="true" class="pm-brands">
+<img alt="Visa" src="/mdd-myoglow-checkout/assets/cards/visa.svg"/>
+<img alt="Mastercard" src="/mdd-myoglow-checkout/assets/cards/mastercard.svg"/>
+<img alt="American Express" src="/mdd-myoglow-checkout/assets/cards/amex.svg"/>
+<span class="pm-more">+5</span>
+</span>
+</button>
+<div class="pm-cc-body" id="pm-cc-body"><p class="pm-note" id="pm-note"><b>Payment is not connected yet.</b> The card fields appear here once the payment processor is linked to this checkout.</p>
+<div class="cc-fld">
+<div class="cc-el" id="card-number"><span class="cc-ph">Card number</span></div>
+<svg class="cc-ic" height="18" viewbox="0 0 18 18" width="18"><rect fill="none" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5" width="12" x="3" y="8"></rect><path d="M6 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg>
+</div>
+<div class="cc-row">
+<div class="cc-fld">
+<div class="cc-el" id="card-expiry"><span class="cc-ph">Expiration (MM/YY)</span></div>
+</div>
+<div class="cc-fld">
+<div class="cc-el" id="card-cvc"><span class="cc-ph">Security code</span></div>
+<svg class="cc-ic" height="18" viewbox="0 0 18 18" width="18"><circle cx="9" cy="9" fill="none" r="7.2" stroke="currentColor" stroke-width="1.5"></circle><path d="M6.8 7.2a2.2 2.2 0 1 1 3.1 2c-.6.3-.9.6-.9 1.3v.3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path><circle cx="9" cy="13" fill="currentColor" r=".9"></circle></svg>
+</div>
+</div>
+
+
+
+</div>
+</div>
+
+
+</div>
+</section>
+
+<div class="mobile-checkout-footer">
+
+
+
+<div class="mobile-total" id="mobile-total">
+<img alt="MyoGlow" class="js-thumb" src=""/>
+<span class="mt-label">Total<br/><span class="mt-items js-items">1 item</span></span>
+<span class="mt-amount"><span class="usd-pill">USD</span> <span class="mt-price js-total">$63.90</span></span>
+<svg class="mt-caret" height="9" viewbox="0 0 14 9" width="14"><path d="M1 1l6 6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+</div>
+<div class="pay-error" hidden="" id="pay-error" role="alert"></div>
+<button class="pay-btn" id="pay-btn" type="submit"><span id="pay-btn-text">Complete order</span><span class="spinner" hidden="" id="pay-spinner"></span></button><p class="legal">Secure checkout · 90-day money-back guarantee</p>
+
+
+</form>
+</main>
+<aside class="summary-col desktop-only">
+<div class="summary-inner js-summary-slot"></div>
+</aside>
+</div>
+
+<template id="summary-template"><div class="js-lines"></div>
+<div class="totals"><div class="t-row"><span>Subtotal</span><span class="js-subtotal"></span></div><div class="t-row"><span>Shipping</span><span class="js-shipping">FREE</span></div><div class="t-row t-total"><span>Total</span><span><span class="usd">USD</span> <strong class="js-total"></strong></span></div></div>
+<ul class="sum-trust"><li><span class="tk">✓</span><span><b>90-day money-back guarantee</b></span></li><li><span class="tk">✓</span><span><b>Free tracked shipping</b> — Shipping Including T&amp;T</span></li></ul></template>
+
+<script>
+/* MyoGlow checkout: the cart is filled from the link (?offer=…). Nothing on this page is sent anywhere yet:
+   the payment processor still has to be connected. */
+(function(){
+var A='/mdd-myoglow-checkout/assets/';
+var OFFERS={
+  gift:{lines:[{img:'t-single',name:'MyoGlow™',variant:'1x MyoGlow',compare:'$199.00',price:'$79.00'},{img:'t-serum',name:'No-Tox Serum',variant:'Free gift',price:'FREE',free:true}],total:'$79.00',thumb:'t-gift',items:'2 items'},
+  single:{lines:[{img:'t-single',name:'MyoGlow™',variant:'1x MyoGlow',compare:'$211.00',price:'$79.95'}],total:'$79.95',thumb:'t-single',items:'1 item'},
+  starter:{lines:[{img:'t-starter',name:'Firming Starter Kit',variant:'1x MyoGlow + 2x NoTox Serum',compare:'$270.95',price:'$109.95'}],total:'$109.95',thumb:'t-starter',items:'1 item'},
+  ultimate:{lines:[{img:'t-ultimate',name:'Ultimate Tightening Bundle',variant:'1x MyoGlow + 2x NoTox Serum + Post Tightening Cream',compare:'$310.90',price:'$129.95'}],total:'$129.95',thumb:'t-ultimate',items:'1 item'}
+};
+var key=(new URLSearchParams(location.search).get('offer')||'gift').toLowerCase(); var O=OFFERS[key]||OFFERS.gift;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var tpl=document.getElementById('summary-template');
+document.querySelectorAll('.js-summary-slot').forEach(function(slot){
+  slot.appendChild(tpl.content.cloneNode(true));
+  slot.querySelector('.js-lines').innerHTML=O.lines.map(function(l){return '<div class="prod-row"><div class="prod-thumb"><img src="'+A+l.img+'.jpg" alt="'+esc(l.name)+'"><span class="qty-badge">1</span></div><div class="prod-info"><div class="prod-name">'+esc(l.name)+'</div><div class="prod-variant">'+esc(l.variant)+'</div></div><div class="prod-price">'+(l.compare?'<span class="compare">'+l.compare+'</span>':'')+'<span class="actual'+(l.free?' free':'')+'">'+l.price+'</span></div></div>'}).join('');
+});
+document.querySelectorAll('.js-subtotal,.js-total').forEach(function(e){e.textContent=O.total});
+document.querySelectorAll('.js-items').forEach(function(e){e.textContent=O.items});
+document.querySelectorAll('.js-thumb').forEach(function(e){e.src=A+O.thumb+'.jpg'});
+var c=document.getElementById('country');['United States','United Kingdom','Canada','Australia','Ireland','New Zealand'].forEach(function(n){var o=document.createElement('option');o.textContent=n;c.appendChild(o)});
+/* reservation timer, as on the other checkouts */
+var left=420,clock=document.getElementById('jj-timer-clock');
+setInterval(function(){if(left>0)left--;if(clock)clock.textContent=Math.floor(left/60)+':'+('0'+left%60).slice(-2)},1000);
+var err=document.getElementById('pay-error');
+document.getElementById('checkout-form').addEventListener('submit',function(e){e.preventDefault();err.textContent='Payment is not connected yet, so this order cannot be placed.';err.hidden=false;err.scrollIntoView({block:'center',behavior:'smooth'})});
+document.querySelectorAll('.help-btn').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById('email-tip');if(t)t.hidden=!t.hidden})});
+})();
+</script></body>
+</html>

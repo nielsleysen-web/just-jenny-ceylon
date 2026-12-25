@@ -1,0 +1,38 @@
+/* MyoGlow salespagina versie A: 3 offers naast elkaar (25 dec 2026) */
+html{scroll-behavior:smooth}
+.max .sale{text-align:center}
+.max .sale h2{color:var(--acc);font-size:40px;font-weight:800;margin:0 0 18px;line-height:1.15}
+.sale .ar{font-weight:600;margin:0 10px}.sale .l1,.sale .l2{white-space:nowrap}.sale .a2{display:none}
+.cd{display:flex;align-items:center;justify-content:center;gap:10px}.cd .gf{font-size:34px;line-height:1}
+.cb{width:66px;height:64px;border-radius:12px;background:var(--acc);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 18px -10px var(--acc)}
+.cb b{font:800 27px/1 var(--hf);font-variant-numeric:tabular-nums}.cb small{font-size:11.5px;font-weight:600;letter-spacing:.4px;margin-top:4px;opacity:.95}
+.risk{margin:16px 0 0;font-size:17px;color:var(--ink)}
+.of3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start;margin-top:44px;text-align:left}
+.oc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 18px 20px;position:relative}
+.oc.best{border:2px solid var(--acc);background:linear-gradient(#f3f8fe,#fff 46%);box-shadow:0 22px 44px -26px rgba(47,123,209,.6);margin-top:-16px;padding-top:30px;padding-bottom:28px}
+.oc-h2{text-align:center;margin-bottom:14px}.oc-h2 h3{font:700 24px/1.15 var(--hf);margin:0}
+.oc-img{aspect-ratio:3/2;border-radius:12px;background-color:#f4f5f3;background-size:cover;background-position:center;cursor:pointer}
+.oc-l{list-style:none;margin:14px 0 0;padding:0}
+.oc-l li{display:flex;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.35}
+.oc-l li::before{content:'';flex:none;width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%231f9a5b'/%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.oc-l .lb{flex:1 1 auto;min-width:0}.oc-l b{font-weight:700}
+.oc-l .pr{flex:none;margin-left:8px;white-space:nowrap}.oc-l .pr s{color:#b3413a;font-weight:600;margin-right:6px}
+.oc-t{text-align:center;margin-top:18px;font-size:16px;font-weight:600;color:var(--muted)}.oc-t s{color:#b3413a;font-weight:600;margin-left:4px}
+.oc-pm{text-align:center;font:800 46px/1.05 var(--hf);letter-spacing:-1px;color:var(--acc)}
+.oc-btn{display:flex;align-items:center;justify-content:center;margin-top:16px;min-height:54px;border-radius:12px;background:var(--cta);color:#fff;font-weight:700;font-size:17px;letter-spacing:.3px;text-decoration:none;box-shadow:0 8px 20px -8px var(--cta);transition:background .15s,transform .15s}
+.oc-btn:hover{background:var(--ctah);transform:translateY(-1px)}
+.oc-g{display:flex;flex-wrap:wrap;gap:8px 8px;align-items:center;justify-content:center;margin:16px -12px 0;font-size:clamp(9px,1.02vw,11.3px);font-weight:700;color:var(--ink)}
+.oc-g span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.oc-g .g1{flex:0 0 100%;justify-content:center;letter-spacing:.2px}
+.oc-g span::before{content:'';flex:none;width:14px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%231f9a5b'/%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.oc-p{margin-top:16px;padding-top:15px;border-top:2px solid var(--line);text-align:center;font-size:14.5px;line-height:1.7;color:var(--muted)}
+.best .oc-p{border-top-color:#cfe1f6}.oc-p .nw,.oc-p .pd{white-space:nowrap;display:inline-block}
+.oc-p .pd{background:#fdecc0;color:#6b4a06;font-weight:700;border-radius:6px;padding:2px 8px}.oc-p b{color:var(--cta);font-weight:700;font-variant-numeric:tabular-nums}
+.max .end{font-size:16px;font-weight:600;margin:30px 0 0}
+@media (max-width:980px){
+.max .sale h2{font-size:29px;margin-bottom:16px}.sale .ar{margin:0 6px}.sale .l1,.sale .l2{display:block}.sale .a1{display:none}.sale .a2{display:inline}
+.cb{width:60px;height:60px}.cd .gf{font-size:30px}.risk{font-size:16px}
+.of3{grid-template-columns:1fr;gap:16px;margin:26px auto 0;max-width:460px}
+.oc.best{order:-1;margin-top:0;padding-top:22px;padding-bottom:20px}.oc{padding:18px}
+.oc-h2 h3{font-size:22px}.oc-pm{font-size:42px}.oc-g{font-size:clamp(9.5px,2.9vw,11.5px);gap:8px 10px}
+.max .end{font-size:15px;margin-top:22px}
+}

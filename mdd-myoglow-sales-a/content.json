@@ -1,0 +1,516 @@
+{
+ "saved": "2026-12-24T13:42:57.618Z",
+ "texts": [
+  {
+   "section": "MyoGlow tightens the skin on your flabby arms with",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>h1",
+   "original": "Ear Care Drops stops the constant ringing without monotonous background noise and restores hair cells in less than 4 days",
+   "new": "MyoGlow tightens the skin on your flabby arms without intensive workouts and restores the blood circulation in the arms within 6 days"
+  },
+  {
+   "section": "Ear Care Drops™ stops the constant ringing without",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "4.8 out of 5 | [number] reviews",
+   "new": "4.8 out of 5 | 4.282 reviews"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>p:nth-of-type(1)",
+   "original": "Ear Care Drops™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized laboratory experts and ENT doctors in the world.",
+   "new": "MyoGlow™ has been clinically tested and studied for over 20 years and was developed with the help of some of the most recognized dermatologists and laboratories in the world.",
+   "html": "<b>MyoGlow</b>™ has been clinically tested and studied for over <b>20 years</b> and was developed with the help of some of the most recognized dermatologists and laboratories in the world."
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>figure>figcaption>b",
+   "original": "- Dr. Jeremy Mcmahon, Otolaryngologist",
+   "new": "- MD. Amanda Mcmahon, Dermatologist"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>figure>figcaption>p",
+   "original": "As an Otolaryngologist, I have been recommending the HearBack drops for several years.\n93% notice that the ringing sound reduces in the first 3 days, without the use of a hearing aid.",
+   "new": "As an dermatologist, I have been recommending the MyoGlow for several years.\n93% notice that the skin around their arm starts tightening and that the arms feel less wobbly within the first 6 days, without intensive exercises."
+  },
+  {
+   "section": "First aid for flabby arms",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>p:nth-of-type(1)",
+   "original": "Formulated to quickly treat tinnitus and relieve symptoms, such as difficulty sleeping and concentration problems.",
+   "new": "Formulated to quickly help you tighten the skin on your arms, and relieve symptoms, such as a soft feeling in the arms and wobbly feeling"
+  },
+  {
+   "section": "First aid for flabby arms",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>p:nth-of-type(2)",
+   "original": "Our 5-star te safely treats tinnitus at all stages. Not only does it immediately restore control of your hearing, but it also addresses the root cause of the problem.",
+   "new": "Our 5-star technology safely tightens the skin around the arms at all stages. Not only does it immediately restore increase the blood circulation, it also stimulates the collagen producing cells to prevent the problem from returning."
+  },
+  {
+   "section": "First aid for flabby arms",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>span:nth-of-type(2)",
+   "original": "Penetrates deep into the ear canal and goes directly to damaged hair cells to repair them, while also strengthening the eardrums to dampen high-pitched sounds.\nDelivering fast, noticeable results (unlike most other products on the market).",
+   "new": "The heat and the red light immediately penetrate through your outer layer of skin to your capillaries and your collagen-producing cells.\nDelivering fast, noticeable results (unlike most other products on the market)."
+  },
+  {
+   "section": "First aid for flabby arms",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>span:nth-of-type(2)",
+   "original": "Fast and effective treatment to tighten the skin aro your tinnitus.",
+   "new": "Fast and effective treatment to tighten the skin around your arms."
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(1)>div>h3",
+   "original": "Wash Your Hands",
+   "new": "Free your arms"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(2)>div>h3",
+   "original": "Treat Your Tinnitus",
+   "new": "Tighten Your Flabby Arms"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>h3",
+   "original": "Notice Your Tinnitus Disappearing",
+   "new": "Notice Your Arms Tightening"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(2)>div>p",
+   "original": "Tilt your head so that the affected ear is upward and place 2–3 drops in your ear. Make sure they penetrate the ear canal thoroughly. You may get the feeling like you are having water in your ear.",
+   "new": "Turn on the MYoGlow and slowly move over the back of your upper arm, and feel the gentle heat going through your skin."
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(3)>div>p",
+   "original": "From the first use, you'll notice the annoying ringing in your ears is reduced. For faster results, use the drops daily for the first week. After that, Otolaryngologists recommend using the drops twice a week to prevent it from returning.",
+   "new": "From the first use, you'll notice that your arms will feel more dense and less soft. We recommend using the MyoGlow for the first week every single day to see the fastest results."
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>p",
+   "original": "Ear Care Drops™ contain a unique combination of natural, powerful ingredients with regenerating nutrients that not only quickly restore the hair cells – but also protect the ear from high-pitched sounds.",
+   "new": "MyoGlow™ contains a unique combination of proven technologies that does not only tightens the skin around the arm, but also stimulates the fibroblasts to get activated again."
+  },
+  {
+   "section": "Effective against tinnitus in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>h3",
+   "original": "It acts at the cellular level",
+   "new": "Acts at the cellular level"
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(1)>p",
+   "original": "The powerful combination of active ingredients penetrates deep into the ear canal, reaches the hair cells and repairs them.",
+   "new": "The powerful heat therapy opens up the capillaries so that more blood and oxygen can flow through the slack skin."
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>p",
+   "original": "Contains no harmful chemicals, parabens, or steroids – so you don't have to worry about any negative side effects.",
+   "new": "Made to work on a sensitives kin, and doesn't heat over 68°F – so you don't have to worry about hurting your skin."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(1)>div:nth-of-type(2)>h4",
+   "original": "[Customer name]",
+   "new": "Anna P."
+  },
+  {
+   "section": "You're not alone. Real reviews from people like yo",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(1)>div:nth-of-type(2)>p",
+   "original": "I'm 54 years old and have had a constant ringing in my ears for several years. It started out mild but got louder and louder. Eventually, it became difficult to sleep, and I noticed how irritated the sound was.\n\n\nAt first, I thought it was just part of aging. But then they told me it could become permanent if I didn't do anything about it.\n\n\nTo be honest, I was skeptical, because I'd tried everything: noise machines, exercises, and even expensive therapy. Nothing really worked.\n\n\nAfter just a few days with Ear Care Drops, I noticed the whistling subsiding. After two weeks, I was finally able to read a book again without being disturbed.\n\n\nMy husband even said to me, \"You're much calmer now.\"\n\n\nI use it every day now.",
+   "new": "I'm 57 and ever since menopause the skin under my arms has gotten so loose and wrinkly.\n\n\nMy mom had the exact same thing so I figured it was just genetic.\nI've spent more money on firming creams than I'd like to admit lol.\n\n\nSome made my skin feel softer but that was about it.\nMy sister was actually the one who told me about MyoGlow.\n\n\nI was pretty skeptical at first considering everything else I've tried.\nI've started using it in the evenings while watching TV.\n\n\nHonestly, I just want to wear my favorite summer dresses again without having to throw a cardigan over them."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(1)>div:nth-of-type(2)>div",
+   "original": "Written on: [date]",
+   "new": "Written on: December 6, 2026",
+   "html": "<b>Written on: </b>December 6, 2026"
+  },
+  {
+   "section": "You're not alone. Real reviews from people like yo",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(2)>div:nth-of-type(2)>h4",
+   "original": "John P.",
+   "new": "Kimberly R."
+  },
+  {
+   "section": "You're not alone. Real reviews from people like yo",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "I've been doing arm exercises for almost a year now.\nMy arms are definitely stronger but that loose wrinkly skin is still there.\n\nI came across MyoGlow on Facebook and almost didn't order it.\nMy bathroom cabinet is already full of stuff I barely use.\nThis time I actually took some before pictures so I can see if there's a difference.",
+   "new": "I lost about 40 pounds last year and I'm really happy about that.\nWhat nobody tells you is how much loose skin you're left with afterwards.\nMy arms are by far the worst.\n\nI've been lifting weights three times a week and although I can feel the muscle underneath, the skin is still hanging there.\nI came across MyoGlow on Facebook and spent a good hour reading through the comments.\n\nI almost didn't order it because I've been disappointed so many times before.\nThis time I actually took pictures of both my arms before getting started.\n\nI wish I'd done that with all the other things I've tried over the years."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(2)>div:nth-of-type(2)>div",
+   "original": "Written on: [date]",
+   "new": "Written on: December 3, 2026",
+   "html": "<b>Written on: </b>December 3, 2026"
+  },
+  {
+   "section": "You're not alone. Real reviews from people like yo",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(3)>div:nth-of-type(2)>p",
+   "original": "To be honest? I'd lost hope. I found excuses to avoid noisy places, I stopped going to parties, and I slept poorly because of the whistling.\n\n\nWhen I was told that tinnitus could worsen and even damage my hearing, I was scared. I thought: Maybe it's already too late.\n\n\nYet I ordered Ear Care Drops. The first time I applied them, it felt a little strange, but it didn't hurt. After a week, I noticed I was falling asleep more easily. After three weeks, the ringing had almost completely disappeared.\n\n\nMy only criticism: the bottle only lasts about a month, so you have to order early.\"",
+   "new": "You know when you wave goodbye and your arm keeps waving?\nWell that's been me for the past five years haha.\nMy daughter took a picture of me holding my grandson last summer and I couldn't believe how old my arms looked.\n\nI actually asked her not to post it on Facebook.\nI've even looked into getting an arm lift but those scars really scare me.\n\nA friend of mine from work mentioned MyoGlow so I decided to give it a shot.\nI've been keeping it on my nightstand so I don't forget to use it.\n\nAt 61 I'm really not expecting to have the arms of a 25 year old, I just want to feel comfortable in a tank top again."
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(3)>div:nth-of-type(2)>div",
+   "original": "Written on: [date]",
+   "new": "Written on: December 8, 2026",
+   "html": "<b>Written on: </b>December 8, 2026"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(8)>p",
+   "original": "",
+   "new": "",
+   "html": "Then it costs you absolutely nothing!<br><br><br><b>Our guarantee:</b><br><br><br>– 90-day money back guarantee <br>– No questions asked <br>– We even pay the return shipping costs"
+  },
+  {
+   "section": "You're not alone. Authentic reviews from people li",
+   "path": "section:nth-of-type(7)>div>p",
+   "original": "An average rating of [rating]/5 from over [number] satisfied customers",
+   "new": "An average rating of 4.8/5 from over 10.000+ satisfied customers"
+  },
+  {
+   "section": "You're not alone. Real reviews from people like yo",
+   "path": "section:nth-of-type(7)>div>div>article:nth-of-type(3)>div:nth-of-type(2)>h4",
+   "original": "Grace F.",
+   "new": "Jennifer F."
+  },
+  {
+   "section": "MyoGlow tightens the skin on your flabby arms with",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>p",
+   "original": "Without expensive hearing aids or monotonous white noise devices!",
+   "new": "Without useless arm-exercises or painful surgeries!"
+  },
+  {
+   "section": "You're not alone. Real reviews from people like yo",
+   "path": "section:nth-of-type(7)>div>h2",
+   "original": "You're not alone. Authentic reviews from people like you.",
+   "new": "You're not alone. Real reviews from people like you."
+  },
+  {
+   "section": "MyoGlow tightens the skin on your flabby arms with",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>ul>li:nth-of-type(1)",
+   "original": "Never sleep with the TV on again",
+   "new": "Never cover your arms again"
+  },
+  {
+   "section": "MyoGlow tightens the skin on your flabby arms with",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>ul>li:nth-of-type(2)",
+   "original": "Protects the eardrum from worsening",
+   "new": "Restores the bloodcirculation in the skin layer"
+  },
+  {
+   "section": "MyoGlow tightens the skin on your flabby arms with",
+   "path": "section:nth-of-type(1)>div>div:nth-of-type(1)>ul>li:nth-of-type(3)",
+   "original": "Feel present in conversations again",
+   "new": "Tightens the skin on the upper arms"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>h2",
+   "original": "Recommended by ENT specialists. Tested by laboratory experts.",
+   "new": "Recommended by Dermatologists. 3rd party tested by laboratories."
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(1)",
+   "original": "No chemicals",
+   "new": "Skin-Gentle"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(2)",
+   "original": "No preservatives",
+   "new": "Pain-Free"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(3)",
+   "original": "Lanolin-free",
+   "new": "Simple To\nUse"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(4)",
+   "original": "Without petrochemicals",
+   "new": "Lightweight"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(5)",
+   "original": "Without steroids",
+   "new": "Sensitive Skin Safe"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(6)",
+   "original": "Fragrance-free/scent-free",
+   "new": "FDA Approved"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(7)",
+   "original": "Paraben-free",
+   "new": "Cordless"
+  },
+  {
+   "section": "Recommended by Dermatologists. 3rd party tested by",
+   "path": "section:nth-of-type(2)>div>div>ul>li:nth-of-type(8)",
+   "original": "No Perfume",
+   "new": "Travel-Friendly"
+  },
+  {
+   "section": "First aid for flabby arms",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>h2",
+   "original": "First aid for tinnitus",
+   "new": "First aid for flabby arms"
+  },
+  {
+   "section": "First aid for flabby arms",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>span:nth-of-type(2)",
+   "original": "Hypoallergenic, non-irritating and with an extremely powerful formulation.",
+   "new": "Gentle on the skin and no need for surgery or needles."
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>p",
+   "original": "Natural, deep-acting treatment for tinnitus",
+   "new": "Natural, deep-working treatment for flabby arms"
+  },
+  {
+   "section": "Here's how it works",
+   "path": "section:nth-of-type(4)>div>div:nth-of-type(1)>ol>li:nth-of-type(1)>div>p",
+   "original": "Wash your hands with mild soap and warm water before use.",
+   "new": "Make sure there is nothing between your arms and the MyoGlow device."
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(2)>h3",
+   "original": "No steroids or chemicals",
+   "new": "Sensitive Skin Safe"
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(5)>p",
+   "original": "High-quality natural ingredients treat tinnitus instantly and give you back control.",
+   "new": "High-quality, proven technology that tightens the skin and prevents it from starting to sag again."
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>div>div:nth-of-type(6)>p",
+   "original": "Dermatologically tested and suitable for use by people of all ages.",
+   "new": "Dermatologically tested and suitable for all skin types and all ages."
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>h2",
+   "original": "Inspired by nature. Clinically tested.",
+   "new": "Inspired by NASA. Clinically tested."
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>p",
+   "original": "We searched the world over for ingredients with scientifically proven effects – backed by decades of research.",
+   "new": "Red light therapy and heat therapy are proven by NASA to support the stimulation of collagen production and increase the blood circulation."
+  },
+  {
+   "section": "90-day money back guarantee",
+   "path": "section:nth-of-type(9)>div>p:nth-of-type(2)",
+   "original": "Please contact our 24/7 customer service team at hello@justjennybeauty.com to request your refund.",
+   "new": "Please contact our 24/7 customer service team at hello@mydermadream.com to request your refund."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>p",
+   "original": "Contact us at hello@justjennybeauty.com",
+   "new": "Contact us at info@mydermadream.com"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(1)>p",
+   "original": "",
+   "new": "Creams and retinoids only work on the outer layer of your skin, and exercises tone the muscle underneath, not the thin, stretched skin on top. MyoGlow™ pairs gentle warmth with red-light wavelengths to target blood flow and collagen signaling below the surface, right where creams and dumbbells cannot reach."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(1)>summary>span",
+   "original": "Does it really work for tinnitus?",
+   "new": "I've tried firming creams, retinoids, and tricep exercises and nothing tightened my arms. Why would MyoGlow™ be any different?"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(2)>summary>span",
+   "original": "How quickly do I notice results?",
+   "new": "Will the heat burn my skin or feel uncomfortable? My upper-arm skin is thin and sensitive."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(2)>p",
+   "original": "",
+   "new": "No. MyoGlow™ uses controlled, gentle warmth that most women say feels like a warm facial stone gliding over the back of the arm. There are no needles, no pinching, and no harsh irritation, and it is designed to be safe on thin, crepey, or sensitive mature skin."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(3)>summary>span",
+   "original": "Is it safe?",
+   "new": "6 or 7 days sounds really fast. How long does it actually take to see a difference, and how long does each session take?"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(3)>p",
+   "original": "",
+   "new": "Most users notice smoother, slightly firmer skin within the first week, with more visible tightening building over 2 weeks of consistent use. Each session takes just 10 minutes per arm, 4 times a week, while you are watching TV or getting ready for bed."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(4)>summary>span",
+   "original": "Are there any side effects?",
+   "new": "What if I'm over 60, going through menopause, or lost a lot of weight? Is it too late for my arms?"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(4)>p",
+   "original": "",
+   "new": "No. Whether your skin got crepey after menopause or loosened after weight loss, waking up circulation and collagen signaling still helps improve firmness over time. To be honest, very heavy, hanging folds from extreme weight loss need surgery, but for everyday wobbly, slack, or crepey upper arms it makes a real, visible difference."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(5)>summary>span",
+   "original": "Does it work even if I've had tinnitus for several years?",
+   "new": "Do I have to use it every single day forever, or will my arms sag right back if I stop?"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(5)>p",
+   "original": "",
+   "new": "No. After your initial 3 routine, most women drop down to a quick maintenance session once a week. As long as you do not go through sudden, rapid weight loss, the firmness you build is easy to maintain."
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(6)>summary>span",
+   "original": "Can I use it in conjunction with my current treatment?",
+   "new": "What if I try MyoGlow™ and it doesn't work for my arms?"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(7)>summary>span",
+   "original": "Can it come back if I stop using it?",
+   "new": "Why can't I buy MyoGlow™ on Amazon or at Walmart, and how long does shipping take?"
+  },
+  {
+   "section": "Frequently Asked Questions",
+   "path": "section:nth-of-type(10)>div>details:nth-of-type(7)>p",
+   "original": "",
+   "new": "We sell MyoGlow™ only through our official website to prevent third-party markups and counterfeit lookalikes. Every order ships from our warehouse with tracking, and most US orders arrive in around 5 days."
+  },
+  {
+   "section": "Effective against flabby arms in all stages",
+   "path": "section:nth-of-type(5)>div>h2",
+   "original": "Effective against tinnitus in all stages",
+   "new": "Effective against flabby arms in all stages"
+  },
+  {
+   "section": "First aid for flabby arms",
+   "path": "section:nth-of-type(3)>div>div:nth-of-type(1)>div:nth-of-type(2)>span:nth-of-type(2)",
+   "original": "Clinically approved by otolaryngologists and laboratory experts to restore the hair cells in your ear canal.",
+   "new": "Clinically approved by dermatologists to increase the blood circulation in the arms and restore the collagen production."
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(1)>div:nth-of-type(2)>span",
+   "original": "TECHNOLOGY 1",
+   "new": "STIMULATES THE COLLAGEN CELLS"
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(1)>div:nth-of-type(2)>p",
+   "original": "Red light wavelengths reach below the surface of the skin to support collagen production.",
+   "new": "Red lights stimulate the collagen producing cells to increase the production of collagen again"
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>span",
+   "original": "TECHNOLOGY 2",
+   "new": "WIDENS THE CAPILLARIES"
+  },
+  {
+   "section": "Inspired by NASA. Clinically tested.",
+   "path": "section:nth-of-type(6)>div>div>div:nth-of-type(2)>div:nth-of-type(2)>p",
+   "original": "Gentle warmth increases the blood circulation in the upper arms.",
+   "new": "Heat therapy widens the blood vessels in the outer skin layer."
+  }
+ ],
+ "images": [
+  {
+   "key": ".ed-img#9",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-9.webp?v=my085y4o",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#10",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-10.webp?v=my087z8t",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#11",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-11.webp?v=my1m37uk",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#2",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-2.webp?v=my07niqg",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#5",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-5.mp4?v=c6b2c9d9f",
+   "type": "video/mp4"
+  },
+  {
+   "key": ".ed-img#6",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-6.mp4?v=my1m37uk",
+   "type": "video/mp4"
+  },
+  {
+   "key": ".ed-img#4",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-4.webp?v=my07niqg",
+   "type": "image/webp"
+  },
+  {
+   "key": ".ed-img#1",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-1.mp4?v=my078anq",
+   "type": "video/mp4"
+  },
+  {
+   "key": ".ed-img#7",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-7.mp4?v=c6b2c9e33",
+   "type": "video/mp4"
+  },
+  {
+   "key": ".ed-img#8",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-8.mp4?v=c6b2c9e33",
+   "type": "video/mp4"
+  },
+  {
+   "key": ".ed-img#3",
+   "label": "ed-img",
+   "src": "assets/uploads/ed-img-3.webp?v=my1m37uk",
+   "type": "image/webp"
+  }
+ ]
+}
